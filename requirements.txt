@@ -1,0 +1,8 @@
+openai>=2.0
+streamlit>=1.40
+pymupdf>=1.24
+python-pptx>=1.0
+numpy>=1.26
+scikit-learn>=1.4
+sentence-transformers>=3.0   # optional: dense retrieval; falls back to TF-IDF only
+pytest>=8.0

@@ -1,0 +1,46 @@
+{
+  "_note": "Small hand-written placeholder course so the evaluation is reproducible without parsing or question generation. Replace with chunks/questions exported from your real course (see README).",
+  "chunks": [
+    {"chunk_id": "L1_p3", "file_name": "lec1_optimization.pdf", "page_or_slide": 3, "kind": "page",
+     "text": "Gradient descent updates parameters in the direction of the negative gradient: theta <- theta - eta * grad L(theta). The learning rate eta controls the step size."},
+    {"chunk_id": "L1_p4", "file_name": "lec1_optimization.pdf", "page_or_slide": 4, "kind": "page",
+     "text": "If the learning rate is too large, gradient descent can overshoot the minimum and diverge. If it is too small, convergence is very slow."},
+    {"chunk_id": "L1_p5", "file_name": "lec1_optimization.pdf", "page_or_slide": 5, "kind": "page",
+     "text": "The gradient of a function points in the direction of steepest increase. Its magnitude gives the rate of increase in that direction."},
+    {"chunk_id": "L2_s2", "file_name": "lec2_generalization.pptx", "page_or_slide": 2, "kind": "slide",
+     "text": "Overfitting: the model fits noise in the training data, giving low training error but high validation error."},
+    {"chunk_id": "L2_s3", "file_name": "lec2_generalization.pptx", "page_or_slide": 3, "kind": "slide",
+     "text": "Regularization such as an L2 penalty on the weights reduces overfitting by discouraging large weights. Early stopping is another remedy."},
+    {"chunk_id": "L2_s4", "file_name": "lec2_generalization.pptx", "page_or_slide": 4, "kind": "slide",
+     "text": "Training error is measured on the data used to fit the model; validation error is measured on held-out data the model never saw during fitting."},
+    {"chunk_id": "L3_p2", "file_name": "lec3_evaluation.pdf", "page_or_slide": 2, "kind": "page",
+     "text": "Precision is TP / (TP + FP): of the items predicted positive, how many are positive. Recall is TP / (TP + FN): of the actual positives, how many were found."}
+  ],
+  "topics": {
+    "Gradient descent": ["L1_p3", "L1_p4", "L1_p5"],
+    "Overfitting and regularization": ["L2_s2", "L2_s3", "L2_s4"],
+    "Precision and recall": ["L3_p2"]
+  },
+  "questions": [
+    {"question_id": "gd1", "topic": "Gradient descent", "purpose": "initial",
+     "prompt": "What can happen if the learning rate in gradient descent is too large?",
+     "options": ["Convergence becomes very slow", "The updates can overshoot and diverge", "The gradient becomes zero", "Nothing; step size does not matter"],
+     "correct_option": "B", "explanation": "A large step size can overshoot the minimum and diverge (lec1 p.4).", "source_chunk_ids": ["L1_p4"]},
+    {"question_id": "gd2", "topic": "Gradient descent", "purpose": "reinforcement",
+     "prompt": "In the update theta <- theta - eta * grad L(theta), why is there a minus sign?",
+     "options": ["To move toward steepest increase", "To move opposite the gradient, toward lower loss", "To normalise the gradient", "To keep eta positive"],
+     "correct_option": "B", "explanation": "The gradient points toward steepest increase, so we step the other way (lec1 p.3, p.5).", "source_chunk_ids": ["L1_p3", "L1_p5"]},
+    {"question_id": "of1", "topic": "Overfitting and regularization", "purpose": "initial",
+     "prompt": "Which pattern of errors indicates overfitting?",
+     "options": ["High training error, high validation error", "Low training error, high validation error", "High training error, low validation error", "Low training error, low validation error"],
+     "correct_option": "B", "explanation": "Overfitting gives low training but high validation error (lec2 slide 2).", "source_chunk_ids": ["L2_s2"]},
+    {"question_id": "of2", "topic": "Overfitting and regularization", "purpose": "reinforcement",
+     "prompt": "Which technique from the lecture reduces overfitting?",
+     "options": ["Increasing the learning rate", "Adding an L2 penalty on the weights", "Removing the validation set", "Training for more epochs"],
+     "correct_option": "B", "explanation": "L2 regularization discourages large weights (lec2 slide 3).", "source_chunk_ids": ["L2_s3"]},
+    {"question_id": "pr1", "topic": "Precision and recall", "purpose": "initial",
+     "prompt": "Recall is defined as:",
+     "options": ["TP / (TP + FP)", "TP / (TP + FN)", "TN / (TN + FP)", "(TP + TN) / total"],
+     "correct_option": "B", "explanation": "Recall = TP / (TP + FN) (lec3 p.2).", "source_chunk_ids": ["L3_p2"]}
+  ]
+}

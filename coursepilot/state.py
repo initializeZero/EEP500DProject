@@ -1,0 +1,115 @@
+"""FR-6 / FR-7: answer history, temporary topic status, and the practice summary.
+
+The history is append-only from the outside: policies get read-only views
+(tuples) and cannot edit or delete attempts.
+"""
+from __future__ import annotations
+
+import json
+from dataclasses import dataclass, field
+from pathlib import Path
+
+from .models import Attempt, Question, TopicState, TopicStatus
+
+REVIEW_STATUSES = {TopicStatus.NEEDS_PRACTICE.value, TopicStatus.REVIEW.value}
+
+
+def topic_status(attempts: list[Attempt]) -> tuple[str, str]:
+    """Conservative rule: one answer is never enough to call a topic mastered or weak."""
+    if not attempts:
+        return TopicStatus.NOT_SEEN.value, "no answers yet"
+    n, right = len(attempts), sum(a.is_correct for a in attempts)
+    summary = f"{right}/{n} correct this session"
+    last2 = attempts[-2:]
+    if n == 1:
+        if attempts[0].is_correct:
+            return TopicStatus.INSUFFICIENT.value, summary + " (one answer is not enough evidence)"
+        return TopicStatus.REVIEW.value, summary + " (single miss — review suggested, not a firm judgment)"
+    if all(a.is_correct for a in last2):
+        return TopicStatus.POSSIBLY_MASTERED.value, summary + "; last two correct"
+    if not any(a.is_correct for a in last2):
+        return TopicStatus.NEEDS_PRACTICE.value, summary + "; last two incorrect"
+    return TopicStatus.REVIEW.value, summary + "; mixed recent results"
+
+
+@dataclass
+class ActivityRecord:
+    topic: str
+    action: str
+    policy: str
+    reason: str
+    source_chunk_ids: list[str]
+    after_question_id: str
+
+
+@dataclass
+class SessionState:
+    topics: dict[str, TopicState] = field(default_factory=dict)
+    questions: dict[str, Question] = field(default_factory=dict)
+    _attempts: list[Attempt] = field(default_factory=list)
+    activities: list[ActivityRecord] = field(default_factory=list)
+
+    # -- read-only views -------------------------------------------------
+    @property
+    def attempts(self) -> tuple[Attempt, ...]:
+        return tuple(self._attempts)
+
+    def topic_attempts(self, topic: str) -> list[Attempt]:
+        return [a for a in self._attempts if a.topic == topic]
+
+    def topic_activities(self, topic: str) -> list[str]:
+        return [r.action for r in self.activities if r.topic == topic]
+
+    # -- writes (only the workflow controller calls these) ---------------
+    def add_question(self, q: Question):
+        self.questions[q.question_id] = q
+        self.topics.setdefault(q.topic, TopicState(topic=q.topic))
+
+    def record_attempt(self, attempt: Attempt) -> TopicState:
+        self._attempts.append(attempt)
+        status, evidence = topic_status(self.topic_attempts(attempt.topic))
+        ts = self.topics.setdefault(attempt.topic, TopicState(topic=attempt.topic))
+        ts.status, ts.evidence_summary, ts.updated_after_question_id = status, evidence, attempt.question_id
+        return ts
+
+    def record_activity(self, rec: ActivityRecord):
+        self.activities.append(rec)
+
+    # -- summary ---------------------------------------------------------
+    def summary(self, citation_of=lambda cid: cid) -> dict:
+        n = len(self._attempts)
+        right = sum(a.is_correct for a in self._attempts)
+        review = [t for t in self.topics.values() if t.status in REVIEW_STATUSES]
+        sources: dict[str, set[str]] = {}
+        for t in review:
+            ids = {cid for q in self.questions.values() if q.topic == t.topic for cid in q.source_chunk_ids}
+            ids |= {cid for r in self.activities if r.topic == t.topic for cid in r.source_chunk_ids}
+            sources[t.topic] = {citation_of(c) for c in ids}
+        return {
+            "questions_answered": n,
+            "correct": right,
+            "accuracy": round(right / n, 3) if n else None,
+            "topics": [t.to_dict() for t in self.topics.values()],
+            "review_topics": [t.topic for t in review],
+            "review_sources": {k: sorted(v) for k, v in sources.items()},
+            "activities": [r.__dict__ for r in self.activities],
+        }
+
+    # -- persistence (prototype only; local JSON) ------------------------
+    def to_dict(self) -> dict:
+        return {"topics": {k: v.to_dict() for k, v in self.topics.items()},
+                "questions": {k: v.to_dict() for k, v in self.questions.items()},
+                "attempts": [a.to_dict() for a in self._attempts],
+                "activities": [r.__dict__ for r in self.activities]}
+
+    @classmethod
+    def from_dict(cls, d: dict) -> "SessionState":
+        s = cls(topics={k: TopicState.from_dict(v) for k, v in d.get("topics", {}).items()},
+                questions={k: Question.from_dict(v) for k, v in d.get("questions", {}).items()})
+        s._attempts = [Attempt.from_dict(a) for a in d.get("attempts", [])]
+        s.activities = [ActivityRecord(**r) for r in d.get("activities", [])]
+        return s
+
+    def save(self, path: str | Path):
+        Path(path).parent.mkdir(parents=True, exist_ok=True)
+        Path(path).write_text(json.dumps(self.to_dict(), indent=2, ensure_ascii=False))

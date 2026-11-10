@@ -1,0 +1,46 @@
+{
+  "_note": "Template scenarios (target ~20). Annotate expected weak topics and acceptable next actions BEFORE running either strategy. history = earlier answers (oldest first); current = the incorrect answer that triggers the policy.",
+  "course": "fixture_course.json",
+  "scenarios": [
+    {
+      "id": "s01_first_miss",
+      "description": "First answer on gradient descent is wrong; nothing else known.",
+      "history": [],
+      "prior_actions": {},
+      "current": {"question_id": "gd1", "selected_option": "A"},
+      "expected_weak_topics": ["Gradient descent"],
+      "acceptable_actions": ["explain", "diagnose"],
+      "preferred_action": "explain"
+    },
+    {
+      "id": "s02_miss_after_explain",
+      "description": "Missed gd1, already got an explanation, then missed the reinforcement question too.",
+      "history": [{"question_id": "gd1", "selected_option": "A"}],
+      "prior_actions": {"Gradient descent": ["explain"]},
+      "current": {"question_id": "gd2", "selected_option": "A"},
+      "expected_weak_topics": ["Gradient descent"],
+      "acceptable_actions": ["diagnose"],
+      "preferred_action": "diagnose"
+    },
+    {
+      "id": "s03_mixed_overfitting",
+      "description": "Got of1 right earlier, now misses of2 (one slip after a correct answer).",
+      "history": [{"question_id": "of1", "selected_option": "B"}, {"question_id": "pr1", "selected_option": "B"}],
+      "prior_actions": {},
+      "current": {"question_id": "of2", "selected_option": "D"},
+      "expected_weak_topics": ["Overfitting and regularization"],
+      "acceptable_actions": ["explain", "reinforce"],
+      "preferred_action": "reinforce"
+    },
+    {
+      "id": "s04_precision_recall_confusion",
+      "description": "Chose the precision formula when asked for recall — a specific definitional confusion.",
+      "history": [{"question_id": "gd1", "selected_option": "B"}],
+      "prior_actions": {},
+      "current": {"question_id": "pr1", "selected_option": "A"},
+      "expected_weak_topics": ["Precision and recall"],
+      "acceptable_actions": ["explain", "diagnose"],
+      "preferred_action": "explain"
+    }
+  ]
+}

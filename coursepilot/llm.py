@@ -1,0 +1,115 @@
+"""Thin LLM wrapper: one JSON-returning call + a meter for call counts and latency.
+
+`OpenAILLM` uses the Responses API (key from OPENAI_API_KEY, model from
+COURSEPILOT_MODEL). `ScriptedLLM` replays canned responses for tests and offline eval.
+"""
+from __future__ import annotations
+
+import json
+import os
+import re
+import time
+from dataclasses import dataclass, field
+from typing import Callable
+
+DEFAULT_MODEL = os.environ.get("COURSEPILOT_MODEL", "gpt-5.6-luna")
+
+
+@dataclass
+class Meter:
+    calls: int = 0
+    seconds: float = 0.0
+    tokens_in: int = 0
+    tokens_out: int = 0
+    by_purpose: dict[str, int] = field(default_factory=dict)
+
+    def record(self, purpose: str, seconds: float, tokens_in: int = 0, tokens_out: int = 0):
+        self.calls += 1
+        self.seconds += seconds
+        self.tokens_in += tokens_in
+        self.tokens_out += tokens_out
+        self.by_purpose[purpose] = self.by_purpose.get(purpose, 0) + 1
+
+
+class LLMError(Exception):
+    pass
+
+
+def parse_json(text: str) -> dict:
+    """Parse a JSON object, tolerating ```json fences or leading prose."""
+    text = text.strip()
+    fence = re.search(r"```(?:json)?\s*(.*?)```", text, re.S)
+    if fence:
+        text = fence.group(1)
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError:
+        start, end = text.find("{"), text.rfind("}")
+        if start != -1 and end > start:
+            try:
+                return json.loads(text[start:end + 1])
+            except json.JSONDecodeError:
+                pass
+    raise LLMError(f"model did not return valid JSON: {text[:200]!r}")
+
+
+class BaseLLM:
+    def __init__(self):
+        self.meter = Meter()
+
+    def _raw(self, system: str, user: str) -> tuple[str, int, int]:
+        raise NotImplementedError
+
+    def json_call(self, system: str, user: str, purpose: str = "other") -> dict:
+        t0 = time.time()
+        text, tin, tout = self._raw(system, user)
+        self.meter.record(purpose, time.time() - t0, tin, tout)
+        return parse_json(text)
+
+
+class OpenAILLM(BaseLLM):
+    def __init__(self, model: str = DEFAULT_MODEL, api_key: str | None = None, reasoning_effort: str | None = "low"):
+        super().__init__()
+        from openai import OpenAI
+        self.client = OpenAI(api_key=api_key or os.environ.get("OPENAI_API_KEY"))
+        self.model = model
+        self.reasoning_effort = reasoning_effort
+
+    def _raw(self, system: str, user: str) -> tuple[str, int, int]:
+        kwargs = {
+            "model": self.model,
+            "input": [{"role": "system", "content": system}, {"role": "user", "content": user}],
+            "text": {"format": {"type": "json_object"}},
+        }
+        if self.reasoning_effort:
+            kwargs["reasoning"] = {"effort": self.reasoning_effort}
+        try:
+            resp = self.client.responses.create(**kwargs)
+        except Exception as e:
+            raise LLMError(f"OpenAI call failed: {e}") from e
+        u = getattr(resp, "usage", None)
+        return resp.output_text, getattr(u, "input_tokens", 0) or 0, getattr(u, "output_tokens", 0) or 0
+
+
+class ScriptedLLM(BaseLLM):
+    """Returns responses from a function `(purpose, system, user) -> dict | str`, or a list in order."""
+
+    def __init__(self, script: Callable[[str, str, str], dict | str] | list):
+        super().__init__()
+        self.script = script
+        self._purpose = "other"
+        self.log: list[tuple[str, str]] = []
+
+    def json_call(self, system: str, user: str, purpose: str = "other") -> dict:
+        self._purpose = purpose
+        return super().json_call(system, user, purpose)
+
+    def _raw(self, system: str, user: str) -> tuple[str, int, int]:
+        self.log.append((self._purpose, user))
+        if callable(self.script):
+            out = self.script(self._purpose, system, user)
+        else:
+            if not self.script:
+                raise LLMError("ScriptedLLM ran out of responses")
+            out = self.script.pop(0)
+        return (out if isinstance(out, str) else json.dumps(out)), 0, 0
