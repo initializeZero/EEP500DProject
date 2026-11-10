@@ -12,6 +12,20 @@ import time
 from dataclasses import dataclass, field
 from typing import Callable
 
+
+def _load_dotenv():
+    """Fill missing env vars from <project>/.env (KEY=VALUE lines). The file is gitignored."""
+    path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), ".env")
+    if not os.path.exists(path):
+        return
+    for line in open(path):
+        line = line.strip()
+        if line and not line.startswith("#") and "=" in line:
+            k, v = line.split("=", 1)
+            os.environ.setdefault(k.strip().removeprefix("export ").strip(), v.strip().strip("'\""))
+
+
+_load_dotenv()
 DEFAULT_MODEL = os.environ.get("COURSEPILOT_MODEL", "gpt-5.6-luna")
 
 
@@ -71,7 +85,10 @@ class OpenAILLM(BaseLLM):
     def __init__(self, model: str = DEFAULT_MODEL, api_key: str | None = None, reasoning_effort: str | None = "low"):
         super().__init__()
         from openai import OpenAI
-        self.client = OpenAI(api_key=api_key or os.environ.get("OPENAI_API_KEY"))
+        api_key = api_key or os.environ.get("OPENAI_API_KEY")
+        if not api_key:
+            raise LLMError("OPENAI_API_KEY is not set (export it, or put it in CoursePilotProject/.env)")
+        self.client = OpenAI(api_key=api_key)
         self.model = model
         self.reasoning_effort = reasoning_effort
 

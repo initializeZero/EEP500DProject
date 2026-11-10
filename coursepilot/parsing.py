@@ -69,8 +69,11 @@ def _pptx_units(path: Path) -> list[str]:
     return units
 
 
-def parse_file(path: str | Path, display_name: str | None = None) -> tuple[list[MaterialChunk], list[int]]:
-    """Return (chunks, empty_unit_numbers). Raises ParseError if nothing usable."""
+def parse_file(path: str | Path, display_name: str | None = None,
+               id_prefix: str | None = None) -> tuple[list[MaterialChunk], list[int]]:
+    """Return (chunks, empty_unit_numbers). Raises ParseError if nothing usable.
+
+    Chunk ids look like `L2_p14` (file prefix + page/slide); short ids keep prompts compact."""
     path = Path(path)
     name = display_name or path.name
     ext = path.suffix.lower()
@@ -81,7 +84,7 @@ def parse_file(path: str | Path, display_name: str | None = None) -> tuple[list[
     else:
         raise ParseError(f"unsupported file type '{ext}' (only .pdf and .pptx)")
 
-    stem = re.sub(r"[^A-Za-z0-9]+", "_", Path(name).stem).strip("_")[:24] or "file"
+    stem = id_prefix or (re.sub(r"[^A-Za-z0-9]+", "_", Path(name).stem).strip("_")[:16] or "file")
     chunks, empty = [], []
     for n, raw in enumerate(units, start=1):
         text = _clean(raw)
@@ -101,9 +104,9 @@ def parse_files(paths: list[str | Path], names: list[str] | None = None) -> Pars
     if len(paths) > MAX_FILES:
         raise ParseError(f"at most {MAX_FILES} files per session (got {len(paths)})")
     names = names or [Path(p).name for p in paths]
-    for p, name in zip(paths, names):
+    for i, (p, name) in enumerate(zip(paths, names), start=1):
         try:
-            chunks, empty = parse_file(p, name)
+            chunks, empty = parse_file(p, name, id_prefix=f"L{i}")
             report.chunks.extend(chunks)
             if empty:
                 report.skipped[name] = empty

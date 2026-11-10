@@ -40,8 +40,8 @@ class QuizController:
 
     # ------------------------------------------------------------------ setup
     def start(self) -> list[Question]:
-        names = list(self.topics)
         made: list[Question] = []
+        names = self.initial_topics()
         i = 0
         while len(made) < self.n_initial and i < self.n_initial * 2 and names:
             topic = names[i % len(names)]
@@ -52,11 +52,19 @@ class QuizController:
         self.queue.extend(made)
         return made
 
-    def _new_question(self, topic: str, purpose: str) -> Question | None:
+    def initial_topics(self) -> list[str]:
+        """With more topics than questions, cover the most substantial topics (most chunks), in course order."""
+        order = list(self.topics)
+        if len(order) <= self.n_initial:
+            return order
+        top = set(sorted(order, key=lambda t: -len(self.topics[t]))[:self.n_initial])
+        return [t for t in order if t in top]
+
+    def _new_question(self, topic: str, purpose: str, anchor: Question | None = None) -> Question | None:
         avoid = [q.prompt for q in self.state.questions.values() if q.topic == topic]
         try:
             qs = generation.generate_questions(topic, self.topics.get(topic, []), self.index, self.llm,
-                                               purpose=purpose, n=1, avoid=avoid)
+                                               purpose=purpose, n=1, avoid=avoid, anchor=anchor)
         except LLMError:
             return None
         if not qs:
@@ -84,12 +92,20 @@ class QuizController:
             else:
                 self._follow_up(q, attempt, fb)
         elif q.purpose in ("diagnostic", "reinforcement") and not self._asked(q.topic, "reassessment"):
-            nq = self._new_question(q.topic, "reassessment")
+            nq = self._new_question(q.topic, "reassessment", anchor=self._anchor(q))
             self._log(q, Decision(action=Action.REASSESS.value, topic=q.topic, source_chunk_ids=[],
                                   reason="Correct follow-up answer; check improvement with a new question.",
                                   policy="workflow"))
             self._enqueue(nq, fb)
         return fb
+
+    def _anchor(self, q: Question) -> Question:
+        """The question that started this follow-up chain: the most recent missed non-diagnostic one on the topic."""
+        for a in reversed(self.state.attempts):
+            prev = self.state.questions.get(a.question_id)
+            if prev and prev.topic == q.topic and not a.is_correct and prev.purpose != "diagnostic":
+                return prev
+        return q
 
     def _asked(self, topic: str, purpose: str) -> bool:
         return any(q.topic == topic and q.purpose == purpose for q in self.state.questions.values())
@@ -124,10 +140,10 @@ class QuizController:
                                   "supported": False}
             decision.source_chunk_ids = sorted(set(decision.source_chunk_ids) | set(fb.explanation["source_chunk_ids"]))
             self._log(q, decision)
-            self._enqueue(self._new_question(q.topic, "reinforcement"), fb)   # explanation is followed by a check
+            self._enqueue(self._new_question(q.topic, "reinforcement", anchor=self._anchor(q)), fb)   # explanation is followed by a check
         else:
             self._log(q, decision)
-            self._enqueue(self._new_question(q.topic, ACTION_TO_PURPOSE[decision.action]), fb)
+            self._enqueue(self._new_question(q.topic, ACTION_TO_PURPOSE[decision.action], anchor=self._anchor(q)), fb)
 
     def _log(self, q: Question, d: Decision):
         self.state.record_activity(ActivityRecord(topic=q.topic, action=d.action, policy=d.policy, reason=d.reason,

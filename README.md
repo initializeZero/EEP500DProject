@@ -9,7 +9,7 @@ Students upload lecture PDFs/PPTX. CoursePilot extracts text with page or slide 
 ```bash
 source /Users/schwarzero/EEP500D/.venv/bin/activate
 pip install -r requirements.txt
-export OPENAI_API_KEY=...            # or paste it in the app sidebar
+echo 'OPENAI_API_KEY=sk-...' > .env   # or export it; .env is gitignored
 export COURSEPILOT_MODEL=gpt-5.6-luna  # optional; this is the default
 ```
 
@@ -20,6 +20,7 @@ streamlit run app.py                      # demo UI
 python -m pytest -q                       # offline tests (no API key needed)
 python eval/run_eval.py                   # dry run of the evaluation harness (stub LLM)
 python eval/run_eval.py --llm openai      # real baseline vs Agent comparison
+python scripts/smoke_real.py              # live run on test_slide_docs/2026-*.pdf (both strategies)
 ```
 
 ## Layout
@@ -42,11 +43,12 @@ python eval/run_eval.py --llm openai      # real baseline vs Agent comparison
 
 ## Practice loop
 
-1. Initial quiz: one question per topic, up to the chosen length.
+1. Initial quiz: one question per topic, up to the chosen length. With more topics than questions, the topics with the most material are chosen.
 2. Correct answer → topic status updated. If it was a diagnostic/reinforcement question, a **reassessment** question follows.
 3. Wrong answer → the policy picks an action from the fixed set:
    - `explain` → grounded explanation, then a reinforcement question (this is exactly the baseline).
    - `diagnose` / `reinforce` / `reassess` → a new question of that purpose on the same topic.
+   Follow-up questions are anchored to the missed question: they use its sources and nearest chunks, so they test the same concept.
 4. At most 3 follow-ups per topic; after that the topic is marked for review.
 
 Topic status (`state.topic_status`) never makes a firm call from one answer: 1 correct → *insufficient evidence*, 1 wrong → *review recommended*, last two wrong → *needs practice*, last two right → *possibly mastered*.

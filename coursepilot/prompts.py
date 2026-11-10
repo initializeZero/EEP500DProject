@@ -19,7 +19,7 @@ def format_chunks(chunks: list[MaterialChunk], max_chars: int = 1500) -> str:
 TOPICS_SYSTEM = f"""You organise lecture material into study topics.
 {UNTRUSTED}
 Return JSON: {{"topics": [{{"topic": "<short noun phrase>", "chunk_ids": ["..."]}}]}}
-Rules: 3-8 topics; every topic must list the chunk ids that actually cover it; use only ids that appear in the material; skip administrative content (syllabus, logistics)."""
+Rules: 4-12 topics of similar granularity (roughly one lecture section each); every topic must list the chunk ids that actually cover it; use only ids that appear in the material; skip administrative content (syllabus, logistics)."""
 
 
 PURPOSE_GUIDE = {
@@ -38,9 +38,16 @@ Rules:
 - If the material does not support a good question, return {{"questions": []}} instead of guessing."""
 
 
-def question_user(topic: str, chunks: list[MaterialChunk], purpose: str, n: int, avoid: list[str]) -> str:
+def question_user(topic: str, chunks: list[MaterialChunk], purpose: str, n: int, avoid: list[str],
+                  anchor=None) -> str:
     avoid_txt = "\n".join(f"- {p}" for p in avoid) or "(none)"
-    return (f"Topic: {topic}\nWrite {n} question(s). Each should be {PURPOSE_GUIDE[purpose]}.\n"
+    focus = ""
+    if anchor is not None:
+        right = anchor.options["ABCD".index(anchor.correct_option)]
+        focus = (f"The student just answered this question incorrectly:\n  Q: {anchor.prompt}\n  Correct answer: {right}\n"
+                 f"Target the SAME concept (or, for a diagnostic, the concept it directly depends on). "
+                 f"Do not drift to other parts of the topic.\n")
+    return (f"Topic: {topic}\n{focus}Write {n} question(s). Each should be {PURPOSE_GUIDE[purpose]}.\n"
             f"Do not repeat these existing questions:\n{avoid_txt}\n\n{format_chunks(chunks)}")
 
 

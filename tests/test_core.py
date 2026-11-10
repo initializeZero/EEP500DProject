@@ -145,3 +145,18 @@ def test_full_practice_loop(course, index, fake_llm):
     assert gd["status"] == "possibly mastered"
     assert [a["action"] for a in s["activities"]] == ["explain", "reassess"]
     assert s["model_calls_by_purpose"]["agent_decision"] == 1
+
+
+# ---------------------------------------------------------------- follow-up focus / topic coverage
+def test_followup_material_is_anchored_to_missed_question(index):
+    from coursepilot.generation import select_chunks
+    missed = _q(topic="Gradient descent", prompt="What happens if the learning rate is too large?",
+                options=["slow", "overshoot and diverge", "zero", "none"], correct_option="B", source_chunk_ids=["L1_p4"])
+    chunks = select_chunks("Gradient descent", ["L1_p3", "L1_p4", "L1_p5"], index, anchor=missed, max_chunks=2)
+    assert chunks[0].chunk_id == "L1_p4" and len(chunks) == 2
+
+
+def test_initial_topics_prefer_substantial_topics(index, fake_llm):
+    topics = {"Intro": ["a"], "Big1": ["a", "b", "c"], "Small": ["a"], "Big2": ["a", "b"]}
+    ctl = QuizController(index, topics, fake_llm, RuleBasedPolicy(), n_initial=2)
+    assert ctl.initial_topics() == ["Big1", "Big2"]

@@ -7,3 +7,5 @@ data/sessions/
 data/uploads/
 eval/results/
 .env
+test_slide_docs/
+data/smoke/

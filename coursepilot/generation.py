@@ -12,10 +12,20 @@ from .retrieval import RetrievalIndex
 _STOP = set("the a an of to in and or for is are be by on with as at that this it its from which what".split())
 
 
-def extract_topics(chunks: list[MaterialChunk], llm: BaseLLM, max_chunks: int = 40) -> dict[str, list[str]]:
-    """Ask the model to group chunks into topics. Returns {topic: [chunk_id, ...]} with only valid ids."""
-    sample = chunks[:max_chunks]
-    data = llm.json_call(prompts.TOPICS_SYSTEM, prompts.format_chunks(sample, max_chars=600), purpose="topics")
+def extract_topics(chunks: list[MaterialChunk], llm: BaseLLM, chars_per_chunk: int = 300,
+                   budget_chars: int = 120_000) -> dict[str, list[str]]:
+    """Ask the model to group chunks into topics. Returns {topic: [chunk_id, ...]} with only valid ids.
+
+    Every chunk is shown (truncated) so topics cover all files; if that exceeds the budget,
+    chunks are sampled evenly across the whole course rather than taking the first N.
+    """
+    per = chars_per_chunk + 80
+    sample = chunks
+    if len(chunks) * per > budget_chars:
+        step = len(chunks) / (budget_chars // per)
+        sample = [chunks[int(i * step)] for i in range(budget_chars // per)]
+    data = llm.json_call(prompts.TOPICS_SYSTEM, prompts.format_chunks(sample, max_chars=chars_per_chunk),
+                         purpose="topics")
     valid = {c.chunk_id for c in chunks}
     topics: dict[str, list[str]] = {}
     for t in data.get("topics", []):
@@ -55,16 +65,44 @@ def validate_question(raw: dict, allowed_ids: set[str], chunks_by_id: dict[str, 
     return clean, ""
 
 
+def select_chunks(topic: str, chunk_ids: list[str], index: RetrievalIndex, anchor: Question | None = None,
+                  max_chunks: int = 6, offset: int = 0) -> list[MaterialChunk]:
+    """Material for one question.
+
+    - follow-up (anchor given): the missed question's sources plus the closest chunks to it,
+      so the new question stays on the concept the student got wrong;
+    - initial: an evenly spaced slice of the topic's chunks (shifted by `offset` for variety).
+    """
+    topic_chunks = index.get(chunk_ids)
+    if anchor is not None:
+        chosen = index.get(anchor.source_chunk_ids)
+        seen = {c.chunk_id for c in chosen}
+        in_topic = set(chunk_ids)
+        hits = index.search(f"{anchor.prompt} {anchor.options[OPTION_LETTERS.index(anchor.correct_option)]}", k=12)
+        hits.sort(key=lambda h: (h[0].chunk_id not in in_topic, -h[1]))   # prefer same-topic neighbours
+        for c, _ in hits:
+            if len(chosen) >= max_chunks:
+                break
+            if c.chunk_id not in seen:
+                chosen.append(c)
+                seen.add(c.chunk_id)
+        return chosen
+    if not topic_chunks:
+        return [c for c, _ in index.search(topic, k=3)]
+    if len(topic_chunks) <= max_chunks:
+        return topic_chunks
+    step = len(topic_chunks) / max_chunks
+    return [topic_chunks[(int(i * step) + offset) % len(topic_chunks)] for i in range(max_chunks)]
+
+
 def generate_questions(topic: str, chunk_ids: list[str], index: RetrievalIndex, llm: BaseLLM,
                        purpose: str = "initial", n: int = 1, avoid: list[str] | None = None,
-                       keep_flagged: bool = True) -> list[Question]:
-    chunks = index.get(chunk_ids)
-    if not chunks:  # fall back to retrieval by topic name
-        chunks = [c for c, _ in index.search(topic, k=3)]
+                       keep_flagged: bool = True, anchor: Question | None = None) -> list[Question]:
+    chunks = select_chunks(topic, chunk_ids, index, anchor=anchor, offset=len(avoid or []))
     if not chunks:
         return []
     data = llm.json_call(prompts.QUESTION_SYSTEM,
-                         prompts.question_user(topic, chunks, purpose, n, avoid or []),
+                         prompts.question_user(topic, chunks, purpose, n, avoid or [], anchor=anchor),
                          purpose=f"question:{purpose}")
     allowed = {c.chunk_id for c in chunks}
     out = []
