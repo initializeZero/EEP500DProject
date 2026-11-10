@@ -9,3 +9,4 @@ eval/results/
 .env
 test_slide_docs/
 data/smoke/
+/.vscode/
