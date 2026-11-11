@@ -28,6 +28,7 @@ class Feedback:
     explanation: dict | None = None
     next_question: Question | None = None
     notes: list[str] = field(default_factory=list)
+    retrieved_ids: list[str] | None = None
 
 
 class QuizController:
@@ -130,7 +131,9 @@ class QuizController:
                              retrieved=tuple(retrieved))
 
     def _follow_up(self, q: Question, attempt: Attempt, fb: Feedback):
-        decision = self.policy.decide(self._context(q, attempt))
+        context = self._context(q, attempt)
+        fb.retrieved_ids = [chunk.chunk_id for chunk in context.retrieved]
+        decision = self.policy.decide(context)
         fb.decision = decision
         if decision.action == Action.EXPLAIN.value:
             try:
