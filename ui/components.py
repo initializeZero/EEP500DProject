@@ -1,10 +1,18 @@
-"""Small, accessible visual components derived from session data."""
+"""Exam-paper visual components derived from session data.
+
+Every renderer escapes dynamic text before interpolating it into markup.
+"""
 from __future__ import annotations
 
+import re
 from collections import Counter
 from html import escape
 
 import streamlit as st
+
+from coursepilot.models import OPTION_LETTERS
+
+ACTIONS = ("explain", "diagnose", "reinforce", "reassess")
 
 
 def html(markup):
@@ -22,67 +30,158 @@ def icon(name, size=20):
         "check": '<path d="m5 12 4 4L19 6"/>',
         "branch": '<path d="M6 5v9a4 4 0 0 0 4 4h8M6 10h8a4 4 0 0 0 4-4V5"/><circle cx="6" cy="3" r="2"/><circle cx="18" cy="3" r="2"/><circle cx="20" cy="18" r="2"/>',
     }
-    return f'<svg xmlns="http://www.w3.org/2000/svg" width="{size}" height="{size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{paths.get(name, paths["book"])}</svg>'
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{size}" height="{size}" viewBox="0 0 24 24" fill="none" '
+            f'stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+            f'{paths.get(name, paths["book"])}</svg>')
+
+
+# ---- Page furniture ---------------------------------------------------------
+
+def exam_header(mode, ready, sample=False, files=None):
+    """Form fields under the masthead: course, connection mode, library size and an optional sample stamp."""
+    stamp = '<span class="stamp" title="Scripted sample: no API calls, not an evaluation result">Sample · not graded</span>' if sample else ''
+    files_field = f'<div class="field"><span>Files</span><strong>{files}</strong></div>' if files is not None else ''
+    html('<div class="exam-header">'
+         '<div class="field"><span>Course</span><strong>EE P 500D</strong></div>'
+         f'<div class="field"><span>Mode</span><strong><i class="ink-dot {"ready" if ready else ""}"></i>{escape(mode)}</strong></div>'
+         f'{files_field}<div class="field grow"></div>{stamp}</div>')
+
+
+PEN_UNDERLINE = ('<svg class="pen-underline" viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true">'
+                 '<path pathLength="1" d="M3 9 C55 4 110 11 165 7 S255 4 297 8"/></svg>')
+PEN_LOOP = ('<svg class="pen-loop" viewBox="0 0 300 110" preserveAspectRatio="none" aria-hidden="true">'
+            '<path pathLength="1" d="M40 72 C26 34 96 12 160 14 C228 16 292 40 280 74 C268 104 150 112 74 98 C30 90 14 62 52 36"/></svg>')
+RING = ('<svg class="ring" viewBox="0 0 44 44" aria-hidden="true">'
+        '<path pathLength="1" d="M23 4 C34 4 41 12 40 23 C39 34 30 41 19 40 C9 39 3 30 5 19 C7 10 15 4 27 6"/></svg>')
 
 
 def heading(title, subtitle, eyebrow=None):
-    if eyebrow:
-        html(f'<div class="eyebrow">{escape(eyebrow)}</div>')
-    st.title(title)
-    html(f'<p class="intro">{escape(subtitle)}</p>')
+    eyebrow_markup = f'<div class="eyebrow">{escape(eyebrow)}</div>' if eyebrow else ''
+    html(f'<div class="page-head">{eyebrow_markup}<h1>{escape(title)}</h1>{PEN_UNDERLINE}<p class="intro">{escape(subtitle)}</p></div>')
+
+
+def pen_circle(text):
+    """Inline words circled in red pen; the loop draws itself on load."""
+    return f'<span class="pen-circled">{escape(text)}{PEN_LOOP}</span>'
+
+
+def sticky_note(text, title='Note'):
+    """A taped yellow note for one short tip."""
+    html(f'<aside class="sticky-note"><span>{escape(title)}</span><p>{escape(text)}</p></aside>')
+
+
+def teacher_comment(correct, answered):
+    """Handwritten end-of-paper comment. A session comment, not a grade."""
+    if not answered:
+        return
+    ratio = correct / answered
+    text = ('Excellent work. Keep this pace.' if ratio >= .8 else
+            'Good effort. Reread the circled topics.' if ratio >= .5 else
+            "Let's go over these pages again.")
+    html(f'<div class="teacher-comment"><span class="tc-score">{correct}/{answered}</span>'
+         f'<p>{escape(text)}</p>{PEN_UNDERLINE}<small>Session comment · one session, not a grade</small></div>')
+
+
+def sheet_title(title, note=None):
+    note_markup = f'<span>{escape(note)}</span>' if note else ''
+    html(f'<div class="sheet-title"><strong>{escape(title)}</strong>{note_markup}</div>')
+
+
+def footer():
+    html('<div class="footer"><span>— End of section —</span><span>CoursePilot · EE P 500D</span></div>')
 
 
 def stat_cards(items):
-    cells = []
-    for name, value, detail, symbol in items:
-        cells.append(f'<div class="stat-card"><div class="stat-top">{icon(symbol)}<span>{escape(name)}</span></div>'
-                     f'<div class="stat-value">{escape(str(value))}</div><div class="stat-detail">{escape(detail)}</div></div>')
-    html('<div class="stat-grid">' + ''.join(cells) + '</div>')
+    """A joined tally box, like the score table on an exam cover. symbol is accepted for compatibility."""
+    cells = ''.join(f'<div class="tally-cell"><span class="tally-label">{escape(name)}</span>'
+                    f'<strong class="tally-value">{escape(str(value))}</strong><span class="tally-detail">{escape(detail)}</span></div>'
+                    for name, value, detail, _symbol in items)
+    html(f'<div class="tally">{cells}</div>')
 
 
-def process_map():
-    html(f'<div class="process-map"><div class="card-eyebrow">THE ADAPTIVE LOOP</div>'
-         '<h3>One answer.<br>A more useful next step.</h3>'
-         f'<div class="map-node map-source">{icon("book")}<span>Your course materials</span><span class="node-dot"></span></div>'
-         '<div class="map-connector"></div>'
-         f'<div class="map-node map-question">{icon("target")}<span>Practice a concept</span><span class="node-dot"></span></div>'
-         '<div class="map-connector branch-line"></div>'
-         '<div class="map-actions"><span>Explain</span><span>Diagnose</span><span>Reinforce</span><span>Reassess</span></div>'
-         '<p class="map-note">After a missed answer, the strategy chooses one follow-up.</p></div>')
+# ---- Answer sheet -----------------------------------------------------------
 
+def marked_options(options, correct, selected):
+    """Options as a graded bubble sheet. Returns markup so the cover specimen can reuse it."""
+    rows = []
+    for letter, text in zip(OPTION_LETTERS, options):
+        classes = ['opt']
+        mark = ''
+        if letter == selected:
+            classes.append('chosen')
+        if letter == correct:
+            classes.append('key')
+            mark = '<span class="pen-mark">✓</span>'
+        elif letter == selected:
+            classes.append('wrong')
+            mark = '<span class="pen-mark">✗</span>'
+        label = ' · '.join(filter(None, ['your answer' if letter == selected else '', 'answer key' if letter == correct else '']))
+        sr = f'<span class="sr-only"> ({label})</span>' if label else ''
+        ring = RING if letter == correct else ''
+        rows.append(f'<li class="{" ".join(classes)}"><span class="bubble">{letter}{ring}</span>'
+                    f'<span class="opt-text"><span class="ink">{escape(text)}</span>{sr}</span>{mark}</li>')
+    return '<ol class="marked-options">' + ''.join(rows) + '</ol>'
+
+
+def verdict(is_correct, citation=None):
+    """The grader's handwritten note in the corner of the sheet."""
+    if is_correct:
+        text = '✓ Correct'
+    else:
+        # "lec1_optimization.pdf, p. 4" reads as "lec1_optimization p. 4" in the margin.
+        short = re.sub(r'\.(pdf|pptx)\b,?', '', citation, flags=re.I) if citation else None
+        text = f'✗ See {short}' if short else '✗ Review this'
+    return f'<span class="verdict {"right" if is_correct else "wrong"}">{escape(text)}</span>'
+
+
+# ---- Grading table ----------------------------------------------------------
 
 def accuracy_ring(attempts):
+    """Score circled in red pen. Name kept for interface compatibility."""
     n = len(attempts)
     right = sum(a.is_correct for a in attempts)
-    ratio = right / n if n else 0
-    arc = 314.16 * ratio
-    label = f"{ratio:.0%}" if n else "—"
-    accessible = f"Session accuracy: {label}. {right} correct out of {n} answers."
-    html(f'<div class="ring-layout"><div class="ring" role="img" aria-label="{escape(accessible)}">'
-         '<svg viewBox="0 0 120 120" aria-hidden="true"><circle class="ring-track" cx="60" cy="60" r="50"/>'
-         f'<circle class="ring-value" cx="60" cy="60" r="50" stroke-dasharray="{arc:.2f} 314.16" style="--arc:{arc:.2f};opacity:{1 if ratio else 0}"/></svg>'
-         f'<div class="ring-text"><strong>{label}</strong><span>accuracy</span></div></div>'
-         f'<div class="ring-legend"><div><span class="legend-dot correct"></span><strong>{right}</strong> correct</div>'
-         f'<div><span class="legend-dot missed"></span><strong>{n - right}</strong> missed</div></div></div>')
+    accessible = f"Session score: {right} correct out of {n} answers." if n else "No answers graded yet."
+    figure = (f'<span class="num">{right}</span><span class="slash">/</span><span class="den">{n}</span>' if n
+              else '<span class="num muted">–</span>')
+    detail = f'{right / n:.0%} · {right} correct · {n - right} missed' if n else 'No marks yet'
+    html(f'<div class="score-mark{"" if n else " empty"}" role="img" aria-label="{escape(accessible)}">'
+         '<svg viewBox="0 0 200 120" aria-hidden="true" preserveAspectRatio="none">'
+         '<path class="pen-circle" pathLength="1" d="M38 70 C30 34 86 14 130 18 C172 22 190 50 180 78 C168 106 96 112 56 100 C26 91 18 62 44 38"/></svg>'
+         f'<div class="score-figure">{figure}</div></div><p class="score-detail">{escape(detail)}</p>')
 
 
 def attempt_trail(ctl):
     attempts = ctl.state.attempts
+    start = max(0, len(attempts) - 10)
+    shown = list(enumerate(attempts[start:], start=start + 1))
+    heads = ''.join(f'<th scope="col">{i}</th>' for i, _ in shown) or ''.join('<th scope="col">·</th>' for _ in range(5))
+    marks = []
+    for i, a in shown:
+        title = escape(f"Question {i} · {a.topic} · {'Correct' if a.is_correct else 'Missed'}", quote=True)
+        marks.append(f'<td class="{"right" if a.is_correct else "wrong"}" title="{title}">{"✓" if a.is_correct else "✗"}</td>')
+    marks = ''.join(marks) or ''.join('<td></td>' for _ in range(5))
+    html('<div class="grade-scroll"><table class="grade-table" aria-label="Recent answers">'
+         f'<tr><th scope="row">Q</th>{heads}</tr><tr><th scope="row">Mark</th>{marks}</tr></table></div>')
     if not attempts:
-        html('<div class="empty-trail"><span></span><span></span><span></span><span></span><span></span></div>'
-             '<p class="small-note">Your answer history will appear here.</p>')
-        return
-    cells = []
-    start = max(0, len(attempts) - 24)
-    for i, a in enumerate(attempts[start:], start=start + 1):
-        result = "Correct" if a.is_correct else "Missed"
-        title = escape(f"Question {i} · {a.topic} · {result}", quote=True)
-        cells.append(f'<span class="trail-cell {"correct" if a.is_correct else "missed"}" tabindex="0" title="{title}" aria-label="{title}">{i}{"✓" if a.is_correct else "×"}</span>')
-    html('<div class="attempt-trail" aria-label="Recent answers">' + ''.join(cells) + '</div>')
-    st.caption("Recent answers · ✓ correct · × missed")
+        html('<p class="small-note">Marks appear here as you answer.</p>')
+
+
+def initial_progress(ctl):
+    initial_ids = {q.question_id for q in ctl.state.questions.values() if q.purpose == "initial"}
+    answered = len({a.question_id for a in ctl.state.attempts} & initial_ids)
+    n = len(initial_ids)
+    bubbles = ''.join(f'<span class="{"filled" if i < answered else ""}"></span>' for i in range(n))
+    html(f'<div class="pass-row" role="img" aria-label="{answered} of {n} initial questions answered">'
+         f'<span class="pass-label">Initial pass</span><span class="pass-bubbles">{bubbles}</span>'
+         f'<strong>{answered}/{n}</strong></div>'
+         f'<p class="small-note">{len(ctl.queue)} queued · follow-ups adapt to your answers</p>')
+
+
+STAMPS = {"needs practice": "red", "review recommended": "red soft", "possibly mastered": "blue"}
 
 
 def topic_chart(ctl, topics=None):
+    rows = []
     for t in ctl.state.topics.values():
         if topics and t.topic not in topics:
             continue
@@ -90,21 +189,12 @@ def topic_chart(ctl, topics=None):
         n = len(attempts)
         right = sum(a.is_correct for a in attempts)
         width = 100 * right / n if n else 0
-        tone = "amber" if t.status in {"needs practice", "review recommended"} else ""
-        html(f'<div class="topic-item"><div class="topic-label"><span>{escape(t.topic)}</span>'
-             f'<strong>{right}/{n}</strong></div><div class="evidence-track" role="img" aria-label="{escape(t.topic)}: {right} correct out of {n} answers">'
-             f'<span style="width:{width:.2f}%"></span></div><div class="topic-foot"><span class="status {tone}">{escape(t.status.capitalize())}</span></div></div>')
-    st.caption("Bars show correct answers, not mastery. Topic signals reflect this session only.")
-
-
-def initial_progress(ctl):
-    initial_ids = {q.question_id for q in ctl.state.questions.values() if q.purpose == "initial"}
-    answered = {a.question_id for a in ctl.state.attempts} & initial_ids
-    n = len(initial_ids)
-    cells = ''.join(f'<span class="{"complete" if i < len(answered) else ""}"></span>' for i in range(n))
-    html(f'<div class="progress-label"><span>Initial pass</span><strong>{len(answered)} / {n}</strong></div>'
-         f'<div class="pass-track" role="img" aria-label="{len(answered)} of {n} initial questions answered">{cells}</div>')
-    st.caption(f"{len(ctl.queue)} queued · Follow-ups adapt to your answers")
+        rows.append(f'<div class="topic-row"><div class="topic-line"><span>{escape(t.topic)}</span><strong>{right}/{n}</strong></div>'
+                    f'<div class="highlight-track" role="img" aria-label="{escape(t.topic)}: {right} correct out of {n} answers">'
+                    f'<span style="width:{width:.2f}%"></span></div>'
+                    f'<span class="stamp small {STAMPS.get(t.status, "")}">{escape(t.status)}</span></div>')
+    html(''.join(rows))
+    st.caption("Highlight length = correct answers, not mastery. Signals cover this session only.")
 
 
 def material_chart(chunks):
@@ -112,12 +202,10 @@ def material_chart(chunks):
     for c in chunks:
         by_file.setdefault(c.file_name, set()).add(c.page_or_slide)
     maximum = max(map(len, by_file.values()), default=1)
-    rows = []
-    for name, pages in by_file.items():
-        width = 100 * len(pages) / maximum
-        rows.append(f'<div class="material-row"><div class="material-row-label">{icon("file", 17)}<span>{escape(name)}</span><strong>{len(pages)}</strong></div>'
-                    f'<div class="material-track"><span style="width:{width:.2f}%"></span></div></div>')
-    html('<div class="material-chart" aria-label="Usable pages or slides by file">' + ''.join(rows) + '</div>')
+    rows = ''.join(f'<div class="topic-row"><div class="topic-line"><span>{escape(name)}</span><strong>{len(pages)} pp.</strong></div>'
+                   f'<div class="highlight-track"><span style="width:{100 * len(pages) / maximum:.2f}%"></span></div></div>'
+                   for name, pages in by_file.items())
+    html(f'<div aria-label="Usable pages or slides by file">{rows}</div>')
     st.caption("Pages / slides containing usable text")
 
 
@@ -127,15 +215,14 @@ def activity_chart(activities):
     if not total:
         html('<div class="empty-state">No follow-up activities were needed in this session.</div>')
         return
-    segments = ''.join(f'<span class="activity-{action}" style="width:{100 * counts[action] / total:.2f}%" title="{action}: {counts[action]}"></span>'
-                       for action in ("explain", "diagnose", "reinforce", "reassess") if counts[action])
-    html('<div class="activity-stack" role="img" aria-label="Follow-up activity distribution">' + segments + '</div>'
-         '<div class="activity-legend">' + ''.join(f'<div><span class="legend-dot activity-{action}"></span><span>{action.capitalize()}</span><strong>{counts[action]}</strong></div>'
-         for action in ("explain", "diagnose", "reinforce", "reassess")) + '</div>')
+    segments = ''.join(f'<span class="act-{a}" style="width:{100 * counts[a] / total:.2f}%" title="{a}: {counts[a]}"></span>'
+                       for a in ACTIONS if counts[a])
+    legend = ''.join(f'<div><i class="act-{a}"></i><span>{a.capitalize()}</span><strong>{counts[a]}</strong></div>' for a in ACTIONS)
+    html(f'<div class="act-stack" role="img" aria-label="Follow-up activity distribution">{segments}</div><div class="act-legend">{legend}</div>')
 
 
 def activity_timeline(activities):
-    for i, activity in enumerate(activities):
-        html(f'<div class="timeline-item"><div class="timeline-dot">{i + 1}</div><div><div class="timeline-title">'
-             f'{escape(activity["action"].capitalize())}<span>{escape(activity["policy"])}</span></div>'
-             f'<strong>{escape(activity["topic"])}</strong><p>{escape(activity["reason"])}</p></div></div>')
+    entries = ''.join(f'<li><span class="entry-no">{i + 1:02d}</span><div><div class="entry-title">{escape(a["action"].capitalize())}'
+                      f'<span>{escape(a["policy"])}</span></div><strong>{escape(a["topic"])}</strong><p>{escape(a["reason"])}</p></div></li>'
+                      for i, a in enumerate(activities))
+    html(f'<ol class="lab-entries">{entries}</ol>')
