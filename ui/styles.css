@@ -35,8 +35,9 @@ html, body, .stApp, input, button, textarea, select { font-family: var(--sans); 
 [data-testid="stCaptionContainer"] p { color: var(--pencil); font-size: 13.5px; line-height: 1.6; }
 [data-testid="stWidgetLabel"] p { font-size: 14px!important; font-weight: 600; color: var(--ink); }
 h1, h2, h3 { font-family: var(--sans)!important; color: var(--ink)!important; }
-.block-container { position: relative; max-width: 1240px; padding: 1.1rem 3rem 2rem 4.2rem; min-height: 100vh; flex-shrink: 0; perspective: 1800px;
-  background: color-mix(in srgb, var(--paper) 78%, transparent); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px);
+/* No backdrop-filter / perspective here: either would trap the fixed desk toolbar inside the column. */
+.block-container { position: relative; max-width: 1240px; padding: 1.1rem 3rem 5.5rem 4.2rem; min-height: 100vh; flex-shrink: 0;
+  background: color-mix(in srgb, var(--paper) 84%, transparent);
   box-shadow: 0 0 0 1px #ebe7dc, 0 20px 60px -30px #1b213026; }
 .block-container::before { content: ""; position: absolute; top: 0; bottom: 0; left: 2.2rem; width: 1px; background: var(--margin); box-shadow: 4px 0 0 #f4d3cf;
   transform-origin: top; animation: draw-down 1.1s var(--ease) .1s both; }
@@ -51,9 +52,20 @@ header[data-testid="stHeader"] { background: transparent; height: 0; }
 /* ---- Masthead and folder-divider tabs ---- */
 [data-testid="stSidebar"], [data-testid="stSidebarCollapsedControl"] { display: none; }
 .st-key-masthead { position: relative; gap: 26px!important; padding-top: 10px; border-bottom: 2px solid var(--ink); animation: fade-in .5s ease both; }
-.brand { font-weight: 700; font-size: 26px; letter-spacing: -.035em; line-height: 1; white-space: nowrap; padding-bottom: 14px; }
-.brand-tick { font-family: var(--hand); font-weight: 700; color: var(--red); font-size: 34px; margin-left: 3px; display: inline-block; transform: rotate(-8deg) translateY(2px);
-  animation: pen-write .5s var(--ease) .5s both; }
+.st-key-masthead [data-testid="stMarkdownContainer"], .st-key-masthead [data-testid="stMarkdown"] { margin-bottom: 0!important; }
+.brand { display: flex; align-items: center; gap: 12px; padding-bottom: 12px; white-space: nowrap; }
+.brand-mark { width: 50px; height: 50px; flex-shrink: 0; overflow: visible; transform: rotate(-4deg); animation: drop-in .7s var(--spring) .1s both; }
+.brand-mark .sheet { fill: var(--sheet); stroke: var(--ink); stroke-width: 2.2; }
+.brand-mark circle { fill: none; stroke: var(--ink); stroke-width: 1.8; }
+.brand-mark circle.filled { fill: var(--graphite); stroke: var(--graphite); animation: fill-bubble .3s ease .55s both; }
+.brand-mark .tick { fill: none; stroke: var(--red); stroke-width: 4.2; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 0;
+  animation: draw .55s var(--ease) .8s both; }
+.brand-words { display: flex; flex-direction: column; gap: 4px; }
+.brand-name { font-size: 29px; font-weight: 400; letter-spacing: -.035em; line-height: 1; }
+.brand-name b { font-weight: 700; padding: 0 2px 0 1px; background: linear-gradient(100deg, transparent 2%, var(--hl) 4%, var(--hl) 95%, transparent 98%) no-repeat 0 72% / 100% 46%;
+  animation: hl-swipe .6s var(--ease) 1.05s both; }
+.brand-sub { font-family: var(--mono); font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--pencil); }
+.brand:hover .brand-mark { transform: rotate(-8deg) scale(1.04); transition: transform .3s var(--spring); }
 
 .st-key-workspace_nav { flex: 1; min-width: 0; counter-reset: tab; gap: 4px!important; overflow-x: auto; scrollbar-width: none; padding-top: 10px; }
 .st-key-workspace_nav::-webkit-scrollbar { display: none; }
@@ -74,27 +86,25 @@ header[data-testid="stHeader"] { background: transparent; height: 0; }
 .stApp [data-testid="stMain"] .st-key-workspace_nav .stButton button[kind="primary"]::before { color: var(--red); }
 .stApp [data-testid="stMain"] .st-key-workspace_nav .stButton button:focus-visible { outline-offset: -4px; }
 
-/* Info strip: exam-header fields left, Settings / New session right. */
-.st-key-info_strip { border-bottom: 1px solid var(--ink); padding: 4px 0; animation: fade-in .5s ease .15s both; }
-.st-key-info_strip > div:first-child { flex: 1; min-width: 0; }
-.st-key-info_strip [data-testid="stMarkdownContainer"], .st-key-info_strip [data-testid="stMarkdown"] { margin-bottom: 0!important; }
-.st-key-masthead_tools { gap: 8px!important; }
-.stApp [data-testid="stMain"] .st-key-masthead_tools .stButton button, .stApp .st-key-workspace_preferences button {
-  min-height: 38px; padding: 0 14px; border-radius: 4px; background: transparent; border: 1.5px solid var(--ink); color: var(--ink); box-shadow: none; }
-.stApp [data-testid="stMain"] .st-key-masthead_tools .stButton button:hover, .stApp .st-key-workspace_preferences button:hover { background: var(--hl-soft); color: var(--ink); border-color: var(--ink); }
-.st-key-masthead_tools button p, .st-key-workspace_preferences button p { font-size: 14px!important; font-weight: 600; }
+/* Desk toolbar: status, Settings and New session float in the bottom-right corner, out of the reading flow. */
+.st-key-desk_tools { position: fixed; right: 22px; bottom: 18px; z-index: 60; width: auto!important; gap: 8px!important; padding: 6px 6px 6px 16px;
+  background: var(--sheet); border: 1.5px solid var(--ink); border-radius: 999px; box-shadow: 4px 4px 0 var(--rule), 0 14px 28px -18px #1b213066;
+  animation: rise .5s var(--ease) .8s both; }
+.st-key-desk_tools [data-testid="stMarkdownContainer"], .st-key-desk_tools [data-testid="stMarkdown"] { margin-bottom: 0!important; }
+.desk-status { display: flex; align-items: center; gap: 7px; font-size: 13px; font-weight: 600; white-space: nowrap; color: var(--graphite); }
+.desk-status .sep { color: var(--faint); }
+.desk-status .stamp { margin: 0 0 0 6px; }
+.stApp [data-testid="stMain"] .st-key-desk_tools .stButton button, .stApp .st-key-workspace_preferences button {
+  min-height: 34px; padding: 0 14px; border-radius: 999px; background: transparent; border: 1.5px solid var(--ink); color: var(--ink); box-shadow: none; }
+.stApp [data-testid="stMain"] .st-key-desk_tools .stButton button:hover, .stApp .st-key-workspace_preferences button:hover { background: var(--hl-soft); color: var(--ink); border-color: var(--ink); }
+.st-key-desk_tools button p, .st-key-workspace_preferences button p { font-size: 13.5px!important; font-weight: 600; }
 
 /* Secondary menus share the sheet language. */
 [data-testid="stPopoverBody"] { border: 1.5px solid var(--ink); border-radius: 4px; box-shadow: 5px 5px 0 var(--rule); background: var(--sheet); min-width: 340px; padding: 18px 20px; }
 [data-testid="stPopoverBody"] .sheet-title { margin-top: 4px; }
 [data-testid="stPopoverBody"] [data-testid="stRadio"] label p { font-size: 15px; }
 
-/* ---- Exam header strip ---- */
-.exam-header { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; padding: 4px 0; }
-.exam-header .field { display: flex; align-items: baseline; gap: 9px; }
-.exam-header .field.grow { flex: 1; }
-.exam-header .field span { font-family: var(--mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--pencil); }
-.exam-header .field strong { display: inline-flex; align-items: center; gap: 7px; font-size: 14px; font-weight: 600; }
+/* ---- Status marks ---- */
 .ink-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--red); }
 .ink-dot.ready { background: var(--blue); }
 .stamp { display: inline-block; font-family: var(--mono); font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--red);
@@ -189,8 +199,8 @@ div[class*="st-key-sheet_"], .specimen {
 .cover-title .line:nth-child(2) { animation-delay: .35s; }
 .cover-title .line:nth-child(3) { animation-delay: .5s; }
 .pen-circled { position: relative; display: inline-block; }
-.pen-loop { position: absolute; left: -5%; top: -14%; width: 112%; height: 130%; overflow: visible; pointer-events: none; }
-.pen-loop path { stroke-width: 3; animation: draw 1s var(--ease) 1s both; }
+.pen-loop { position: absolute; left: -9%; top: -26%; width: 118%; height: 152%; overflow: visible; pointer-events: none; }
+.pen-loop path { stroke-width: 5; stroke-linejoin: round; animation: draw 1.1s var(--ease) 1s both; }
 p.cover-lead { font-size: 19px; line-height: 1.55; color: var(--graphite); max-width: 36ch; margin: 0 0 22px; animation: rise .6s var(--ease) .75s both; }
 .st-key-cover_actions { animation: rise .6s var(--ease) .9s both; }
 .stApp [data-testid="stMain"] .st-key-cover_actions .stButton button { min-height: 50px; padding: 0 22px; }
@@ -211,8 +221,11 @@ p.specimen-q { font-weight: 600; font-size: 21px; line-height: 1.3; margin: 12px
 .how-steps strong { font-size: 16px; font-weight: 600; }
 .how-steps span { font-size: 14px; line-height: 1.5; color: var(--pencil); }
 .st-key-lab_strip { margin-top: 14px; padding: 10px 0; border-top: 1px dotted var(--rule); animation: fade-in .6s ease 1.8s both; }
-p.strip { margin: 0; font-size: 15px; color: var(--graphite); }
-p.strip span { font-family: var(--mono); font-size: 11.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--red); margin-right: 12px; }
+.st-key-lab_strip [data-testid="stMarkdownContainer"], .st-key-lab_strip [data-testid="stMarkdown"] { margin-bottom: 0!important; }
+.st-key-lab_strip .stButton button { min-height: 32px!important; }
+p.strip { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 12px; margin: 0; font-size: 15px; line-height: 1.5; color: var(--graphite); }
+p.strip span { font-family: var(--mono); font-size: 11.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--red); }
+.strip-icon { display: inline-grid; place-items: center; width: 32px; height: 32px; border: 1.5px solid var(--ink); border-radius: 50%; color: var(--red); background: var(--sheet); transform: rotate(-6deg); }
 
 /* ---- Question sheet ---- */
 .st-key-sheet_question { border-top: 3px solid var(--ink)!important; }
@@ -345,7 +358,7 @@ p.small-note { font-size: 13px; color: var(--pencil); line-height: 1.6; margin: 
 @keyframes fade-in { from { opacity: 0; } }
 @keyframes rise { from { opacity: 0; transform: translateY(14px); } }
 @keyframes sheet-in { from { opacity: 0; transform: translateY(10px); } }
-@keyframes page-turn { from { opacity: 0; transform: translateY(18px) rotateX(5deg); filter: blur(3px); } 60% { filter: blur(0); } }
+@keyframes page-turn { from { opacity: 0; transform: perspective(1800px) translateY(18px) rotateX(5deg); filter: blur(3px); } 60% { filter: blur(0); } }
 @keyframes drop-in { from { opacity: 0; transform: translateY(-28px) rotate(6deg); } }
 @keyframes note-in { from { opacity: 0; transform: translateY(-14px) rotate(-7deg); } }
 @keyframes stamp { from { opacity: 0; transform: scale(1.6) rotate(-10deg); } }
@@ -353,6 +366,7 @@ p.small-note { font-size: 13px; color: var(--pencil); line-height: 1.6; margin: 
 @keyframes draw { from { stroke-dashoffset: 1; } }
 @keyframes draw-down { from { transform: scaleY(0); } }
 @keyframes strike { from { background-size: 0% 2px; } }
+@keyframes hl-swipe { from { background-size: 0% 46%; } }
 @keyframes fill-bubble { from { background: transparent; color: var(--ink); border-color: var(--ink); } }
 @keyframes pen-write { from { opacity: 0; clip-path: inset(0 100% 0 0); } to { opacity: 1; clip-path: inset(0 -10% 0 -10%); } }
 
@@ -371,27 +385,28 @@ p.small-note { font-size: 13px; color: var(--pencil); line-height: 1.6; margin: 
   .tally-value { font-size: 30px; }
   .tally-cell { padding: 10px 12px; }
   .st-key-document_page { padding: 18px; }
-  .exam-header { gap: 4px 14px; }
-  .exam-header .field:first-child, .exam-header .field.grow { display: none; }
+
   .how-steps { grid-template-columns: 1fr; gap: 14px; }
   p.cover-lead { font-size: 17px; }
   /* The masthead stays a row: brand + tools on top, tabs scrolling sideways underneath. */
-  [data-testid="stMain"] :is(.st-key-masthead, .st-key-workspace_nav, .st-key-masthead_tools, .st-key-cover_actions, .st-key-lab_strip) { flex-direction: row!important; }
+  [data-testid="stMain"] :is(.st-key-masthead, .st-key-workspace_nav, .st-key-desk_tools, .st-key-cover_actions, .st-key-lab_strip) { flex-direction: row!important; }
   [data-testid="stMain"] :is(.st-key-masthead, .st-key-workspace_nav) { align-items: flex-end!important; }
   .st-key-masthead { flex-wrap: wrap!important; gap: 8px 10px!important; }
-  .st-key-masthead > div, .st-key-workspace_nav > div, .st-key-masthead_tools > div { width: auto!important; flex: 0 0 auto!important; }
+  .st-key-masthead > div, .st-key-workspace_nav > div, .st-key-desk_tools > div { width: auto!important; flex: 0 0 auto!important; }
   .st-key-masthead > div:has(> .st-key-workspace_nav) { order: 3; flex: 1 0 100%!important; width: 100%!important; min-width: 0; }
   .st-key-workspace_nav { flex-wrap: nowrap!important; padding-right: 36px!important;
     -webkit-mask-image: linear-gradient(90deg, #000 88%, transparent); mask-image: linear-gradient(90deg, #000 88%, transparent); }
-  [data-testid="stMain"] .st-key-info_strip { flex-direction: row!important; align-items: center!important; flex-wrap: nowrap!important; }
-  .st-key-info_strip > div:has(> .st-key-masthead_tools) { width: auto!important; flex: 0 0 auto!important; }
-  .st-key-masthead_tools { flex-wrap: nowrap!important; }
-  .st-key-masthead_tools button p { display: none; }
+  .st-key-desk_tools { left: 12px; right: 12px; bottom: 12px; align-items: center!important; flex-wrap: nowrap!important; justify-content: space-between; }
+  .st-key-desk_tools button p { display: none; }
+  .desk-status .stamp { display: none; }
   .stApp [data-testid="stMain"] .st-key-workspace_nav .stButton button { padding: 0 14px; min-height: 42px; }
   .stApp [data-testid="stMain"] .st-key-workspace_nav .stButton button[kind="primary"] { min-height: 48px; }
   .stApp [data-testid="stMain"] .st-key-workspace_nav .stButton button p { font-size: 15px!important; }
-  .stApp [data-testid="stMain"] .st-key-masthead_tools .stButton button, .stApp .st-key-workspace_preferences button { padding: 0 10px; }
-  .brand { padding-bottom: 8px; font-size: 23px; }
+  .stApp [data-testid="stMain"] .st-key-desk_tools .stButton button, .stApp .st-key-workspace_preferences button { padding: 0 10px; }
+  .brand { padding-bottom: 8px; gap: 9px; }
+  .brand-mark { width: 38px; height: 38px; }
+  .brand-name { font-size: 23px; }
+  .brand-sub { display: none; }
   .st-key-cover_actions, .st-key-lab_strip { flex-wrap: wrap!important; }
   .st-key-cover_actions > div, .st-key-lab_strip > div { width: auto!important; }
   [data-testid="stPopoverBody"] { min-width: 0; }

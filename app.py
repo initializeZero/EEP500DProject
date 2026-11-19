@@ -18,7 +18,7 @@ from coursepilot.parsing import MAX_FILES, ParseError, parse_files
 from coursepilot.policy import AgentPolicy, RuleBasedPolicy
 from coursepilot.retrieval import RetrievalIndex
 from coursepilot.workflow import QuizController
-from ui.components import (html, heading, sheet_title, exam_header, footer, stat_cards, marked_options, verdict,
+from ui.components import (html, brand, heading, sheet_title, desk_status, footer, icon, stat_cards, marked_options, verdict,
                            pen_circle, sticky_note, teacher_comment, accuracy_ring, attempt_trail, topic_chart,
                            initial_progress, material_chart, activity_chart, activity_timeline)
 from ui.demo import create_demo
@@ -166,7 +166,7 @@ if view not in sections:
     view = 'overview'
 
 with st.container(key='masthead', horizontal=True, vertical_alignment='bottom', gap='medium', wrap=True):
-    st.markdown('<div class="brand">CoursePilot<span class="brand-tick">✓</span></div>', unsafe_allow_html=True, width='content')
+    st.markdown(brand(), unsafe_allow_html=True, width='content')
     with st.container(key='workspace_nav', horizontal=True, vertical_alignment='bottom', gap=None, wrap=False):
         for dest, (label, _) in sections.items():
             st.button(label, key=f'nav_{dest}', type='primary' if dest == view else 'secondary',
@@ -184,28 +184,27 @@ setTimeout(() => {{
 }}, 120);
 </script>""", unsafe_allow_javascript=True)
 
-# Info strip under the tabs: exam-header fields on the left, workspace tools on the right.
-with st.container(key='info_strip', horizontal=True, vertical_alignment='center', gap='medium'):
+# Desk toolbar: low-priority status and tools, pinned to the bottom-right corner by CSS so they never take page space.
+with st.container(key='desk_tools', horizontal=True, vertical_alignment='center', gap='small', width='content'):
     info = st.empty()
-    with st.container(key='masthead_tools', horizontal=True, horizontal_alignment='right', vertical_alignment='center', width='content'):
-        with st.popover('Settings', icon=':material/tune:', key='workspace_preferences'):
-            sheet_title('Settings', 'locked during practice' if active else 'used when practice starts')
-            strategy = st.radio('Follow-up strategy', ['Agent', 'Rule-based baseline'], key='strategy', disabled=active,
-                                help='Agent selects the follow-up. The baseline always explains, then reinforces.')
-            n_initial = st.slider('Initial questions', 3, 8, key='initial_count', disabled=active)
-            st.caption('Extra questions may follow a missed answer.')
-            sheet_title('Model')
-            api_key = st.text_input('OpenAI API key', type='password', value=os.environ.get('OPENAI_API_KEY', ''), disabled=active)
-            model = st.text_input('Model', value=DEFAULT_MODEL, disabled=active)
-            st.caption('Question generation uses your API account. Grading never calls a model.')
-        if has_materials:
-            st.button('New session', icon=':material/add:', on_click=reset_session, key='new_session',
-                      help='Clears this session. Download your report first to keep it.')
+    with st.popover('Settings', icon=':material/tune:', key='workspace_preferences'):
+        sheet_title('Settings', 'locked during practice' if active else 'used when practice starts')
+        strategy = st.radio('Follow-up strategy', ['Agent', 'Rule-based baseline'], key='strategy', disabled=active,
+                            help='Agent selects the follow-up. The baseline always explains, then reinforces.')
+        n_initial = st.slider('Initial questions', 3, 8, key='initial_count', disabled=active)
+        st.caption('Extra questions may follow a missed answer.')
+        sheet_title('Model')
+        api_key = st.text_input('OpenAI API key', type='password', value=os.environ.get('OPENAI_API_KEY', ''), disabled=active)
+        model = st.text_input('Model', value=DEFAULT_MODEL, disabled=active)
+        st.caption('Question generation uses your API account. Grading never calls a model.')
+    if has_materials:
+        st.button('New session', icon=':material/add:', on_click=reset_session, key='new_session',
+                  help='Clears this session. Download your report first to keep it.')
 
 mode = 'Offline sample' if ss.get('demo') else 'API key configured' if api_key.strip() else 'API key needed'
 label, number = sections[view]
 with info:
-    exam_header(mode, bool(api_key.strip() or ss.get('demo')), sample=bool(ss.get('demo')),
+    desk_status(mode, bool(api_key.strip() or ss.get('demo')), sample=bool(ss.get('demo')),
                 files=len({c.file_name for c in ss.chunks}) if has_materials else None)
 
 
@@ -215,7 +214,7 @@ def page_cover():
     """First visit: one headline, one action, one example. Everything else is skimmable."""
     left, right = st.columns([1.15, 1], gap='large', vertical_alignment='center')
     with left, st.container(key='cover_copy'):
-        html('<div class="cover-eyebrow">Practice exam generator · EE P 500D</div>'
+        html('<div class="cover-eyebrow">Practice exam generator</div>'
              '<h1 class="cover-title"><span class="line">Practice from</span>'
              f'<span class="line">{pen_circle("your own")}</span><span class="line">lectures.</span></h1>'
              '<p class="cover-lead">Upload your slides. Answer one question at a time. '
@@ -237,7 +236,8 @@ def page_cover():
          '<li><b>2</b><strong>Answer on the bubble sheet</strong><span>A miss triggers one follow-up chosen for you.</span></li>'
          '<li><b>3</b><strong>Read the marked paper</strong><span>Each mark links to the page to reread.</span></li></ol>')
     with st.container(key='lab_strip', horizontal=True, vertical_alignment='center'):
-        html('<p class="strip"><span>Agent Lab</span>Compare the Agent with the rule-based baseline and replay each decision.</p>')
+        html(f'<p class="strip"><b class="strip-icon">{icon("branch", 18)}</b><span>Agent Lab</span>'
+             'Compare the Agent with the rule-based baseline and replay each decision.</p>')
         st.button('Open Agent Lab', type='tertiary', icon=':material/arrow_forward:', icon_position='right', on_click=navigate, args=('lab',))
 
 

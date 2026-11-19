@@ -37,22 +37,31 @@ def icon(name, size=20):
 
 # ---- Page furniture ---------------------------------------------------------
 
-def exam_header(mode, ready, sample=False, files=None):
-    """Form fields under the masthead: course, connection mode, library size and an optional sample stamp."""
-    stamp = '<span class="stamp" title="Scripted sample: no API calls, not an evaluation result">Sample · not graded</span>' if sample else ''
-    files_field = f'<div class="field"><span>Files</span><strong>{files}</strong></div>' if files is not None else ''
-    html('<div class="exam-header">'
-         '<div class="field"><span>Course</span><strong>EE P 500D</strong></div>'
-         f'<div class="field"><span>Mode</span><strong><i class="ink-dot {"ready" if ready else ""}"></i>{escape(mode)}</strong></div>'
-         f'{files_field}<div class="field grow"></div>{stamp}</div>')
+def desk_status(mode, ready, sample=False, files=None):
+    """Compact status for the floating desk toolbar: connection mode, library size, sample stamp."""
+    stamp = '<span class="stamp small red" title="Scripted sample: no API calls, not an evaluation result">Sample · not graded</span>' if sample else ''
+    files_text = f'<span class="sep">·</span><span>{files} file{"s" if files != 1 else ""}</span>' if files is not None else ''
+    html(f'<div class="desk-status"><i class="ink-dot {"ready" if ready else ""}"></i><span>{escape(mode)}</span>{files_text}{stamp}</div>')
 
 
 PEN_UNDERLINE = ('<svg class="pen-underline" viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true">'
                  '<path pathLength="1" d="M3 9 C55 4 110 11 165 7 S255 4 297 8"/></svg>')
 PEN_LOOP = ('<svg class="pen-loop" viewBox="0 0 300 110" preserveAspectRatio="none" aria-hidden="true">'
-            '<path pathLength="1" d="M40 72 C26 34 96 12 160 14 C228 16 292 40 280 74 C268 104 150 112 74 98 C30 90 14 62 52 36"/></svg>')
+            '<path pathLength="1" d="M236 16 C292 26 304 82 236 98 C170 113 70 110 26 88 C-6 70 6 30 70 16 C130 3 214 4 282 30"/></svg>')
 RING = ('<svg class="ring" viewBox="0 0 44 44" aria-hidden="true">'
         '<path pathLength="1" d="M23 4 C34 4 41 12 40 23 C39 34 30 41 19 40 C9 39 3 30 5 19 C7 10 15 4 27 6"/></svg>')
+
+
+def brand():
+    """Logo: a mini bubble sheet with one filled answer and a red tick, plus a two-weight wordmark."""
+    return ('<div class="brand" role="img" aria-label="CoursePilot">'
+            '<svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">'
+            '<rect class="sheet" x="3" y="5" width="34" height="40" rx="3"/>'
+            '<circle cx="13" cy="17" r="4.2"/><circle class="filled" cx="27" cy="17" r="4.2"/>'
+            '<circle cx="13" cy="31" r="4.2"/><circle cx="27" cy="31" r="4.2"/>'
+            '<path class="tick" pathLength="1" d="M17 27 C20 31 22 34 24 37 C29 26 36 14 46 3"/></svg>'
+            '<span class="brand-words"><span class="brand-name">Course<b>Pilot</b></span>'
+            '<span class="brand-sub">Practice exams from your slides</span></span></div>')
 
 
 def heading(title, subtitle, eyebrow=None):
@@ -88,7 +97,7 @@ def sheet_title(title, note=None):
 
 
 def footer():
-    html('<div class="footer"><span>— End of section —</span><span>CoursePilot · EE P 500D</span></div>')
+    html('<div class="footer"><span>— End of section —</span><span>CoursePilot · an EE P 500D agent project</span></div>')
 
 
 def stat_cards(items):
