@@ -89,7 +89,7 @@ def run(args):
                 "weak_topic_recall": len(predicted_weak & expected_weak) / max(1, len(expected_weak)),
                 "citations_present": bool(d.source_chunk_ids),
                 "citations_on_topic": bool(d.source_chunk_ids) and set(d.source_chunk_ids) <= topic_chunks,
-                "model_calls": d.model_calls, "seconds": round(elapsed, 3), "reason": d.reason,
+                "grading_correct": grading_ok, "model_calls": d.model_calls, "seconds": round(elapsed, 3), "reason": d.reason,
             })
 
     out_dir = ROOT / "eval" / "results"

@@ -1,0 +1,20 @@
+[theme]
+base = "light"
+primaryColor = "#1b2130"
+backgroundColor = "#fbfaf6"
+secondaryBackgroundColor = "#f1efe8"
+textColor = "#1b2130"
+linkColor = "#2340b8"
+borderColor = "#d3d8e0"
+baseRadius = "0.25rem"
+# One type family for every native widget (radio, slider, inputs, popovers, tables).
+font = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+headingFont = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+codeFont = "'IBM Plex Mono':https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+headingFontWeights = 700
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
