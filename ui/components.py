@@ -37,11 +37,12 @@ def icon(name, size=20):
 
 # ---- Page furniture ---------------------------------------------------------
 
-def desk_status(mode, ready, sample=False, files=None):
+def desk_status(mode, ready, sample=False, files=None, detail=None):
     """Compact status for the floating desk toolbar: connection mode, library size, sample stamp."""
     stamp = '<span class="stamp small red" title="Scripted sample: no API calls, not an evaluation result">Sample · not graded</span>' if sample else ''
     files_text = f'<span class="sep">·</span><span>{files} file{"s" if files != 1 else ""}</span>' if files is not None else ''
-    html(f'<div class="desk-status"><i class="ink-dot {"ready" if ready else ""}"></i><span>{escape(mode)}</span>{files_text}{stamp}</div>')
+    tip = f' title="{escape(detail, quote=True)}"' if detail else ''
+    html(f'<div class="desk-status"{tip}><i class="ink-dot {"ready" if ready else ""}"></i><span>{escape(mode)}</span>{files_text}{stamp}</div>')
 
 
 PEN_UNDERLINE = ('<svg class="pen-underline" viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true">'
@@ -74,12 +75,22 @@ def pen_circle(text):
     return f'<span class="pen-circled">{escape(text)}{PEN_LOOP}</span>'
 
 
+PEN_SQUIGGLE = ('<svg class="pen-squiggle" viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true">'
+                '<path pathLength="1" d="M2 7 C10 1 16 11 24 6 S38 1 46 6 S60 11 68 6 S82 1 90 6 S97 9 98 7"/></svg>')
+
+
+def pen_miss(text, note='asked again'):
+    """A word underlined with a red squiggle plus a small handwritten margin note."""
+    return (f'<span class="pen-missed">{escape(text)}{PEN_SQUIGGLE}'
+            f'<span class="pen-note" aria-hidden="true">&#8634; {escape(note)}</span></span>')
+
+
 def sticky_note(text, title='Note'):
     """A taped yellow note for one short tip."""
     html(f'<aside class="sticky-note"><span>{escape(title)}</span><p>{escape(text)}</p></aside>')
 
 
-def teacher_comment(correct, answered):
+def teacher_comment(correct, answered, show_score=True):
     """Handwritten end-of-paper comment. A session comment, not a grade."""
     if not answered:
         return
@@ -87,17 +98,14 @@ def teacher_comment(correct, answered):
     text = ('Excellent work. Keep this pace.' if ratio >= .8 else
             'Good effort. Reread the circled topics.' if ratio >= .5 else
             "Let's go over these pages again.")
-    html(f'<div class="teacher-comment"><span class="tc-score">{correct}/{answered}</span>'
+    score = f'<span class="tc-score">{correct}/{answered}</span>' if show_score else ''
+    html(f'<div class="teacher-comment">{score}'
          f'<p>{escape(text)}</p>{PEN_UNDERLINE}<small>Session comment · one session, not a grade</small></div>')
 
 
 def sheet_title(title, note=None):
     note_markup = f'<span>{escape(note)}</span>' if note else ''
     html(f'<div class="sheet-title"><strong>{escape(title)}</strong>{note_markup}</div>')
-
-
-def footer():
-    html('<div class="footer"><span>— End of section —</span><span>CoursePilot · an EE P 500D agent project</span></div>')
 
 
 def stat_cards(items):
@@ -152,11 +160,15 @@ def accuracy_ring(attempts):
     accessible = f"Session score: {right} correct out of {n} answers." if n else "No answers graded yet."
     figure = (f'<span class="num">{right}</span><span class="slash">/</span><span class="den">{n}</span>' if n
               else '<span class="num muted">–</span>')
-    detail = f'{right / n:.0%} · {right} correct · {n - right} missed' if n else 'No marks yet'
+    with st.container(key=f'score_{right}_{n}'):  # new key per score -> the circle redraws
+        _score_mark(n, accessible, figure)
+
+
+def _score_mark(n, accessible, figure):
     html(f'<div class="score-mark{"" if n else " empty"}" role="img" aria-label="{escape(accessible)}">'
          '<svg viewBox="0 0 200 120" aria-hidden="true" preserveAspectRatio="none">'
          '<path class="pen-circle" pathLength="1" d="M38 70 C30 34 86 14 130 18 C172 22 190 50 180 78 C168 106 96 112 56 100 C26 91 18 62 44 38"/></svg>'
-         f'<div class="score-figure">{figure}</div></div><p class="score-detail">{escape(detail)}</p>')
+         f'<div class="score-figure">{figure}</div></div>')
 
 
 def attempt_trail(ctl):
@@ -169,8 +181,9 @@ def attempt_trail(ctl):
         title = escape(f"Question {i} · {a.topic} · {'Correct' if a.is_correct else 'Missed'}", quote=True)
         marks.append(f'<td class="{"right" if a.is_correct else "wrong"}" title="{title}">{"✓" if a.is_correct else "✗"}</td>')
     marks = ''.join(marks) or ''.join('<td></td>' for _ in range(5))
-    html('<div class="grade-scroll"><table class="grade-table" aria-label="Recent answers">'
-         f'<tr><th scope="row">Q</th>{heads}</tr><tr><th scope="row">Mark</th>{marks}</tr></table></div>')
+    with st.container(key=f'marks_{len(attempts)}'):  # new key per answer -> only the newest mark is written in
+        html('<div class="grade-scroll"><table class="grade-table" aria-label="Recent answers">'
+             f'<tr><th scope="row">Q</th>{heads}</tr><tr><th scope="row">Mark</th>{marks}</tr></table></div>')
     if not attempts:
         html('<p class="small-note">Marks appear here as you answer.</p>')
 
@@ -179,17 +192,20 @@ def initial_progress(ctl):
     initial_ids = {q.question_id for q in ctl.state.questions.values() if q.purpose == "initial"}
     answered = len({a.question_id for a in ctl.state.attempts} & initial_ids)
     n = len(initial_ids)
-    bubbles = ''.join(f'<span class="{"filled" if i < answered else ""}"></span>' for i in range(n))
-    html(f'<div class="pass-row" role="img" aria-label="{answered} of {n} initial questions answered">'
-         f'<span class="pass-label">Initial pass</span><span class="pass-bubbles">{bubbles}</span>'
-         f'<strong>{answered}/{n}</strong></div>'
-         f'<p class="small-note">{len(ctl.queue)} queued · follow-ups adapt to your answers</p>')
+    bubbles = ''.join(f'<span class="{"filled" if i < answered else ""}{" latest" if i == answered - 1 else ""}"></span>' for i in range(n))
+    with st.container(key=f'pass_{answered}_{n}_{len(ctl.queue)}'):  # new key when it changes -> newest bubble fills
+        html(f'<div class="pass-row" role="img" aria-label="{answered} of {n} initial questions answered">'
+             f'<span class="pass-label">Initial pass</span><span class="pass-bubbles">{bubbles}</span>'
+             f'<strong>{answered}/{n}</strong></div>'
+             f'<p class="small-note">{len(ctl.queue)} queued · follow-ups adapt to your answers</p>')
 
 
 STAMPS = {"needs practice": "red", "review recommended": "red soft", "possibly mastered": "blue"}
 
 
 def topic_chart(ctl, topics=None):
+    """One keyed block per topic. The key carries the row's marks, so a rerun redraws (and re-animates) only the
+    rows whose marks changed; unchanged rows keep their DOM and stay still."""
     rows = []
     for t in ctl.state.topics.values():
         if topics and t.topic not in topics:
@@ -198,11 +214,15 @@ def topic_chart(ctl, topics=None):
         n = len(attempts)
         right = sum(a.is_correct for a in attempts)
         width = 100 * right / n if n else 0
-        rows.append(f'<div class="topic-row"><div class="topic-line"><span>{escape(t.topic)}</span><strong>{right}/{n}</strong></div>'
+        status_slug = re.sub(r'\W+', '_', t.status)
+        rows.append((f'topic_{len(rows)}_{right}_{n}_{status_slug}', f'<div class="topic-row"><div class="topic-line"><span>{escape(t.topic)}</span><strong>{right}/{n}</strong></div>'
                     f'<div class="highlight-track" role="img" aria-label="{escape(t.topic)}: {right} correct out of {n} answers">'
                     f'<span style="width:{width:.2f}%"></span></div>'
-                    f'<span class="stamp small {STAMPS.get(t.status, "")}">{escape(t.status)}</span></div>')
-    html(''.join(rows))
+                    f'<span class="stamp small {STAMPS.get(t.status, "")}">{escape(t.status)}</span></div>'))
+    with st.container(key='topic_rows', gap=None):
+        for key, row in rows:
+            with st.container(key=key):
+                html(row)
     st.caption("Highlight length = correct answers, not mastery. Signals cover this session only.")
 
 

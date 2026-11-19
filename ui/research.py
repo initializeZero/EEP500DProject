@@ -89,8 +89,8 @@ def decision_trace(ctl, snapshots):
 
 
 def agent_lab(ctl, snapshots):
-    heading('Lab notebook', 'Replay recorded follow-up decisions and compare the Agent with the rule-based baseline. Viewing performs no model calls.', '§ 05 · Agent Lab')
-    trace, comparison, results = st.tabs(['Decision Trace', 'Strategy Comparison', 'Evaluation Results'])
+    heading('Lab notebook', 'Replay recorded follow-up decisions and compare the Agent with the rule-based baseline. Viewing performs no model calls.', '§ 05')
+    trace, comparison, results = st.tabs(['Decision trace', 'Strategy comparison', 'Evaluation results'])
     with trace, st.container(key='sheet_trace'):
         decision_trace(ctl, snapshots)
     files = sorted(RESULTS.glob('*.csv'), reverse=True)

@@ -18,8 +18,8 @@ from coursepilot.parsing import MAX_FILES, ParseError, parse_files
 from coursepilot.policy import AgentPolicy, RuleBasedPolicy
 from coursepilot.retrieval import RetrievalIndex
 from coursepilot.workflow import QuizController
-from ui.components import (html, brand, heading, sheet_title, desk_status, footer, icon, stat_cards, marked_options, verdict,
-                           pen_circle, sticky_note, teacher_comment, accuracy_ring, attempt_trail, topic_chart,
+from ui.components import (html, brand, heading, sheet_title, desk_status, stat_cards, marked_options, verdict,
+                           pen_circle, pen_miss, sticky_note, teacher_comment, accuracy_ring, attempt_trail, topic_chart,
                            initial_progress, material_chart, activity_chart, activity_timeline)
 from ui.demo import create_demo
 from ui.research import agent_lab
@@ -30,16 +30,17 @@ ss = st.session_state
 ss.setdefault('initial_count', 5)
 
 # Navigate to the reading start only after an explicit page/answer transition.
-# This script is static application code; no course content is interpolated.
-if ss.pop('_scroll_to_top', False):
-    st.html("""<script>
-    requestAnimationFrame(() => {
-        const main = document.querySelector('[data-testid="stMain"]');
-        const behavior = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth';
-        if (main) main.scrollTo({top: 0, behavior});
-        window.scrollTo({top: 0, behavior});
-    });
-    </script>""", unsafe_allow_javascript=True)
+# This script is static application code; no course content is interpolated. The element is rendered on every run
+# (empty when not scrolling): adding it conditionally would shift every later element and remount the whole page.
+SCROLL_TOP_JS = """requestAnimationFrame(() => {
+    const main = document.querySelector('[data-testid="stMain"]');
+    const behavior = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth';
+    if (main) main.scrollTo({top: 0, behavior});
+    window.scrollTo({top: 0, behavior});
+});"""
+scroll_now = ss.pop('_scroll_to_top', False)
+ss._scroll_seq = ss.get('_scroll_seq', 0) + int(scroll_now)
+st.html(f'<script data-seq="{ss._scroll_seq}">{SCROLL_TOP_JS if scroll_now else ""}</script>', unsafe_allow_javascript=True)
 
 
 # ---- Callbacks ---------------------------------------------------------------
@@ -59,6 +60,12 @@ def continue_practice():
     ss.feedback = None
     ss._scroll_to_top = True
     ss.workspace_view = 'practice'
+
+
+def hand_in(question_id):
+    """Record the answer to mark; page_practice marks it during this run."""
+    ss.pending_answer = question_id
+    ss._scroll_to_top = True
 
 
 def sample_session():
@@ -100,7 +107,10 @@ def reading_list(summary):
 
 def learning_panel(ctl):
     if not ctl.state.attempts:
-        sticky_note('Fill in one bubble, then hand it in. Your marks and topic signals appear on this side.')
+        # Before the first answer there is nothing to grade: one note instead of empty tables.
+        sticky_note(f'{sum(q.purpose == "initial" for q in ctl.state.questions.values())} questions to start. Fill in one bubble, then hand it in. '
+                    'Your marks and topic signals appear here.')
+        return
     with st.container(key='sheet_grades'):
         sheet_title('Grading table', 'this session')
         accuracy_ring(ctl.state.attempts)
@@ -161,6 +171,8 @@ sections = {
     'review': ('Analytics', '04'),
     'lab': ('Agent Lab', '05'),
 }
+STRATEGY_NAMES = {'agent': 'Agent', 'rule': 'Rule-based baseline'}
+NAV_HELP = {'lab': 'Compare the Agent with the rule-based baseline and replay each decision.'}
 view = ss.get('workspace_view', 'overview')
 if view not in sections:
     view = 'overview'
@@ -170,7 +182,7 @@ with st.container(key='masthead', horizontal=True, vertical_alignment='bottom', 
     with st.container(key='workspace_nav', horizontal=True, vertical_alignment='bottom', gap=None, wrap=False):
         for dest, (label, _) in sections.items():
             st.button(label, key=f'nav_{dest}', type='primary' if dest == view else 'secondary',
-                      on_click=navigate, args=(dest,))
+                      on_click=navigate, args=(dest,), help=NAV_HELP.get(dest))
 
 # Keep the current tab visible when the tab strip scrolls sideways on narrow screens.
 # Static application code; the view name only changes the markup so Streamlit re-runs it after navigation.
@@ -204,25 +216,29 @@ with st.container(key='desk_tools', horizontal=True, vertical_alignment='center'
 mode = 'Offline sample' if ss.get('demo') else 'API key configured' if api_key.strip() else 'API key needed'
 label, number = sections[view]
 with info:
+    session_detail = None
+    if active:
+        session_detail = f"Strategy: {STRATEGY_NAMES.get(ss.controller.policy.name, ss.controller.policy.name)} · " + (
+            'scripted responses, no API calls' if ss.get('demo') else
+            f'model calls: {ss.controller.llm.meter.calls} · model time: {ss.controller.llm.meter.seconds:.1f}s')
     desk_status(mode, bool(api_key.strip() or ss.get('demo')), sample=bool(ss.get('demo')),
-                files=len({c.file_name for c in ss.chunks}) if has_materials else None)
+                files=len({c.file_name for c in ss.chunks}) if has_materials else None, detail=session_detail)
 
 
 # ---- Pages -------------------------------------------------------------------
 
 def page_cover():
     """First visit: one headline, one action, one example. Everything else is skimmable."""
-    left, right = st.columns([1.15, 1], gap='large', vertical_alignment='center')
+    left, right = st.columns([0.95, 1], gap='medium', vertical_alignment='center')
     with left, st.container(key='cover_copy'):
-        html('<div class="cover-eyebrow">Practice exam generator</div>'
-             '<h1 class="cover-title"><span class="line">Practice from</span>'
+        html('<h1 class="cover-title"><span class="line">Practice from</span>'
              f'<span class="line">{pen_circle("your own")}</span><span class="line">lectures.</span></h1>'
-             '<p class="cover-lead">Upload your slides. Answer one question at a time. '
-             'Every mark points back to the page it came from.</p>')
+             '<p class="cover-lead"><span class="lead-line">Questions written from <mark class="hl">your slides</mark>.</span>'
+             f'<span class="lead-line">Follow-ups chosen by what you {pen_miss("miss")}.</span></p>')
         with st.container(key='cover_actions', horizontal=True, gap='small'):
             st.button('Upload materials', type='primary', icon=':material/upload_file:', on_click=navigate, args=('materials',))
             st.button('Try the sample', icon=':material/play_arrow:', on_click=sample_session)
-        html(f'<p class="cover-fine">PDF or PPTX · up to {MAX_FILES} files · answers are graded against a stored key, never by a model</p>')
+        html(f'<p class="cover-fine">PDF or PPTX · up to {MAX_FILES} files · graded by answer key, not a model</p>')
     with right:
         specimen = marked_options(['Convergence becomes very slow', 'The updates overshoot and diverge',
                                    'The gradient becomes zero', 'Step size does not matter'], 'B', 'A')
@@ -235,14 +251,10 @@ def page_cover():
          '<li><b>1</b><strong>Hand in your lectures</strong><span>Text is kept with its page or slide number.</span></li>'
          '<li><b>2</b><strong>Answer on the bubble sheet</strong><span>A miss triggers one follow-up chosen for you.</span></li>'
          '<li><b>3</b><strong>Read the marked paper</strong><span>Each mark links to the page to reread.</span></li></ol>')
-    with st.container(key='lab_strip', horizontal=True, vertical_alignment='center'):
-        html(f'<p class="strip"><b class="strip-icon">{icon("branch", 18)}</b><span>Agent Lab</span>'
-             'Compare the Agent with the rule-based baseline and replay each decision.</p>')
-        st.button('Open Agent Lab', type='tertiary', icon=':material/arrow_forward:', icon_position='right', on_click=navigate, args=('lab',))
 
 
 def page_upload():
-    heading('Hand in your materials', 'Upload up to five lecture files. CoursePilot keeps the page or slide number of every excerpt.', '§ 02 · Materials')
+    heading('Hand in your materials', 'Upload up to five lecture files. CoursePilot keeps the page or slide number of every excerpt.', '§ 02')
     left, right = st.columns([1.8, 1], gap='large')
     with left, st.container(key='sheet_upload'):
         upload_materials()
@@ -252,23 +264,14 @@ def page_upload():
 
 def page_desk():
     ctl = ss.controller if active else None
-    heading('Your study desk', 'Pick up where you left off, or open a lecture in the library.', '§ 01 · Overview')
-    stat_cards([
-        ('Course files', len({c.file_name for c in ss.chunks}), 'in your library', 'file'),
-        ('Answers', len(ctl.state.attempts) if ctl else 0, 'recorded this session', 'target'),
-        ('Topics', len(ctl.state.topics) if ctl else '—', 'from your course material', 'book'),
-    ])
-    left, right = st.columns([1.4, 1], gap='large')
-    with left, st.container(key='sheet_resume'):
+    heading('Your study desk', 'Pick up where you left off. Your files live under Materials.', '§ 01')
+    with st.container(key='sheet_resume'):
         sheet_title('Next step')
         st.write('Your session review is ready.' if finished else 'Continue where you left off.' if active else 'Your materials are ready. Check the extraction, then generate questions.')
         st.button('View session review' if finished else 'Continue practice' if active else 'Prepare practice',
                   type='primary', on_click=navigate, args=('review' if finished else 'practice' if active else 'materials',), width='stretch')
         if ctl:
             attempt_trail(ctl)
-    with right, st.container(key='sheet_library_overview'):
-        sheet_title('Course library')
-        material_chart(ss.chunks)
 
 
 def start_practice():
@@ -298,7 +301,7 @@ def start_practice():
 
 
 def page_materials():
-    heading('Materials', 'Check what was extracted from each file before generating questions.', '§ 02 · Materials')
+    heading('Check your extraction', 'See what was read from each file before generating questions.', '§ 02')
     rep = ss.report
     stat_cards([
         ('Source files', len({c.file_name for c in ss.chunks}), 'PDF and presentation files', 'file'),
@@ -310,8 +313,7 @@ def page_materials():
         reader, coverage, upload = st.tabs(['Extraction preview', 'Files', 'Upload'])
         with upload:
             if active:
-                st.caption('Start a new session to study a different set of materials.')
-                st.button('Start new course session', on_click=reset_session)
+                st.caption('To study a different set of materials, use New session in the bottom-right toolbar.')
             else:
                 st.caption('A successful upload replaces the current library.')
                 upload_materials()
@@ -350,15 +352,12 @@ def page_materials():
 
 
 def page_not_started():
-    heading(label, 'Start a practice session to see questions and learning evidence here.', f'§ {number} · {label}')
+    heading(label, 'Start a practice session to see questions and learning evidence here.', f'§ {number}')
     st.button('Open materials', type='primary', on_click=navigate, args=('materials',))
 
 
 def page_complete(ctl, summary):
-    heading('Practice complete.', 'Your paper is marked. Here is what to reread.', '§ 03 · Practice')
-    stat_cards([('Answered', summary['questions_answered'], 'recorded attempts', 'target'),
-                ('Score', f"{summary['correct']}/{summary['questions_answered']}", f"{summary['accuracy']:.0%} against the answer key", 'chart'),
-                ('Follow-ups', len(summary['activities']), 'recorded activities', 'branch')])
+    heading('Practice complete.', 'Your paper is marked. Here is what to reread.', '§ 03')
     left, right = st.columns([1.6, 1], gap='large')
     with left, st.container(key='sheet_complete'):
         sheet_title('Suggested reading', 'from this session')
@@ -376,9 +375,16 @@ def page_practice(ctl, summary):
         page_complete(ctl, summary)
         return
     left, right = st.columns([1.75, 1], gap='large')
-    with right:
-        learning_panel(ctl)
-    with left, st.container(key='sheet_question'):
+    # The left column is filled first so a handed-in answer is marked in this same run (spinner in place, no
+    # st.rerun). st.rerun would remount the whole page, replaying the grading column's entrance animations.
+    pending = ss.pop('pending_answer', None)
+    if pending and not fb and pending == ctl.current().question_id:
+        with left, st.spinner('Marking your answer and preparing the next step…'):
+            fb = ss.feedback = ctl.answer(ss.get(f'radio_{pending}'))
+            ss.setdefault('snapshots', {})[pending] = deepcopy(fb)
+    # Only the question sheet turns per step; the grading column stays mounted, so its cards do not replay.
+    step = f"{len(ctl.state.attempts)}_{'review' if fb else 'ask'}"
+    with left, st.container(key=f'question_step_{step}'), st.container(key='sheet_question'):
         if fb:
             q, attempt = fb.question, fb.attempt
             sources = valid_chunks(q.source_chunk_ids)
@@ -388,13 +394,14 @@ def page_practice(ctl, summary):
             with st.container(key='question_text'):
                 st.markdown(q.prompt)
             html(marked_options(q.options, q.correct_option, attempt.selected_option))
+            expl = fb.explanation
+            if expl and not expl['supported']:
+                st.warning('Your materials do not provide enough evidence to support this explanation.')
             margin_note('Answer note', q.explanation)
-            show_sources(q.source_chunk_ids, 'Answer sources')
-            if fb.explanation:
-                if not fb.explanation['supported']:
-                    st.warning('Your materials do not provide enough evidence to support this explanation.')
-                margin_note('From your materials', fb.explanation['explanation'])
-                show_sources(fb.explanation['source_chunk_ids'], 'Explanation sources')
+            # Show the materials explanation only when it adds something beyond the answer note.
+            if expl and expl['explanation'].strip() and expl['explanation'].strip() != q.explanation.strip():
+                margin_note('From your materials', expl['explanation'])
+            show_sources(list(q.source_chunk_ids) + list(expl['source_chunk_ids'] if expl else []))
             if fb.decision:
                 html(f'<div class="next-slip"><span>Next →</span><strong>{escape(fb.decision.action.capitalize())}</strong>'
                      f'<p>{escape(fb.decision.reason)}</p></div>')
@@ -419,37 +426,31 @@ def page_practice(ctl, summary):
                      format_func=lambda letter: q.options[OPTION_LETTERS.index(letter)],
                      index=None, key=f'radio_{q.question_id}', label_visibility='collapsed', width='stretch')
             choice = ss.get(f'radio_{q.question_id}')
-            if st.button('Hand in answer', key=f'submit_{q.question_id}', icon=':material/check:', type='primary',
-                         disabled=choice is None, width='stretch'):
-                with st.spinner('Marking your answer and preparing the next step…'):
-                    ss.feedback = ctl.answer(choice)
-                    ss.setdefault('snapshots', {})[q.question_id] = deepcopy(ss.feedback)
-                    ss._scroll_to_top = True
-                st.rerun()
+            st.button('Hand in answer', key=f'submit_{q.question_id}', icon=':material/check:', type='primary',
+                      disabled=choice is None, width='stretch', on_click=hand_in, args=(q.question_id,))
             show_sources(q.source_chunk_ids)
-        with st.expander('Session details'):
-            st.write(f'Strategy: {ctl.policy.name}')
-            st.caption('Scripted responses · no API calls' if ss.get('demo') else
-                       f'Model calls: {ctl.llm.meter.calls} · Model time: {ctl.llm.meter.seconds:.1f}s')
+    with right:
+        learning_panel(ctl)
 
 
 def page_analytics(ctl, summary):
-    heading('Report card', 'Evidence from this session only. Use it to decide what to reread next.', '§ 04 · Analytics')
+    followup = sum(a.purpose != 'initial' for a in ctl.state.attempts)
+    initial = summary['questions_answered'] - followup
+    heading('Report card', 'Evidence from this session only. Use it to decide what to reread next.', '§ 04')
     stat_cards([
-        ('Answered', summary['questions_answered'], f"{summary['correct']} correct this session", 'target'),
+        ('Answered', summary['questions_answered'], f"{initial} initial · {followup} follow-up question{'s' if followup != 1 else ''}", 'target'),
         ('Topics', len(ctl.state.topics), f"{len(summary['review_topics'])} suggested for review", 'book'),
-        ('Follow-ups', len(summary['activities']), f'strategy: {ctl.policy.name}', 'branch'),
+        ('Follow-up actions', len(summary['activities']), f'chosen by {STRATEGY_NAMES.get(ctl.policy.name, ctl.policy.name)}', 'branch'),
     ])
-    insights, topics_tab, answers, journey = st.tabs(['Performance', 'Topics', 'History', 'Follow-up journey'])
-    with topics_tab, st.container(key='sheet_topic_filter'):
-        selected_topics = st.multiselect('Select topics', list(ctl.state.topics))
-        topic_chart(ctl, selected_topics)
+    insights, answers, journey = st.tabs(['Performance', 'History', 'Follow-up journey'])
     with insights:
         left, right = st.columns([1.5, 1], gap='large')
         with left:
             with st.container(key='sheet_topic_review'):
                 sheet_title('Performance by topic')
-                topic_chart(ctl)
+                selected_topics = st.multiselect('Filter topics', list(ctl.state.topics), placeholder='All topics',
+                                                 label_visibility='collapsed')
+                topic_chart(ctl, selected_topics)
             with st.container(key='sheet_review'):
                 sheet_title('Your next reading list')
                 reading_list(summary)
@@ -459,7 +460,7 @@ def page_analytics(ctl, summary):
                 sheet_title('Score')
                 accuracy_ring(ctl.state.attempts)
                 attempt_trail(ctl)
-            teacher_comment(summary['correct'], summary['questions_answered'])
+            teacher_comment(summary['correct'], summary['questions_answered'], show_score=False)
             with st.container(key='sheet_activity'):
                 sheet_title('Follow-up mix')
                 activity_chart(summary['activities'])
@@ -510,8 +511,8 @@ def render_page():
             page_analytics(ctl, summary)
 
 
-# A fresh container key per page (and per question step) replays the page-turn animation.
-step = f"{len(ss.controller.state.attempts)}_{'review' if ss.get('feedback') else 'ask'}" if active and view == 'practice' else 'static'
+# A fresh container key per page replays the page-turn animation. During practice the key only changes when the
+# session finishes; individual questions turn inside page_practice so the grading column stays put.
+step = 'done' if active and view == 'practice' and ss.controller.finished and not ss.get('feedback') else 'static'
 with st.container(key=f'page_{view}_{"desk" if has_materials else "cover"}_{step}'):
     render_page()
-footer()

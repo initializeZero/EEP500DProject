@@ -125,7 +125,9 @@ p.intro { color: var(--pencil); font-size: 16px; line-height: 1.6; margin: 0 0 1
 
 /* ---- Page turn ---- */
 /* Each page (and each practice step) mounts in a fresh container, so this plays on every switch. */
-div[class*="st-key-page_"] { transform-origin: 50% 0; animation: page-turn .55s var(--ease) both; }
+div[class*="st-key-page_"], div[class*="st-key-question_step_"] { transform-origin: 50% 0; animation: page-turn .55s var(--ease) both; }
+/* The question sheet already turns with its step wrapper; do not cascade it a second time. */
+div[class*="st-key-page_"] div[class*="st-key-question_step_"] .st-key-sheet_question { animation: none; }
 div[class*="st-key-page_"] div[class*="st-key-sheet_"] { animation: sheet-in .5s var(--ease) .1s both; }
 div[class*="st-key-page_"] [data-testid="stColumn"]:nth-child(2) div[class*="st-key-sheet_"] { animation-delay: .2s; }
 div[class*="st-key-page_"] .tally { animation: sheet-in .45s var(--ease) .06s both; }
@@ -191,8 +193,10 @@ div[class*="st-key-sheet_"], .specimen {
 .teacher-comment small { display: block; margin-top: 4px; font-family: var(--mono); font-size: 11px; color: var(--pencil); transform: rotate(2deg); }
 
 /* ---- Cover (first visit) ---- */
-.st-key-cover_copy { gap: 0!important; padding: 20px 0 10px; }
-.cover-eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--red); animation: rise .5s var(--ease) .1s both; }
+/* Cover copy and steps sit a little in from the red margin line (the pen loop overhangs the title on the left). */
+.st-key-cover_copy { gap: 0!important; padding: 20px 0 10px var(--cover-indent); }
+.stApp { --cover-indent: clamp(16px, 3vw, 44px); }
+.st-key-sheet_resume { max-width: 760px; }
 .cover-title { font-weight: 700!important; font-size: clamp(48px, 5.4vw, 84px)!important; line-height: 1!important; letter-spacing: -.045em!important; margin: 14px 0 22px!important; padding: 0!important; }
 .cover-title .line { display: block; animation: rise .7s var(--ease) both; }
 .cover-title .line:nth-child(1) { animation-delay: .2s; }
@@ -201,31 +205,39 @@ div[class*="st-key-sheet_"], .specimen {
 .pen-circled { position: relative; display: inline-block; }
 .pen-loop { position: absolute; left: -9%; top: -26%; width: 118%; height: 152%; overflow: visible; pointer-events: none; }
 .pen-loop path { stroke-width: 5; stroke-linejoin: round; animation: draw 1.1s var(--ease) 1s both; }
-p.cover-lead { font-size: 19px; line-height: 1.55; color: var(--graphite); max-width: 36ch; margin: 0 0 22px; animation: rise .6s var(--ease) .75s both; }
+p.cover-lead { font-size: 21px; line-height: 1.45; letter-spacing: -.01em; color: var(--graphite); max-width: 32ch; margin: 0 0 26px; padding-top: 6px; }
+.cover-lead .lead-line { display: block; animation: rise .6s var(--ease) .75s both; }
+.cover-lead .lead-line + .lead-line { animation-delay: .9s; margin-top: 2px; }
+.cover-lead mark.hl { color: var(--ink); font-weight: 600; padding: 0 1px 0 3px; margin-right: -1px; background: linear-gradient(100deg, transparent 1%, var(--hl) 3%, var(--hl) 96%, transparent 99%) no-repeat 0 78% / 100% 52%;
+  animation: hl-swipe .55s var(--ease) 1.3s both; }
+.pen-missed { position: relative; display: inline-block; color: var(--ink); font-weight: 600; }
+.pen-squiggle { position: absolute; left: -4%; bottom: -7px; width: 108%; height: 10px; overflow: visible; pointer-events: none; }
+.pen-squiggle path { fill: none; stroke: var(--red); stroke-width: 2.4; stroke-linecap: round; stroke-dasharray: 1; animation: draw .6s var(--ease) 2.9s both; }
+.pen-note { position: absolute; left: calc(100% + 20px); bottom: -2px; white-space: nowrap; font-family: var(--hand); font-size: 22px; font-weight: 700; line-height: 1; color: var(--red);
+  transform: rotate(-5deg); transform-origin: left bottom; animation: pen-write .5s var(--ease) 3.35s both; }
 .st-key-cover_actions { animation: rise .6s var(--ease) .9s both; }
 .stApp [data-testid="stMain"] .st-key-cover_actions .stButton button { min-height: 50px; padding: 0 22px; }
 p.cover-fine { font-family: var(--mono); font-size: 12px; color: var(--pencil); margin: 14px 0 0; animation: rise .6s var(--ease) 1.05s both; }
 .specimen { position: relative; transform: rotate(1.4deg); animation: drop-in .9s var(--spring) .45s both; }
+/* A sample pinned beside the headline, not a full answer sheet: narrower and one type step smaller than Practice. */
+.specimen { max-width: 480px; padding: 20px 22px!important; }
+.specimen .marked-options .opt { font-size: 15px; padding: 9px 4px; gap: 14px; }
+.specimen .verdict { font-size: 27px; }
+.specimen .next-slip strong { font-size: 17px; }
 .clip { position: absolute; top: -18px; left: 36px; width: 16px; height: 46px; border: 2.5px solid #8b929c; border-radius: 10px; z-index: 2; }
 .clip::after { content: ""; position: absolute; left: 2px; top: 6px; width: 7px; height: 28px; border: 2.5px solid #8b929c; border-radius: 6px; border-top: 0; }
-p.specimen-q { font-weight: 600; font-size: 21px; line-height: 1.3; margin: 12px 0 6px; }
+p.specimen-q { font-weight: 600; font-size: 18px; line-height: 1.3; margin: 10px 0 4px; }
 .specimen .marked-options { margin-bottom: 14px; --d-fill: 1.4s; --d-strike: 1.7s; --d-cross: 2s; --d-ring: 2.2s; --d-tick: 2.6s; }
 .specimen .verdict { animation-delay: 2.8s; animation-duration: .8s; }
 .specimen .next-slip { animation: rise .5s var(--ease) 3.3s both; }
-.how-steps { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 30px 0 0; padding: 18px 0 0; border-top: 1.5px solid var(--ink); }
+.how-steps { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 30px 0 0; padding: 18px 0 0 var(--cover-indent); border-top: 1.5px solid var(--ink); }
 .how-steps li { display: grid; grid-template-columns: 40px 1fr; column-gap: 6px; padding-right: 22px; animation: rise .5s var(--ease) both; }
 .how-steps li:nth-child(1) { animation-delay: 1.3s; }
 .how-steps li:nth-child(2) { animation-delay: 1.45s; }
 .how-steps li:nth-child(3) { animation-delay: 1.6s; }
 .how-steps b { grid-row: span 2; font-family: var(--hand); font-weight: 700; font-size: 46px; line-height: .85; color: var(--red); }
 .how-steps strong { font-size: 16px; font-weight: 600; }
-.how-steps span { font-size: 14px; line-height: 1.5; color: var(--pencil); }
-.st-key-lab_strip { margin-top: 14px; padding: 10px 0; border-top: 1px dotted var(--rule); animation: fade-in .6s ease 1.8s both; }
-.st-key-lab_strip [data-testid="stMarkdownContainer"], .st-key-lab_strip [data-testid="stMarkdown"] { margin-bottom: 0!important; }
-.st-key-lab_strip .stButton button { min-height: 32px!important; }
-p.strip { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 12px; margin: 0; font-size: 15px; line-height: 1.5; color: var(--graphite); }
-p.strip span { font-family: var(--mono); font-size: 11.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--red); }
-.strip-icon { display: inline-grid; place-items: center; width: 32px; height: 32px; border: 1.5px solid var(--ink); border-radius: 50%; color: var(--red); background: var(--sheet); transform: rotate(-6deg); }
+.how-steps span { font-size: 14px; line-height: 1.5; color: var(--pencil); text-wrap: pretty; }
 
 /* ---- Question sheet ---- */
 .st-key-sheet_question { border-top: 3px solid var(--ink)!important; }
@@ -288,18 +300,23 @@ p.strip span { font-family: var(--mono); font-size: 11.5px; letter-spacing: .1em
 .score-figure .num, .score-figure .den { font-size: 62px; }
 .score-figure .slash { font-size: 50px; margin: 0 4px; }
 .score-figure .muted { color: var(--faint); }
-p.score-detail { text-align: center; font-family: var(--mono); font-size: 12px; color: var(--pencil); margin: 4px 0 12px; }
 .grade-scroll { overflow-x: auto; padding: 2px 0 4px; }
 .grade-table { border-collapse: collapse; background: var(--sheet); }
 .grade-table th, .grade-table td { border: 1px solid var(--ink); min-width: 32px; height: 30px; text-align: center; padding: 0 4px; }
 .grade-table th { font-family: var(--mono); font-size: 11px; font-weight: 500; color: var(--pencil); }
 .grade-table th[scope="row"] { text-align: left; padding: 0 8px; letter-spacing: .08em; text-transform: uppercase; font-size: 10.5px; }
 .grade-table td { font-family: var(--hand); font-weight: 700; font-size: 25px; color: var(--red); line-height: 1; }
+/* Only the newest mark is written in; older marks stay still when the table re-renders. */
+.grade-table tr:last-child td:last-child:not(:empty) { animation: pen-write .4s var(--ease) .35s both; }
 .pass-row { display: flex; align-items: center; gap: 10px; margin-top: 14px; }
 .pass-label { font-family: var(--mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--pencil); }
 .pass-bubbles { display: flex; gap: 5px; flex: 1; flex-wrap: wrap; }
 .pass-bubbles span { width: 14px; height: 14px; border: 1.5px solid var(--ink); border-radius: 50%; }
 .pass-bubbles span.filled { background: var(--graphite); border-color: var(--graphite); }
+.pass-bubbles span.latest { animation: fill-bubble .35s ease .5s both; }
+.st-key-topic_rows [data-testid="stMarkdownContainer"], .st-key-topic_rows [data-testid="stMarkdown"] { margin-bottom: 0!important; }
+.st-key-topic_rows > div:last-child .topic-row { border-bottom: 0; }
+.st-key-topic_rows .stamp.small { animation: stamp .35s var(--ease) .75s both; }
 .pass-row strong { font-family: var(--mono); font-size: 13px; font-weight: 600; }
 p.small-note { font-size: 13px; color: var(--pencil); line-height: 1.6; margin: 6px 0 0; }
 
@@ -350,9 +367,6 @@ p.small-note { font-size: 13px; color: var(--pencil); line-height: 1.6; margin: 
 .trace-step strong { grid-column: 2; font-family: var(--mono); font-size: 11.5px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--pencil); }
 .trace-step p { grid-column: 2; margin: 3px 0 0; font-size: 16px; line-height: 1.55; }
 
-/* ---- Footer ---- */
-.footer { display: flex; justify-content: space-between; gap: 16px; margin-top: 40px; padding-top: 10px; border-top: 1px solid var(--ink);
-  font-family: var(--mono); font-size: 11.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--pencil); }
 
 /* ---- Motion ---- */
 @keyframes fade-in { from { opacity: 0; } }
@@ -372,11 +386,14 @@ p.small-note { font-size: 13px; color: var(--pencil); line-height: 1.6; margin: 
 
 /* ---- Responsive ---- */
 @media (max-width: 1150px) {
-  .block-container { padding: 1.1rem 2rem 2rem 3.4rem; }
+  .block-container { padding: 1.1rem 2rem 6rem 3.4rem; }
   .block-container::before { left: 1.6rem; }
+  /* Two narrow columns: the margin note goes under the squiggle instead of running into the example sheet. */
+  p.cover-lead { margin-bottom: 44px; }
+  .pen-note { font-size: 19px; left: 20%; bottom: auto; top: calc(100% + 4px); transform: rotate(-3deg); }
 }
 @media (max-width: 760px) {
-  .block-container { padding: .5rem 1rem 2rem; }
+  .block-container { padding: .5rem 1rem 7rem; }
   .block-container::before { display: none; }
   [data-testid="stMain"] [data-testid="stHorizontalBlock"] { flex-direction: column; gap: 18px; }
   [data-testid="stMain"] [data-testid="stColumn"] { width: 100%!important; flex: 1 1 100%!important; }
@@ -387,9 +404,10 @@ p.small-note { font-size: 13px; color: var(--pencil); line-height: 1.6; margin: 
   .st-key-document_page { padding: 18px; }
 
   .how-steps { grid-template-columns: 1fr; gap: 14px; }
-  p.cover-lead { font-size: 17px; }
+  .stApp { --cover-indent: 0px; }
+  p.cover-lead { font-size: 18px; }
   /* The masthead stays a row: brand + tools on top, tabs scrolling sideways underneath. */
-  [data-testid="stMain"] :is(.st-key-masthead, .st-key-workspace_nav, .st-key-desk_tools, .st-key-cover_actions, .st-key-lab_strip) { flex-direction: row!important; }
+  [data-testid="stMain"] :is(.st-key-masthead, .st-key-workspace_nav, .st-key-desk_tools, .st-key-cover_actions) { flex-direction: row!important; }
   [data-testid="stMain"] :is(.st-key-masthead, .st-key-workspace_nav) { align-items: flex-end!important; }
   .st-key-masthead { flex-wrap: wrap!important; gap: 8px 10px!important; }
   .st-key-masthead > div, .st-key-workspace_nav > div, .st-key-desk_tools > div { width: auto!important; flex: 0 0 auto!important; }
@@ -407,8 +425,8 @@ p.small-note { font-size: 13px; color: var(--pencil); line-height: 1.6; margin: 
   .brand-mark { width: 38px; height: 38px; }
   .brand-name { font-size: 23px; }
   .brand-sub { display: none; }
-  .st-key-cover_actions, .st-key-lab_strip { flex-wrap: wrap!important; }
-  .st-key-cover_actions > div, .st-key-lab_strip > div { width: auto!important; }
+  .st-key-cover_actions { flex-wrap: wrap!important; }
+  .st-key-cover_actions > div { width: auto!important; }
   [data-testid="stPopoverBody"] { min-width: 0; }
 }
 @media (max-width: 470px) {
