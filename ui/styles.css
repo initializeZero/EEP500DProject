@@ -221,6 +221,8 @@ p.cover-fine { font-family: var(--mono); font-size: 12px; color: var(--pencil); 
 .specimen { position: relative; transform: rotate(1.4deg); animation: drop-in .9s var(--spring) .45s both; }
 /* A sample pinned beside the headline, not a full answer sheet: narrower and one type step smaller than Practice. */
 .specimen { max-width: 480px; padding: 20px 22px!important; }
+/* Mirror the title: the sheet sits as far in from the right edge as the cover copy sits from the left. */
+.specimen { margin-left: auto; margin-right: var(--cover-indent); }
 .specimen .marked-options .opt { font-size: 15px; padding: 9px 4px; gap: 14px; }
 .specimen .verdict { font-size: 27px; }
 .specimen .next-slip strong { font-size: 17px; }
