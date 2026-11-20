@@ -1,0 +1,11 @@
+T01  Visual deep learning applications
+T02  Machine learning paradigms and evaluation
+T03  Multilayer perceptrons and backpropagation
+T04  Convolutional neural networks
+T05  Practical CNN adaptation
+T06  Reinforcement learning for visual agents
+T07  Object detection
+T08  Video object tracking
+T09  Image segmentation
+T10  Transformers, multimodality, and 3D perception
+T11  Human pose estimation

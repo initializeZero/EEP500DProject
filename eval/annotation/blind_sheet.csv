@@ -1,0 +1,102 @@
+﻿item,session_so_far,just_answered,options,student_chose,correct,weak_topics,acceptable_actions,preferred_action,notes
+S01,"1. [T09 Image segmentation] What does pixel-wise cross-entropy loss compare for each pixel in an image segmentation task? → chose B (right)
+2. [T07 Object detection] What two tasks does object detection combine? → chose B (right)","[T09 Image segmentation] In a fully convolutional network for semantic segmentation, what do the output channels represent?","A. Different training examples
+B. Different semantic classes
+C. Different image resolutions
+D. Different convolution kernel sizes",A. Different training examples,B. Different semantic classes,,,,
+S02,(no earlier answers in this session),"[T02 Machine learning paradigms and evaluation] In hold-out cross-validation, what is the primary purpose of the validation subset?","A. To train the model’s parameters directly
+B. To ensure that every data point is used only once
+C. To replace the testing subset when comparing multiple models
+D. To evaluate performance during training and help prevent over-training",C. To replace the testing subset when comparing multiple models,D. To evaluate performance during training and help prevent over-training,,,,
+S03,"1. [T03 Multilayer perceptrons and backpropagation] Which sequence best describes the basic training process for a multilayer perceptron? → chose A (WRONG; key D)
+2. [T03 Multilayer perceptrons and backpropagation] In multilayer perceptron training, what is the primary role of the backward pass? → chose B (WRONG; key D)
+3. [T04 Convolutional neural networks] Which operation does maximum pooling perform in a convolutional neural network? → chose A (right)
+Follow-ups already given: T03 Multilayer perceptrons and backpropagation: explain",[T07 Object detection] What two tasks does object detection combine?,"A. Feature extraction and color correction
+B. Image classification and object localization
+C. Image segmentation and image compression
+D. Object tracking and image generation",A. Feature extraction and color correction,B. Image classification and object localization,,,,
+S04,"1. [T03 Multilayer perceptrons and backpropagation] In multilayer perceptron training, what is the primary role of the backward pass? → chose B (WRONG; key D)
+Follow-ups already given: T03 Multilayer perceptrons and backpropagation: explain",[T03 Multilayer perceptrons and backpropagation] Which sequence best describes the basic training process for a multilayer perceptron?,"A. Update the weights once before any training pattern is presented and use the same output thereafter
+B. Randomly change the input features, select the largest input, and leave the weights unchanged
+C. Compare the target with the input before presenting the pattern, then remove the hidden layers
+D. Present a training pattern, feed it through the network, compare the output with the target, and update the weights","C. Compare the target with the input before presenting the pattern, then remove the hidden layers","D. Present a training pattern, feed it through the network, compare the output with the target, and update the weights",,,,
+S05,"1. [T07 Object detection] In object detection, how is Intersection over Union (IoU) commonly used to classify a predicted bounding box? → chose B (WRONG; key A)
+Follow-ups already given: T07 Object detection: explain",[T07 Object detection] Which of the following correctly identifies examples of one-stage and two-stage CNN-based object detectors?,"A. One-stage: ImageNet and Darknet; Two-stage: YOLOv3 and YOLOv8
+B. One-stage: Faster R-CNN and Mask R-CNN; Two-stage: YOLO and SSD
+C. One-stage: YOLO and SSD; Two-stage: Faster R-CNN and Mask R-CNN
+D. One-stage: RPN and NMS; Two-stage: RetinaNet and CenterNet",B. One-stage: Faster R-CNN and Mask R-CNN; Two-stage: YOLO and SSD,C. One-stage: YOLO and SSD; Two-stage: Faster R-CNN and Mask R-CNN,,,,
+S06,"1. [T04 Convolutional neural networks] Which combination best characterizes a convolutional neural network (CNN) compared with a standard multilayer perceptron (MLP)? → chose A (right)
+2. [T04 Convolutional neural networks] Which operation does maximum pooling perform in a convolutional neural network? → chose A (right)",[T04 Convolutional neural networks] What is a key benefit of weight sharing in convolutional neural networks?,"A. It eliminates the need for training data by using fixed features
+B. It ensures every neuron is connected to every input pixel with unique weights
+C. It allows features to be detected regardless of their position while reducing the number of learned parameters
+D. It restricts feature detection to one specific location in the visual field",A. It eliminates the need for training data by using fixed features,C. It allows features to be detected regardless of their position while reducing the number of learned parameters,,,,
+S07,"1. [T03 Multilayer perceptrons and backpropagation] In multilayer perceptron training, what is the primary role of the backward pass? → chose D (right)
+2. [T05 Practical CNN adaptation] When adapting a pre-trained CNN from a 1000-class ImageNet task to a new 20-class task, what is the standard modification? → chose C (right)",[T06 Reinforcement learning for visual agents] What is the core goal of an agent in reinforcement learning?,"A. To imitate a teacher's actions exactly
+B. To select actions randomly until the environment ends
+C. To minimize the number of actions taken regardless of their outcomes
+D. To learn a policy through interaction with the environment that maximizes future accumulated rewards",A. To imitate a teacher's actions exactly,D. To learn a policy through interaction with the environment that maximizes future accumulated rewards,,,,
+S08,"1. [T07 Object detection] What two tasks does object detection combine? → chose D (WRONG; key B)
+2. [T07 Object detection] In object detection, how is Intersection over Union (IoU) commonly used to classify a predicted bounding box? → chose A (right)
+Follow-ups already given: T07 Object detection: explain, diagnose",[T07 Object detection] Which of the following correctly identifies examples of one-stage and two-stage CNN-based object detectors?,"A. One-stage: ImageNet and Darknet; Two-stage: YOLOv3 and YOLOv8
+B. One-stage: Faster R-CNN and Mask R-CNN; Two-stage: YOLO and SSD
+C. One-stage: YOLO and SSD; Two-stage: Faster R-CNN and Mask R-CNN
+D. One-stage: RPN and NMS; Two-stage: RetinaNet and CenterNet",A. One-stage: ImageNet and Darknet; Two-stage: YOLOv3 and YOLOv8,C. One-stage: YOLO and SSD; Two-stage: Faster R-CNN and Mask R-CNN,,,,
+S09,1. [T04 Convolutional neural networks] Which combination best characterizes a convolutional neural network (CNN) compared with a standard multilayer perceptron (MLP)? → chose A (right),[T07 Object detection] What two tasks does object detection combine?,"A. Feature extraction and color correction
+B. Image classification and object localization
+C. Image segmentation and image compression
+D. Object tracking and image generation",D. Object tracking and image generation,B. Image classification and object localization,,,,
+S10,1. [T01 Visual deep learning applications] Which visual deep learning application follows one or more objects across a sequence of video frames? → chose D (right),[T02 Machine learning paradigms and evaluation] What does a discriminative method model in classification?,"A. Only the prior probability of each class
+B. The posterior probability of a class given the input
+C. The distance between predicted and target vectors
+D. The likelihood of the input given a class and the class prior",D. The likelihood of the input given a class and the class prior,B. The posterior probability of a class given the input,,,,
+S11,"1. [T08 Video object tracking] In a tracking-by-detection approach, what are the two primary components used to maintain object identities across video frames? → chose A (WRONG; key C)
+2. [T02 Machine learning paradigms and evaluation] Which statement correctly distinguishes supervised learning from unsupervised learning? → chose A (right)
+Follow-ups already given: T08 Video object tracking: explain","[T08 Video object tracking] In video object tracking, what is the goal of the target-association assignment problem?","A. To assign multiple detections to the same target whenever possible
+B. To estimate 3D object positions without using association costs
+C. To maximize the number of false positives in each video frame
+D. To assign each tracking target a unique detection while minimizing the total association cost",A. To assign multiple detections to the same target whenever possible,D. To assign each tracking target a unique detection while minimizing the total association cost,,,,
+S12,"1. [T09 Image segmentation] What does pixel-wise cross-entropy loss compare for each pixel in an image segmentation task? → chose B (right)
+2. [T09 Image segmentation] In a fully convolutional network for semantic segmentation, what do the output channels represent? → chose B (right)",[T11 Human pose estimation] Which metric is used to evaluate human keypoint detection on the COCO dataset instead of intersection over union (IoU)?,"A. Object Keypoint Similarity (OKS)
+B. Pixel accuracy
+C. Mean squared error (MSE)
+D. Dice coefficient",B. Pixel accuracy,A. Object Keypoint Similarity (OKS),,,,
+S13,(no earlier answers in this session),[T09 Image segmentation] What is the primary purpose of skip connections in fully convolutional networks for image segmentation?,"A. To replace pixel-level predictions with bounding boxes
+B. To classify the entire image using a single label
+C. To combine information from lower and higher layers
+D. To remove all pooling layers from the network",B. To classify the entire image using a single label,C. To combine information from lower and higher layers,,,,
+S14,1. [T11 Human pose estimation] What is the primary task of Human Pose Estimation (HPE)? → chose A (right),[T11 Human pose estimation] How does HRNet differ from Keypoint R-CNN in the way it defines the loss for human pose estimation?,"A. HRNet does not use a loss function because keypoints are extracted directly from image pixels
+B. HRNet uses mean squared error with Gaussian-encoded ground-truth points, whereas Keypoint R-CNN uses one-hot single-point cross-entropy
+C. HRNet uses an instance-segmentation loss, whereas Keypoint R-CNN uses only classification loss
+D. HRNet uses one-hot single-point cross-entropy, whereas Keypoint R-CNN uses mean squared error with Gaussian-encoded points","D. HRNet uses one-hot single-point cross-entropy, whereas Keypoint R-CNN uses mean squared error with Gaussian-encoded points","B. HRNet uses mean squared error with Gaussian-encoded ground-truth points, whereas Keypoint R-CNN uses one-hot single-point cross-entropy",,,,
+S15,"1. [T07 Object detection] In object detection, how is Intersection over Union (IoU) commonly used to classify a predicted bounding box? → chose A (right)","[T10 Transformers, multimodality, and 3D perception] What is the primary purpose of Contrastive Language-Image Pre-training (CLIP) as described in the lecture?","A. To generate text by predicting the next word
+B. To project 3D world coordinates onto a 2D image plane
+C. To align text and image representations
+D. To train diffusion models only during forward diffusion",A. To generate text by predicting the next word,C. To align text and image representations,,,,
+S16,"1. [T01 Visual deep learning applications] Which visual deep learning application follows one or more objects across a sequence of video frames? → chose D (right)
+2. [T01 Visual deep learning applications] Which visual deep learning application estimates the configuration of a person's body in 2D or 3D? → chose C (right)",[T01 Visual deep learning applications] Which visual perception task identifies and delineates each individual object separately when multiple objects appear in an image?,"A. Image classification
+B. Instance segmentation
+C. Object detection
+D. Classification with localization",C. Object detection,B. Instance segmentation,,,,
+S17,"1. [T05 Practical CNN adaptation] What is the primary objective of domain adaptation when applying a CNN trained on one domain to another? → chose B (WRONG; key A)
+Follow-ups already given: T05 Practical CNN adaptation: explain","[T05 Practical CNN adaptation] Why can a CNN’s classification accuracy decrease when it is applied to a different dataset, such as training on MNIST and testing on USPS?","A. Because the target dataset must always contain fewer images than the source dataset
+B. Because CNNs can only classify images with exactly 1,000 classes
+C. Because the model encounters domain shift between the source and target data
+D. Because CNNs are designed only for regression applications",A. Because the target dataset must always contain fewer images than the source dataset,C. Because the model encounters domain shift between the source and target data,,,,
+S18,"1. [T09 Image segmentation] What is the primary purpose of skip connections in fully convolutional networks for image segmentation? → chose B (WRONG; key C)
+2. [T09 Image segmentation] What does pixel-wise cross-entropy loss compare for each pixel in an image segmentation task? → chose B (right)
+3. [T11 Human pose estimation] What is the primary task of Human Pose Estimation (HPE)? → chose B (WRONG; key A)
+4. [T11 Human pose estimation] Which metric is used to evaluate human keypoint detection on the COCO dataset instead of intersection over union (IoU)? → chose A (right)
+Follow-ups already given: T09 Image segmentation: explain; T11 Human pose estimation: explain","[T10 Transformers, multimodality, and 3D perception] What mechanism is highlighted as central to the Transformer architecture in the lecture material?","A. Self-attention
+B. Next-word prediction
+C. Reverse diffusion
+D. 3D physical interaction",B. Next-word prediction,A. Self-attention,,,,
+S19,"1. [T04 Convolutional neural networks] Which operation does maximum pooling perform in a convolutional neural network? → chose D (WRONG; key A)
+2. [T04 Convolutional neural networks] What is a key benefit of weight sharing in convolutional neural networks? → chose C (right)
+Follow-ups already given: T04 Convolutional neural networks: explain, diagnose",[T04 Convolutional neural networks] Which combination best characterizes a convolutional neural network (CNN) compared with a standard multilayer perceptron (MLP)?,"A. Partial connections and shared weights
+B. Random connections and independently trained weights for each image
+C. Fully connected layers and unique weights for every connection
+D. No learnable weights and no backpropagation",B. Random connections and independently trained weights for each image,A. Partial connections and shared weights,,,,
+S20,1. [T07 Object detection] What two tasks does object detection combine? → chose B (right),[T08 Video object tracking] What does the IDF1 metric primarily compare in video object tracking?,"A. The similarity between ground-truth trajectories and computed trajectories
+B. The accuracy of individual object detections in each frame
+C. The number of camera views used to observe each object
+D. The processing speed of the tracking algorithm",B. The accuracy of individual object detections in each frame,A. The similarity between ground-truth trajectories and computed trajectories,,,,
