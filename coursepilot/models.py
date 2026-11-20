@@ -99,5 +99,6 @@ class Decision(_Serde):
     source_chunk_ids: list[str]
     reason: str
     policy: str = "rule"                # "rule" | "agent" | "agent→fallback"
+    weak_topics: list[str] = field(default_factory=list)   # advisory; never written to TopicState
     model_calls: int = 0
     latency_s: float = 0.0

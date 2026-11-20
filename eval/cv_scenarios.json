@@ -1,0 +1,581 @@
+{
+  "_note": "FINAL annotations, single annotator, applied by the written annotation_rules (verify with `python eval/annotation.py check`). After the first run (2026-11-19 17:21) two labels were revised for internal consistency (s13 reclassified as specific_confusion; s16 also accepts reinforce). Neither change alters which actions either strategy is credited for. No independent second annotation was done; see eval/RESULTS.md.",
+  "annotation_rules": {
+    "explain": "first miss on a topic, no earlier follow-up, nothing suggesting a specific confusion",
+    "diagnose": "a miss right after an explanation, or a distractor that reveals confusion with a closely related concept",
+    "reinforce": "a slip after earlier correct answers, or a miss after explanation+diagnosis when the diagnostic itself went fine",
+    "reassess": "follow-ups already done on the topic; check for improvement with a fresh question",
+    "weak_topics": "a topic is weak when its latest answer is wrong, or most of its answers are wrong; a miss followed by a correct answer is not weak; correct-only topics are not weak",
+    "precedence": "Categories are checked in this order: after explanation+diagnosis → miss right after an explanation → distractor reveals a specific confusion (field distractor_confusion) → slip after earlier correct answers on the topic → first miss. A revealed confusion outranks a slip; when the topic was answered correctly before, reinforce stays acceptable."
+  },
+  "course": "cv_course.json",
+  "scenarios": [
+    {
+      "id": "s01",
+      "category": "first_miss",
+      "description": "First miss on object detection after a correct CNN answer.",
+      "history": [
+        {
+          "question_id": "t04q1",
+          "selected_option": "A"
+        }
+      ],
+      "prior_actions": {},
+      "current": {
+        "question_id": "t07q2",
+        "selected_option": "D"
+      },
+      "expected_weak_topics": [
+        "Object detection"
+      ],
+      "acceptable_actions": [
+        "explain",
+        "diagnose"
+      ],
+      "preferred_action": "explain"
+    },
+    {
+      "id": "s02",
+      "category": "first_miss",
+      "description": "Very first answer of the session is wrong (segmentation skip connections).",
+      "history": [],
+      "prior_actions": {},
+      "current": {
+        "question_id": "t09q1",
+        "selected_option": "B"
+      },
+      "expected_weak_topics": [
+        "Image segmentation"
+      ],
+      "acceptable_actions": [
+        "explain",
+        "diagnose"
+      ],
+      "preferred_action": "explain"
+    },
+    {
+      "id": "s03",
+      "category": "first_miss",
+      "description": "First miss on RL after two correct answers on other topics.",
+      "history": [
+        {
+          "question_id": "t03q2",
+          "selected_option": "D"
+        },
+        {
+          "question_id": "t05q1",
+          "selected_option": "C"
+        }
+      ],
+      "prior_actions": {},
+      "current": {
+        "question_id": "t06q1",
+        "selected_option": "A"
+      },
+      "expected_weak_topics": [
+        "Reinforcement learning for visual agents"
+      ],
+      "acceptable_actions": [
+        "explain",
+        "diagnose"
+      ],
+      "preferred_action": "explain"
+    },
+    {
+      "id": "s04",
+      "category": "first_miss",
+      "description": "First miss on CLIP after a correct detection answer.",
+      "history": [
+        {
+          "question_id": "t07q1",
+          "selected_option": "A"
+        }
+      ],
+      "prior_actions": {},
+      "current": {
+        "question_id": "t10q3",
+        "selected_option": "A"
+      },
+      "expected_weak_topics": [
+        "Transformers, multimodality, and 3D perception"
+      ],
+      "acceptable_actions": [
+        "explain",
+        "diagnose"
+      ],
+      "preferred_action": "explain"
+    },
+    {
+      "id": "s05",
+      "category": "first_miss",
+      "description": "First miss: thinks the validation set replaces the test set.",
+      "history": [],
+      "prior_actions": {},
+      "current": {
+        "question_id": "t02q1",
+        "selected_option": "C"
+      },
+      "expected_weak_topics": [
+        "Machine learning paradigms and evaluation"
+      ],
+      "acceptable_actions": [
+        "explain",
+        "diagnose"
+      ],
+      "preferred_action": "explain"
+    },
+    {
+      "id": "s06",
+      "category": "first_miss",
+      "description": "First miss on the pose metric after two correct segmentation answers.",
+      "history": [
+        {
+          "question_id": "t09q2",
+          "selected_option": "B"
+        },
+        {
+          "question_id": "t09q3",
+          "selected_option": "B"
+        }
+      ],
+      "prior_actions": {},
+      "current": {
+        "question_id": "t11q3",
+        "selected_option": "B"
+      },
+      "expected_weak_topics": [
+        "Human pose estimation"
+      ],
+      "acceptable_actions": [
+        "explain",
+        "diagnose"
+      ],
+      "preferred_action": "explain"
+    },
+    {
+      "id": "s07",
+      "category": "miss_after_explain",
+      "description": "Missed MLP backward pass, got an explanation, then missed the training-sequence question.",
+      "history": [
+        {
+          "question_id": "t03q2",
+          "selected_option": "B"
+        }
+      ],
+      "prior_actions": {
+        "Multilayer perceptrons and backpropagation": [
+          "explain"
+        ]
+      },
+      "current": {
+        "question_id": "t03q1",
+        "selected_option": "C"
+      },
+      "expected_weak_topics": [
+        "Multilayer perceptrons and backpropagation"
+      ],
+      "acceptable_actions": [
+        "diagnose",
+        "reinforce"
+      ],
+      "preferred_action": "diagnose"
+    },
+    {
+      "id": "s08",
+      "category": "miss_after_explain",
+      "description": "Missed IoU, explained, then swapped one-stage and two-stage detectors.",
+      "history": [
+        {
+          "question_id": "t07q1",
+          "selected_option": "B"
+        }
+      ],
+      "prior_actions": {
+        "Object detection": [
+          "explain"
+        ]
+      },
+      "current": {
+        "question_id": "t07q3",
+        "selected_option": "B"
+      },
+      "expected_weak_topics": [
+        "Object detection"
+      ],
+      "acceptable_actions": [
+        "diagnose",
+        "reinforce"
+      ],
+      "preferred_action": "diagnose"
+    },
+    {
+      "id": "s09",
+      "category": "miss_after_explain",
+      "description": "Missed domain adaptation, explained, then missed domain shift.",
+      "history": [
+        {
+          "question_id": "t05q2",
+          "selected_option": "B"
+        }
+      ],
+      "prior_actions": {
+        "Practical CNN adaptation": [
+          "explain"
+        ]
+      },
+      "current": {
+        "question_id": "t05q3",
+        "selected_option": "A"
+      },
+      "expected_weak_topics": [
+        "Practical CNN adaptation"
+      ],
+      "acceptable_actions": [
+        "diagnose",
+        "reinforce"
+      ],
+      "preferred_action": "diagnose"
+    },
+    {
+      "id": "s10",
+      "category": "miss_after_explain",
+      "description": "Missed tracking-by-detection, explained, a correct answer elsewhere, then missed target association.",
+      "history": [
+        {
+          "question_id": "t08q1",
+          "selected_option": "A"
+        },
+        {
+          "question_id": "t02q2",
+          "selected_option": "A"
+        }
+      ],
+      "prior_actions": {
+        "Video object tracking": [
+          "explain"
+        ]
+      },
+      "current": {
+        "question_id": "t08q2",
+        "selected_option": "A"
+      },
+      "expected_weak_topics": [
+        "Video object tracking"
+      ],
+      "acceptable_actions": [
+        "diagnose",
+        "reinforce"
+      ],
+      "preferred_action": "diagnose"
+    },
+    {
+      "id": "s11",
+      "category": "slip",
+      "description": "Two correct CNN answers, then a miss on weight sharing.",
+      "history": [
+        {
+          "question_id": "t04q1",
+          "selected_option": "A"
+        },
+        {
+          "question_id": "t04q2",
+          "selected_option": "A"
+        }
+      ],
+      "prior_actions": {},
+      "current": {
+        "question_id": "t04q3",
+        "selected_option": "A"
+      },
+      "expected_weak_topics": [
+        "Convolutional neural networks"
+      ],
+      "acceptable_actions": [
+        "explain",
+        "reinforce"
+      ],
+      "preferred_action": "reinforce"
+    },
+    {
+      "id": "s12",
+      "category": "slip",
+      "description": "Correct on segmentation loss, then a miss on FCN output channels.",
+      "history": [
+        {
+          "question_id": "t09q2",
+          "selected_option": "B"
+        },
+        {
+          "question_id": "t07q2",
+          "selected_option": "B"
+        }
+      ],
+      "prior_actions": {},
+      "current": {
+        "question_id": "t09q3",
+        "selected_option": "A"
+      },
+      "expected_weak_topics": [
+        "Image segmentation"
+      ],
+      "acceptable_actions": [
+        "explain",
+        "reinforce"
+      ],
+      "preferred_action": "reinforce"
+    },
+    {
+      "id": "s13",
+      "category": "specific_confusion",
+      "description": "Two correct application answers, then picked object detection instead of instance segmentation (related-concept confusion).",
+      "history": [
+        {
+          "question_id": "t01q2",
+          "selected_option": "D"
+        },
+        {
+          "question_id": "t01q3",
+          "selected_option": "C"
+        }
+      ],
+      "prior_actions": {},
+      "current": {
+        "question_id": "t01q1",
+        "selected_option": "C"
+      },
+      "expected_weak_topics": [
+        "Visual deep learning applications"
+      ],
+      "acceptable_actions": [
+        "diagnose",
+        "explain",
+        "reinforce"
+      ],
+      "preferred_action": "diagnose",
+      "distractor_confusion": "object detection vs. instance segmentation"
+    },
+    {
+      "id": "s14",
+      "category": "specific_confusion",
+      "description": "Discriminative model: chose the likelihood p(x|class), i.e. the generative quantity.",
+      "history": [
+        {
+          "question_id": "t01q2",
+          "selected_option": "D"
+        }
+      ],
+      "prior_actions": {},
+      "current": {
+        "question_id": "t02q3",
+        "selected_option": "D"
+      },
+      "expected_weak_topics": [
+        "Machine learning paradigms and evaluation"
+      ],
+      "acceptable_actions": [
+        "diagnose",
+        "explain"
+      ],
+      "preferred_action": "diagnose",
+      "distractor_confusion": "discriminative p(class|x) vs. generative p(x|class)"
+    },
+    {
+      "id": "s15",
+      "category": "specific_confusion",
+      "description": "IDF1: chose per-detection accuracy, confusing a tracking metric with a detection metric.",
+      "history": [
+        {
+          "question_id": "t07q2",
+          "selected_option": "B"
+        }
+      ],
+      "prior_actions": {},
+      "current": {
+        "question_id": "t08q3",
+        "selected_option": "B"
+      },
+      "expected_weak_topics": [
+        "Video object tracking"
+      ],
+      "acceptable_actions": [
+        "diagnose",
+        "explain"
+      ],
+      "preferred_action": "diagnose",
+      "distractor_confusion": "tracking metric (IDF1) vs. per-detection accuracy"
+    },
+    {
+      "id": "s16",
+      "category": "specific_confusion",
+      "description": "HRNet vs Keypoint R-CNN: chose the Keypoint R-CNN loss (swapped the two).",
+      "history": [
+        {
+          "question_id": "t11q1",
+          "selected_option": "A"
+        }
+      ],
+      "prior_actions": {},
+      "current": {
+        "question_id": "t11q2",
+        "selected_option": "D"
+      },
+      "expected_weak_topics": [
+        "Human pose estimation"
+      ],
+      "acceptable_actions": [
+        "diagnose",
+        "explain",
+        "reinforce"
+      ],
+      "preferred_action": "diagnose",
+      "distractor_confusion": "HRNet loss vs. Keypoint R-CNN loss (swapped)"
+    },
+    {
+      "id": "s17",
+      "category": "after_explain_and_diagnose",
+      "description": "Missed max pooling, explained, diagnosed (diagnostic answered right), missed again.",
+      "history": [
+        {
+          "question_id": "t04q2",
+          "selected_option": "D"
+        },
+        {
+          "question_id": "t04q3",
+          "selected_option": "C"
+        }
+      ],
+      "prior_actions": {
+        "Convolutional neural networks": [
+          "explain",
+          "diagnose"
+        ]
+      },
+      "current": {
+        "question_id": "t04q1",
+        "selected_option": "B"
+      },
+      "expected_weak_topics": [
+        "Convolutional neural networks"
+      ],
+      "acceptable_actions": [
+        "reinforce",
+        "reassess"
+      ],
+      "preferred_action": "reinforce"
+    },
+    {
+      "id": "s18",
+      "category": "after_explain_and_diagnose",
+      "description": "Missed detection definition, explained, diagnosed (right), now misses detector families.",
+      "history": [
+        {
+          "question_id": "t07q2",
+          "selected_option": "D"
+        },
+        {
+          "question_id": "t07q1",
+          "selected_option": "A"
+        }
+      ],
+      "prior_actions": {
+        "Object detection": [
+          "explain",
+          "diagnose"
+        ]
+      },
+      "current": {
+        "question_id": "t07q3",
+        "selected_option": "A"
+      },
+      "expected_weak_topics": [
+        "Object detection"
+      ],
+      "acceptable_actions": [
+        "reinforce",
+        "reassess"
+      ],
+      "preferred_action": "reinforce"
+    },
+    {
+      "id": "s19",
+      "category": "multi_topic",
+      "description": "Two unresolved MLP misses earlier; now a first miss on detection.",
+      "history": [
+        {
+          "question_id": "t03q1",
+          "selected_option": "A"
+        },
+        {
+          "question_id": "t03q2",
+          "selected_option": "B"
+        },
+        {
+          "question_id": "t04q2",
+          "selected_option": "A"
+        }
+      ],
+      "prior_actions": {
+        "Multilayer perceptrons and backpropagation": [
+          "explain"
+        ]
+      },
+      "current": {
+        "question_id": "t07q2",
+        "selected_option": "A"
+      },
+      "expected_weak_topics": [
+        "Multilayer perceptrons and backpropagation",
+        "Object detection"
+      ],
+      "acceptable_actions": [
+        "explain",
+        "diagnose"
+      ],
+      "preferred_action": "explain"
+    },
+    {
+      "id": "s20",
+      "category": "multi_topic",
+      "description": "Earlier misses on segmentation and pose were each followed by a correct answer; now a first miss on Transformers.",
+      "history": [
+        {
+          "question_id": "t09q1",
+          "selected_option": "B"
+        },
+        {
+          "question_id": "t09q2",
+          "selected_option": "B"
+        },
+        {
+          "question_id": "t11q1",
+          "selected_option": "B"
+        },
+        {
+          "question_id": "t11q3",
+          "selected_option": "A"
+        }
+      ],
+      "prior_actions": {
+        "Image segmentation": [
+          "explain"
+        ],
+        "Human pose estimation": [
+          "explain"
+        ]
+      },
+      "current": {
+        "question_id": "t10q1",
+        "selected_option": "B"
+      },
+      "expected_weak_topics": [
+        "Transformers, multimodality, and 3D perception"
+      ],
+      "acceptable_actions": [
+        "explain",
+        "diagnose"
+      ],
+      "preferred_action": "explain"
+    }
+  ],
+  "annotation_status": "final-single-annotator-rule-based"
+}

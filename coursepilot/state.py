@@ -14,22 +14,31 @@ from .models import Attempt, Question, TopicState, TopicStatus
 REVIEW_STATUSES = {TopicStatus.NEEDS_PRACTICE.value, TopicStatus.REVIEW.value}
 
 
-def topic_status(attempts: list[Attempt]) -> tuple[str, str]:
+def status_from_results(results: list[bool]) -> tuple[str, str]:
     """Conservative rule: one answer is never enough to call a topic mastered or weak."""
-    if not attempts:
+    if not results:
         return TopicStatus.NOT_SEEN.value, "no answers yet"
-    n, right = len(attempts), sum(a.is_correct for a in attempts)
+    n, right = len(results), sum(results)
     summary = f"{right}/{n} correct this session"
-    last2 = attempts[-2:]
+    last2 = results[-2:]
     if n == 1:
-        if attempts[0].is_correct:
+        if results[0]:
             return TopicStatus.INSUFFICIENT.value, summary + " (one answer is not enough evidence)"
         return TopicStatus.REVIEW.value, summary + " (single miss — review suggested, not a firm judgment)"
-    if all(a.is_correct for a in last2):
+    if all(last2):
         return TopicStatus.POSSIBLY_MASTERED.value, summary + "; last two correct"
-    if not any(a.is_correct for a in last2):
+    if not any(last2):
         return TopicStatus.NEEDS_PRACTICE.value, summary + "; last two incorrect"
     return TopicStatus.REVIEW.value, summary + "; mixed recent results"
+
+
+def topic_status(attempts: list[Attempt]) -> tuple[str, str]:
+    return status_from_results([a.is_correct for a in attempts])
+
+
+def rule_weak_topics(record: dict[str, list[bool]]) -> list[str]:
+    """Topics the shared status rule labels 'needs practice' or 'review recommended'."""
+    return [t for t, res in record.items() if status_from_results(res)[0] in REVIEW_STATUSES]
 
 
 @dataclass
@@ -56,6 +65,13 @@ class SessionState:
 
     def topic_attempts(self, topic: str) -> list[Attempt]:
         return [a for a in self._attempts if a.topic == topic]
+
+    def session_record(self) -> dict[str, list[bool]]:
+        """Right/wrong sequence per attempted topic, oldest first."""
+        rec: dict[str, list[bool]] = {}
+        for a in self._attempts:
+            rec.setdefault(a.topic, []).append(a.is_correct)
+        return rec
 
     def topic_activities(self, topic: str) -> list[str]:
         return [r.action for r in self.activities if r.topic == topic]

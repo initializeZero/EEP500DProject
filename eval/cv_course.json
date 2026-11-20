@@ -1,0 +1,981 @@
+{
+  "_note": "Real-course fixture. Lecture text is NOT stored: chunks are re-extracted from source_files. Questions are model-generated drafts until 'reviewed' is true.",
+  "source_files": [
+    {
+      "path": "test_slide_docs/2026-1 Course Overeview and Introduction.pdf",
+      "sha256": "92194ed64656a2c07129793c01186f92410d2145078e9f55f95cc3fa09b84b3f",
+      "chunks": 56
+    },
+    {
+      "path": "test_slide_docs/2026-2 From MLPs to CNNs.pdf",
+      "sha256": "5b43add9b601817999d56c79918b17894138ed60d817c3b9aa713f3ec51ac9d1",
+      "chunks": 50
+    },
+    {
+      "path": "test_slide_docs/2026-3 Practical Use of CNNs.pdf",
+      "sha256": "8b7ab1249d21d7e825915927032bfcf3a527153316c53bd24549c6fb76d52742",
+      "chunks": 59
+    },
+    {
+      "path": "test_slide_docs/2026-4 Object Detection and Tracking.pdf",
+      "sha256": "8db8c737c6b5816b5a8ef7116e2b0a2cb8d3cfbf8fcb2e4e8d89233dd5dd4eb9",
+      "chunks": 61
+    },
+    {
+      "path": "test_slide_docs/2026-5 Image Segmentation and Human Pose.pdf",
+      "sha256": "6d66937d34780ae3b0536dc31b95f31a0f0e94cecf3630a071bbf1176be64bc5",
+      "chunks": 35
+    }
+  ],
+  "topics": {
+    "Visual deep learning applications": [
+      "L1_p4",
+      "L1_p5",
+      "L1_p6",
+      "L1_p7",
+      "L1_p8",
+      "L1_p9",
+      "L1_p10",
+      "L1_p11",
+      "L1_p12",
+      "L1_p13"
+    ],
+    "Machine learning paradigms and evaluation": [
+      "L1_p36",
+      "L1_p37",
+      "L1_p41",
+      "L1_p42",
+      "L1_p43",
+      "L1_p44",
+      "L1_p45",
+      "L1_p46",
+      "L1_p47",
+      "L1_p48",
+      "L1_p49",
+      "L1_p50",
+      "L1_p51",
+      "L1_p52",
+      "L1_p53",
+      "L1_p54",
+      "L1_p55",
+      "L1_p56",
+      "L1_p57",
+      "L1_p58",
+      "L1_p59",
+      "L1_p60"
+    ],
+    "Multilayer perceptrons and backpropagation": [
+      "L2_p2",
+      "L2_p3",
+      "L2_p4",
+      "L2_p5",
+      "L2_p6",
+      "L2_p7",
+      "L2_p8",
+      "L2_p9",
+      "L2_p10",
+      "L2_p11",
+      "L2_p12",
+      "L2_p12_1",
+      "L2_p13",
+      "L2_p14",
+      "L2_p15",
+      "L2_p16",
+      "L2_p17",
+      "L2_p19",
+      "L2_p21",
+      "L2_p22",
+      "L2_p23",
+      "L2_p24",
+      "L2_p25",
+      "L2_p28",
+      "L2_p29",
+      "L2_p30"
+    ],
+    "Convolutional neural networks": [
+      "L1_p14",
+      "L1_p15",
+      "L1_p16",
+      "L1_p17",
+      "L1_p18",
+      "L2_p31",
+      "L2_p32",
+      "L2_p34",
+      "L2_p35",
+      "L2_p37",
+      "L2_p38",
+      "L2_p39",
+      "L2_p40",
+      "L2_p41",
+      "L2_p42",
+      "L2_p43",
+      "L2_p44",
+      "L2_p45",
+      "L2_p46",
+      "L2_p47",
+      "L2_p48",
+      "L2_p49",
+      "L2_p50",
+      "L2_p52",
+      "L2_p53",
+      "L2_p54",
+      "L2_p55"
+    ],
+    "Practical CNN adaptation": [
+      "L3_p2",
+      "L3_p3",
+      "L3_p4",
+      "L3_p6",
+      "L3_p7",
+      "L3_p8",
+      "L3_p9",
+      "L3_p10",
+      "L3_p11",
+      "L3_p12",
+      "L3_p13",
+      "L3_p14",
+      "L3_p15",
+      "L3_p16",
+      "L3_p17",
+      "L3_p18",
+      "L3_p19",
+      "L3_p20",
+      "L3_p21",
+      "L3_p22",
+      "L3_p23",
+      "L3_p24",
+      "L3_p25",
+      "L3_p26",
+      "L3_p27",
+      "L3_p28",
+      "L3_p29",
+      "L3_p30",
+      "L3_p31",
+      "L3_p32",
+      "L3_p33",
+      "L3_p34",
+      "L3_p35",
+      "L3_p36",
+      "L3_p37",
+      "L3_p38",
+      "L3_p39",
+      "L3_p40",
+      "L3_p41",
+      "L3_p42",
+      "L3_p43",
+      "L3_p44",
+      "L3_p45",
+      "L3_p46"
+    ],
+    "Reinforcement learning for visual agents": [
+      "L3_p47",
+      "L3_p48",
+      "L3_p49",
+      "L3_p50",
+      "L3_p51",
+      "L3_p52",
+      "L3_p53",
+      "L3_p54",
+      "L3_p55",
+      "L3_p56",
+      "L3_p57",
+      "L3_p58",
+      "L3_p59",
+      "L3_p60"
+    ],
+    "Object detection": [
+      "L4_p2",
+      "L4_p3",
+      "L4_p4",
+      "L4_p5",
+      "L4_p6",
+      "L4_p7",
+      "L4_p8",
+      "L4_p10",
+      "L4_p11",
+      "L4_p12",
+      "L4_p13",
+      "L4_p14",
+      "L4_p15",
+      "L4_p16",
+      "L4_p17",
+      "L4_p18",
+      "L4_p19",
+      "L4_p20",
+      "L4_p21",
+      "L4_p22",
+      "L4_p23",
+      "L4_p24",
+      "L4_p25",
+      "L4_p26",
+      "L4_p27",
+      "L4_p28",
+      "L4_p29",
+      "L4_p30",
+      "L4_p31",
+      "L4_p32",
+      "L4_p33",
+      "L4_p34",
+      "L4_p35",
+      "L4_p36",
+      "L4_p37",
+      "L4_p38",
+      "L4_p39",
+      "L4_p40"
+    ],
+    "Video object tracking": [
+      "L1_p10",
+      "L4_p41",
+      "L4_p42",
+      "L4_p43",
+      "L4_p44",
+      "L4_p45",
+      "L4_p46",
+      "L4_p47",
+      "L4_p48",
+      "L4_p49",
+      "L4_p50",
+      "L4_p51",
+      "L4_p52",
+      "L4_p53",
+      "L4_p54",
+      "L4_p55",
+      "L4_p56",
+      "L4_p57",
+      "L4_p58",
+      "L4_p59",
+      "L4_p60",
+      "L4_p61",
+      "L4_p62"
+    ],
+    "Image segmentation": [
+      "L5_p2",
+      "L5_p3",
+      "L5_p5",
+      "L5_p7",
+      "L5_p8",
+      "L5_p9",
+      "L5_p12",
+      "L5_p13",
+      "L5_p14",
+      "L5_p15",
+      "L5_p16",
+      "L5_p17",
+      "L5_p18",
+      "L5_p19",
+      "L5_p21",
+      "L5_p24",
+      "L5_p25",
+      "L5_p27",
+      "L5_p28",
+      "L5_p29",
+      "L5_p33",
+      "L5_p35",
+      "L5_p36"
+    ],
+    "Transformers, multimodality, and 3D perception": [
+      "L1_p19",
+      "L1_p20",
+      "L1_p21",
+      "L1_p22",
+      "L1_p23",
+      "L1_p24",
+      "L1_p25",
+      "L1_p26",
+      "L1_p27",
+      "L1_p28",
+      "L1_p29",
+      "L1_p30",
+      "L1_p31",
+      "L1_p32",
+      "L1_p33",
+      "L1_p34"
+    ],
+    "Human pose estimation": [
+      "L1_p11",
+      "L1_p12",
+      "L5_p38",
+      "L5_p39",
+      "L5_p40",
+      "L5_p41",
+      "L5_p42",
+      "L5_p43",
+      "L5_p45",
+      "L5_p46",
+      "L5_p47",
+      "L5_p48",
+      "L5_p49"
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "t01q1",
+      "topic": "Visual deep learning applications",
+      "prompt": "Which visual perception task identifies and delineates each individual object separately when multiple objects appear in an image?",
+      "options": [
+        "Image classification",
+        "Instance segmentation",
+        "Object detection",
+        "Classification with localization"
+      ],
+      "correct_option": "B",
+      "explanation": "Instance segmentation handles multiple objects while distinguishing and segmenting each individual instance separately, as shown in the visual perception task examples.",
+      "source_chunk_ids": [
+        "L1_p7",
+        "L1_p9"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t01q2",
+      "topic": "Visual deep learning applications",
+      "prompt": "Which visual deep learning application follows one or more objects across a sequence of video frames?",
+      "options": [
+        "Image classification",
+        "Image generation",
+        "Dimensionality reduction",
+        "Visual object tracking"
+      ],
+      "correct_option": "D",
+      "explanation": "Visual object tracking follows a single object or multiple objects from the first frame through subsequent frames, as shown in the lecture material.",
+      "source_chunk_ids": [
+        "L1_p10"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t01q3",
+      "topic": "Visual deep learning applications",
+      "prompt": "Which visual deep learning application estimates the configuration of a person's body in 2D or 3D?",
+      "options": [
+        "Image classification",
+        "Object tracking",
+        "Human pose estimation",
+        "Semantic segmentation"
+      ],
+      "correct_option": "C",
+      "explanation": "Human pose estimation is specifically identified as a 2D/3D visual application for estimating human body configuration.",
+      "source_chunk_ids": [
+        "L1_p11"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q1",
+      "topic": "Machine learning paradigms and evaluation",
+      "prompt": "In hold-out cross-validation, what is the primary purpose of the validation subset?",
+      "options": [
+        "To train the model’s parameters directly",
+        "To ensure that every data point is used only once",
+        "To replace the testing subset when comparing multiple models",
+        "To evaluate performance during training and help prevent over-training"
+      ],
+      "correct_option": "D",
+      "explanation": "The validation subset is periodically used during training to evaluate performance and determine when to stop, helping avoid over-training. The testing subset is reserved for evaluating models after training.",
+      "source_chunk_ids": [
+        "L1_p53"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q2",
+      "topic": "Machine learning paradigms and evaluation",
+      "prompt": "Which statement correctly distinguishes supervised learning from unsupervised learning?",
+      "options": [
+        "Supervised learning uses labeled data for a specific task, whereas unsupervised learning discovers patterns without labeled training data.",
+        "Supervised learning discovers patterns without labels, whereas unsupervised learning requires large amounts of labeled data.",
+        "Unsupervised learning is limited to regression, whereas supervised learning is limited to clustering.",
+        "Both supervised and unsupervised learning require large amounts of labeled data."
+      ],
+      "correct_option": "A",
+      "explanation": "Supervised learning requires labeled data to train a system for a specific use case, while unsupervised learning finds implicit patterns without labeled training data.",
+      "source_chunk_ids": [
+        "L1_p37"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q3",
+      "topic": "Machine learning paradigms and evaluation",
+      "prompt": "What does a discriminative method model in classification?",
+      "options": [
+        "Only the prior probability of each class",
+        "The posterior probability of a class given the input",
+        "The distance between predicted and target vectors",
+        "The likelihood of the input given a class and the class prior"
+      ],
+      "correct_option": "B",
+      "explanation": "Discriminative methods model the posterior probability, while generative methods model the likelihood and prior.",
+      "source_chunk_ids": [
+        "L1_p44"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q1",
+      "topic": "Multilayer perceptrons and backpropagation",
+      "prompt": "Which sequence best describes the basic training process for a multilayer perceptron?",
+      "options": [
+        "Update the weights once before any training pattern is presented and use the same output thereafter",
+        "Randomly change the input features, select the largest input, and leave the weights unchanged",
+        "Compare the target with the input before presenting the pattern, then remove the hidden layers",
+        "Present a training pattern, feed it through the network, compare the output with the target, and update the weights"
+      ],
+      "correct_option": "D",
+      "explanation": "The lecture describes presenting a training pattern, feeding it through the network, comparing the output with the target, and updating the weights. This is the core iterative training procedure for an MLP.",
+      "source_chunk_ids": [
+        "L2_p10"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q2",
+      "topic": "Multilayer perceptrons and backpropagation",
+      "prompt": "In multilayer perceptron training, what is the primary role of the backward pass?",
+      "options": [
+        "To initialize all weights to random values",
+        "To perform inference and produce the network's output",
+        "To select the input patterns for the dataset",
+        "To learn by propagating error information and updating the weights"
+      ],
+      "correct_option": "D",
+      "explanation": "The lecture states that the forward pass performs inference, while the backward pass performs learning. Thus, the backward pass is used to learn from the error and update the network weights.",
+      "source_chunk_ids": [
+        "L2_p7"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q3",
+      "topic": "Multilayer perceptrons and backpropagation",
+      "prompt": "For a softmax output layer with cross-entropy loss, what is the gradient of the loss with respect to the weight w32 connecting hidden unit h3 to output unit 2?",
+      "options": [
+        "∂L/∂w32 = h3(o2 + t2)",
+        "∂L/∂w32 = h3(t2 − o1)",
+        "∂L/∂w32 = h3(o2 − t2)",
+        "∂L/∂w32 = o2 − t2"
+      ],
+      "correct_option": "C",
+      "explanation": "The lecture gives the cross-entropy gradient as ∂L/∂w32 = h3(o2 − t2), where h3 is the input from the hidden unit, o2 is the output, and t2 is the target. Thus option A is correct.",
+      "source_chunk_ids": [
+        "L2_p22"
+      ],
+      "purpose": "initial",
+      "flagged": true,
+      "flag_reason": "correct answer has no word overlap with cited sources",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q1",
+      "topic": "Convolutional neural networks",
+      "prompt": "Which combination best characterizes a convolutional neural network (CNN) compared with a standard multilayer perceptron (MLP)?",
+      "options": [
+        "Partial connections and shared weights",
+        "Random connections and independently trained weights for each image",
+        "Fully connected layers and unique weights for every connection",
+        "No learnable weights and no backpropagation"
+      ],
+      "correct_option": "A",
+      "explanation": "The lecture identifies partial connections and shared weights as key characteristics of CNNs. It also notes that backpropagation learning can still be applied to CNNs.",
+      "source_chunk_ids": [
+        "L1_p14"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q2",
+      "topic": "Convolutional neural networks",
+      "prompt": "Which operation does maximum pooling perform in a convolutional neural network?",
+      "options": [
+        "It selects the largest value within each spatial pooling region",
+        "It fully connects every feature-map value to every output unit",
+        "It sums the weights of all convolutional kernels",
+        "It averages all values within each spatial pooling region"
+      ],
+      "correct_option": "A",
+      "explanation": "Maximum pooling selects the maximum value from each spatial pooling region; the lecture contrasts max and sum pooling as spatial pooling operations.",
+      "source_chunk_ids": [
+        "L2_p42"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q3",
+      "topic": "Convolutional neural networks",
+      "prompt": "What is a key benefit of weight sharing in convolutional neural networks?",
+      "options": [
+        "It eliminates the need for training data by using fixed features",
+        "It ensures every neuron is connected to every input pixel with unique weights",
+        "It allows features to be detected regardless of their position while reducing the number of learned parameters",
+        "It restricts feature detection to one specific location in the visual field"
+      ],
+      "correct_option": "C",
+      "explanation": "Weight sharing allows CNN features to be detected regardless of their position and greatly reduces the number of learned free parameters.",
+      "source_chunk_ids": [
+        "L2_p32"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q1",
+      "topic": "Practical CNN adaptation",
+      "prompt": "When adapting a pre-trained CNN from a 1000-class ImageNet task to a new 20-class task, what is the standard modification?",
+      "options": [
+        "Reinitialize the convolutional layers while keeping the original final fully connected layer fixed.",
+        "Discard all convolutional and pooling layers and train only the original 1000-class output layer.",
+        "Replace and reinitialize the final fully connected layer so it outputs 20 classes, then continue training with labeled data from the new task.",
+        "Keep the 1000-class final layer unchanged and map its outputs to 20 classes without further training."
+      ],
+      "correct_option": "C",
+      "explanation": "The lecture states that transfer learning for a new task involves throwing away and reinitializing the final fully connected layer, changing it from 4096 × 1000 to 4096 × 20, and continuing training with labeled data from the new task.",
+      "source_chunk_ids": [
+        "L3_p2"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q2",
+      "topic": "Practical CNN adaptation",
+      "prompt": "What is the primary objective of domain adaptation when applying a CNN trained on one domain to another?",
+      "options": [
+        "Align the target domain with the source domain",
+        "Train only on synthetic images from a third domain",
+        "Replace all convolutional layers with fully connected layers",
+        "Increase the number of output classes without changing the data"
+      ],
+      "correct_option": "A",
+      "explanation": "Domain adaptation aims to align the target domain with the source domain, as stated in the lecture material.",
+      "source_chunk_ids": [
+        "L3_p40"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q3",
+      "topic": "Practical CNN adaptation",
+      "prompt": "Why can a CNN’s classification accuracy decrease when it is applied to a different dataset, such as training on MNIST and testing on USPS?",
+      "options": [
+        "Because the target dataset must always contain fewer images than the source dataset",
+        "Because CNNs can only classify images with exactly 1,000 classes",
+        "Because the model encounters domain shift between the source and target data",
+        "Because CNNs are designed only for regression applications"
+      ],
+      "correct_option": "C",
+      "explanation": "The lecture identifies domain shift as a need for domain adaptation and shows differing accuracies when transferring between MNIST and USPS, indicating that performance can change across domains.",
+      "source_chunk_ids": [
+        "L3_p41"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q1",
+      "topic": "Reinforcement learning for visual agents",
+      "prompt": "What is the core goal of an agent in reinforcement learning?",
+      "options": [
+        "To imitate a teacher's actions exactly",
+        "To select actions randomly until the environment ends",
+        "To minimize the number of actions taken regardless of their outcomes",
+        "To learn a policy through interaction with the environment that maximizes future accumulated rewards"
+      ],
+      "correct_option": "D",
+      "explanation": "Reinforcement learning trains an agent to learn from interaction with its environment and maximize future accumulated rewards, using delayed scalar feedback rather than direct instruction.",
+      "source_chunk_ids": [
+        "L3_p47"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q2",
+      "topic": "Reinforcement learning for visual agents",
+      "prompt": "In reinforcement learning for a visual game agent, what is the primary role of a policy network?",
+      "options": [
+        "To provide a nonzero reward at every time step",
+        "To estimate how good a given game position is",
+        "To select or assign probabilities to actions given a state",
+        "To enumerate every possible future move in the game"
+      ],
+      "correct_option": "C",
+      "explanation": "The lecture describes policy-gradient training using the action probability p(a_t|s_t), indicating that a policy network determines action choices given a state. A value network, in contrast, evaluates how good a position is.",
+      "source_chunk_ids": [
+        "L3_p52",
+        "L3_p55"
+      ],
+      "purpose": "initial",
+      "flagged": true,
+      "flag_reason": "correct answer has no word overlap with cited sources",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q3",
+      "topic": "Reinforcement learning for visual agents",
+      "prompt": "In AlphaGo’s Monte Carlo Tree Search, how are the policy and value networks used?",
+      "options": [
+        "They prioritize promising moves and help evaluate positions to guide the search",
+        "They replace convolutional networks with randomly selected actions",
+        "They train exclusively on labeled human games to maximize softmax likelihood",
+        "They generate the final game outcome without simulating any moves"
+      ],
+      "correct_option": "A",
+      "explanation": "The policy and value networks guide MCTS by prioritizing promising moves and estimating positions, while simulations balance exploration and exploitation. This helps reduce the otherwise enormous search space.",
+      "source_chunk_ids": [
+        "L3_p56",
+        "L3_p58"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q1",
+      "topic": "Object detection",
+      "prompt": "In object detection, how is Intersection over Union (IoU) commonly used to classify a predicted bounding box?",
+      "options": [
+        "By comparing the overlap with the ground-truth box against a predefined threshold",
+        "By measuring the classification confidence without considering localization",
+        "By determining whether the prediction uses predefined anchor boxes",
+        "By counting the number of grid cells containing the object center"
+      ],
+      "correct_option": "A",
+      "explanation": "IoU measures the overlap between predicted and reference boundaries. A predefined IoU threshold, such as 0.5, is used to classify a prediction as a true positive or false positive.",
+      "source_chunk_ids": [
+        "L4_p8"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q2",
+      "topic": "Object detection",
+      "prompt": "What two tasks does object detection combine?",
+      "options": [
+        "Feature extraction and color correction",
+        "Image classification and object localization",
+        "Image segmentation and image compression",
+        "Object tracking and image generation"
+      ],
+      "correct_option": "B",
+      "explanation": "Object detection combines classification, which predicts the object’s class, with localization, which predicts its bounding box. This is stated directly in the lecture as “Detection = Classification + Localization.”",
+      "source_chunk_ids": [
+        "L4_p3"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q3",
+      "topic": "Object detection",
+      "prompt": "Which of the following correctly identifies examples of one-stage and two-stage CNN-based object detectors?",
+      "options": [
+        "One-stage: ImageNet and Darknet; Two-stage: YOLOv3 and YOLOv8",
+        "One-stage: Faster R-CNN and Mask R-CNN; Two-stage: YOLO and SSD",
+        "One-stage: YOLO and SSD; Two-stage: Faster R-CNN and Mask R-CNN",
+        "One-stage: RPN and NMS; Two-stage: RetinaNet and CenterNet"
+      ],
+      "correct_option": "C",
+      "explanation": "The lecture lists YOLO and SSD as one-stage detectors, while Faster R-CNN and Mask R-CNN are listed as two-stage detectors.",
+      "source_chunk_ids": [
+        "L4_p11"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q1",
+      "topic": "Video object tracking",
+      "prompt": "In a tracking-by-detection approach, what are the two primary components used to maintain object identities across video frames?",
+      "options": [
+        "Image classification and semantic segmentation",
+        "Pose estimation and depth prediction",
+        "Object detection and data association",
+        "Optical flow and image compression"
+      ],
+      "correct_option": "C",
+      "explanation": "Tracking-by-detection is described as combining detection with association, where detections are matched across frames to maintain tracks.",
+      "source_chunk_ids": [
+        "L4_p51"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q2",
+      "topic": "Video object tracking",
+      "prompt": "In video object tracking, what is the goal of the target-association assignment problem?",
+      "options": [
+        "To assign multiple detections to the same target whenever possible",
+        "To estimate 3D object positions without using association costs",
+        "To maximize the number of false positives in each video frame",
+        "To assign each tracking target a unique detection while minimizing the total association cost"
+      ],
+      "correct_option": "D",
+      "explanation": "The assignment problem seeks a minimum-cost matching in which each assignment is unique in its row and column, corresponding to associating targets and detections uniquely. This is the stated objective of the assignment formulation.",
+      "source_chunk_ids": [
+        "L4_p56"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q3",
+      "topic": "Video object tracking",
+      "prompt": "What does the IDF1 metric primarily compare in video object tracking?",
+      "options": [
+        "The similarity between ground-truth trajectories and computed trajectories",
+        "The accuracy of individual object detections in each frame",
+        "The number of camera views used to observe each object",
+        "The processing speed of the tracking algorithm"
+      ],
+      "correct_option": "A",
+      "explanation": "IDF1 compares ground-truth trajectories with computed trajectories, emphasizing identity consistency over time rather than evaluating detections independently.",
+      "source_chunk_ids": [
+        "L4_p49"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t09q1",
+      "topic": "Image segmentation",
+      "prompt": "What is the primary purpose of skip connections in fully convolutional networks for image segmentation?",
+      "options": [
+        "To replace pixel-level predictions with bounding boxes",
+        "To classify the entire image using a single label",
+        "To combine information from lower and higher layers",
+        "To remove all pooling layers from the network"
+      ],
+      "correct_option": "C",
+      "explanation": "Skip connections combine information from lower and higher layers, helping produce more detailed segmentation predictions. The lecture describes FCN-16s and FCN-8s as combining predictions from earlier pooling layers with final-layer predictions.",
+      "source_chunk_ids": [
+        "L5_p13"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t09q2",
+      "topic": "Image segmentation",
+      "prompt": "What does pixel-wise cross-entropy loss compare for each pixel in an image segmentation task?",
+      "options": [
+        "The predicted bounding box with the ground-truth bounding box",
+        "The predicted class-probability vector with a one-hot encoded target vector",
+        "The entire predicted image with a single image-level class label",
+        "The predicted instance count with the total number of objects"
+      ],
+      "correct_option": "B",
+      "explanation": "Pixel-wise cross-entropy examines each pixel individually and compares its class predictions with the corresponding one-hot encoded target vector.",
+      "source_chunk_ids": [
+        "L5_p14"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t09q3",
+      "topic": "Image segmentation",
+      "prompt": "In a fully convolutional network for semantic segmentation, what do the output channels represent?",
+      "options": [
+        "Different training examples",
+        "Different semantic classes",
+        "Different image resolutions",
+        "Different convolution kernel sizes"
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture states that the number of output channels equals the number of classes to be clustered, such as car or road.",
+      "source_chunk_ids": [
+        "L5_p15"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t10q1",
+      "topic": "Transformers, multimodality, and 3D perception",
+      "prompt": "What mechanism is highlighted as central to the Transformer architecture in the lecture material?",
+      "options": [
+        "Self-attention",
+        "Next-word prediction",
+        "Reverse diffusion",
+        "3D physical interaction"
+      ],
+      "correct_option": "A",
+      "explanation": "The lecture identifies self-attention as the key mechanism explored in Transformers for natural language processing. The other options refer to language-model training, diffusion models, or application domains.",
+      "source_chunk_ids": [
+        "L1_p19"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t10q2",
+      "topic": "Transformers, multimodality, and 3D perception",
+      "prompt": "Which statement correctly describes a limitation of cameras as visual sensors in 3D perception?",
+      "options": [
+        "They are unable to capture rich RGB information but provide precise depth.",
+        "They provide accurate position and velocity but perform poorly in bad weather or at night.",
+        "They lack depth information and are sensitive to lighting conditions.",
+        "They have high cost and computational requirements because they produce dense point clouds."
+      ],
+      "correct_option": "C",
+      "explanation": "The lecture states that cameras provide rich RGB information but are sensitive to lighting and lack depth information.",
+      "source_chunk_ids": [
+        "L1_p30"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t10q3",
+      "topic": "Transformers, multimodality, and 3D perception",
+      "prompt": "What is the primary purpose of Contrastive Language-Image Pre-training (CLIP) as described in the lecture?",
+      "options": [
+        "To generate text by predicting the next word",
+        "To project 3D world coordinates onto a 2D image plane",
+        "To align text and image representations",
+        "To train diffusion models only during forward diffusion"
+      ],
+      "correct_option": "C",
+      "explanation": "The lecture describes CLIP as a method that aligns text and images using large-scale image-text pairs. The other options refer to camera projection, language-model generation, or an incorrect description of diffusion training.",
+      "source_chunk_ids": [
+        "L1_p23"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t11q1",
+      "topic": "Human pose estimation",
+      "prompt": "What is the primary task of Human Pose Estimation (HPE)?",
+      "options": [
+        "Localizing human joints or keypoints in images or videos",
+        "Classifying entire images into human and non-human categories",
+        "Segmenting every pixel in an image into semantic object classes",
+        "Estimating the camera’s position relative to a human subject"
+      ],
+      "correct_option": "A",
+      "explanation": "HPE is defined as the 2D or 3D localization of human joints, also called keypoints, such as elbows and wrists, in images or videos.",
+      "source_chunk_ids": [
+        "L5_p38"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t11q2",
+      "topic": "Human pose estimation",
+      "prompt": "How does HRNet differ from Keypoint R-CNN in the way it defines the loss for human pose estimation?",
+      "options": [
+        "HRNet does not use a loss function because keypoints are extracted directly from image pixels",
+        "HRNet uses mean squared error with Gaussian-encoded ground-truth points, whereas Keypoint R-CNN uses one-hot single-point cross-entropy",
+        "HRNet uses an instance-segmentation loss, whereas Keypoint R-CNN uses only classification loss",
+        "HRNet uses one-hot single-point cross-entropy, whereas Keypoint R-CNN uses mean squared error with Gaussian-encoded points"
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture states that HRNet uses MSE with ground truth encoded as a Gaussian probability distribution, while Keypoint R-CNN uses one-hot single-point cross-entropy loss.",
+      "source_chunk_ids": [
+        "L5_p46"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t11q3",
+      "topic": "Human pose estimation",
+      "prompt": "Which metric is used to evaluate human keypoint detection on the COCO dataset instead of intersection over union (IoU)?",
+      "options": [
+        "Object Keypoint Similarity (OKS)",
+        "Pixel accuracy",
+        "Mean squared error (MSE)",
+        "Dice coefficient"
+      ],
+      "correct_option": "A",
+      "explanation": "COCO keypoint detection is evaluated using Object Keypoint Similarity (OKS), which accounts for factors such as keypoint distance, visibility, object scale, and per-keypoint constants.",
+      "source_chunk_ids": [
+        "L5_p42"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    }
+  ],
+  "build": {
+    "model": "gpt-5.6-luna",
+    "calls": 34,
+    "seconds": 102.5,
+    "date": "2026-11-19"
+  }
+}

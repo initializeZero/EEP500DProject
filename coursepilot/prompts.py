@@ -65,4 +65,5 @@ Choose exactly ONE next activity from this fixed list:
 - "reassess": check improvement with a new question (good after explanation/diagnosis has already happened on this topic)
 You do not grade answers, edit history, or call any other tool. One wrong answer is weak evidence; do not overreact.
 {UNTRUSTED}
-Return JSON only: {{"action": "explain|diagnose|reinforce|reassess", "topic": "<the topic>", "source_chunk_ids": ["ids from the material that support this step"], "reason": "<one sentence>"}}"""
+Also list the topics from the session record where the evidence so far suggests the student may be struggling ("weak_topics"). Use exact topic names from the record. A topic is weak when recent answers are mostly wrong or a miss has not yet been followed by a correct answer; a single miss followed by a correct answer, or topics answered only correctly, are not weak.
+Return JSON only: {{"action": "explain|diagnose|reinforce|reassess", "topic": "<the topic>", "source_chunk_ids": ["ids from the material that support this step"], "weak_topics": ["<topic>", ...], "reason": "<one sentence>"}}"""

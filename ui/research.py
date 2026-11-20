@@ -113,7 +113,7 @@ def agent_lab(ctl, snapshots):
             return
         st.caption('Offline stub run · harness demonstration' if path.stem.endswith('_stub') else 'Recorded evaluation run')
         counts = pd.crosstab(frame.scenario, frame.strategy).reindex(columns=['agent','rule'], fill_value=0)
-        paired = frame[frame.scenario.isin(counts.index[counts.eq(1).all(axis=1)]) & frame.strategy.isin(['agent','rule'])].copy()
+        paired = frame[frame.scenario.isin(counts.index[counts.ge(1).all(axis=1)]) & frame.strategy.isin(['agent','rule'])].copy()
         st.write(f'{paired.scenario.nunique()} paired scenarios out of {frame.scenario.nunique()} recorded.')
         if not paired.empty:
             for col in METRICS:
@@ -125,7 +125,7 @@ def agent_lab(ctl, snapshots):
             stats = paired.groupby('strategy')[cols+['seconds','model_calls']].mean()
             st.altair_chart(comparison_chart(stats[cols].rename(columns=METRICS)), width='stretch')
             st.dataframe(stats.rename(columns={**METRICS,'seconds':'Seconds / decision','model_calls':'Calls / decision'}))
-            st.caption('Weak-topic signals use the shared state rule. The grading check tests every stored fixture key. Citation validity measures membership in the topic sources.')
+            st.caption('Each strategy names its own weak topics: the baseline applies the session status rule, the Agent judges from the answer record. Repeated Agent runs are averaged. The grading check tests every stored fixture key. Citation validity measures membership in the topic sources.')
             if 'grading_correct' not in paired:
                 st.caption('Grading check unavailable in this older report.')
             if paired[cols+['seconds','model_calls']].isna().any().any():

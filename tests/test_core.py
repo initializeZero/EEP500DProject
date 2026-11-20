@@ -129,14 +129,20 @@ def test_full_practice_loop(course, index, fake_llm):
 
     q = ctl.current()
     assert q.topic == "Gradient descent"
-    fb = ctl.answer("A")                                     # wrong
+    def right():
+        return ctl.current().correct_option
+
+    def wrong():
+        return next(L for L in "ABCD" if L != ctl.current().correct_option)
+
+    fb = ctl.answer(wrong())
     assert fb.decision.action == "explain" and fb.explanation["supported"]
     assert fb.next_question.purpose == "reinforcement"
 
-    fb = ctl.answer("B")                                     # reinforcement right → reassessment queued
+    fb = ctl.answer(right())                                 # reinforcement right → reassessment queued
     assert fb.next_question.purpose == "reassessment"
-    ctl.answer("B")                                          # reassessment right
-    ctl.answer("B")                                          # precision/recall right
+    ctl.answer(right())                                      # reassessment right
+    ctl.answer(right())                                      # precision/recall right
     assert ctl.finished
 
     s = ctl.summary()
@@ -160,3 +166,34 @@ def test_initial_topics_prefer_substantial_topics(index, fake_llm):
     topics = {"Intro": ["a"], "Big1": ["a", "b", "c"], "Small": ["a"], "Big2": ["a", "b"]}
     ctl = QuizController(index, topics, fake_llm, RuleBasedPolicy(), n_initial=2)
     assert ctl.initial_topics() == ["Big1", "Big2"]
+
+
+# ---------------------------------------------------------------- weak topics / option shuffle
+def test_rule_weak_topics_from_session_record():
+    from coursepilot.state import rule_weak_topics
+    rec = {"A": [False], "B": [False, True], "C": [True, True], "D": [False, False]}
+    assert rule_weak_topics(rec) == ["A", "B", "D"]   # rule flags B (mixed) — the Agent may judge it recovered
+
+
+def test_agent_weak_topics_are_filtered_to_attempted_topics(index):
+    from dataclasses import replace
+    ctx = replace(_ctx(index), session_record={"Gradient descent": [False], "Other": [False, True]})
+    llm = ScriptedLLM([{"action": "explain", "source_chunk_ids": [], "reason": "r",
+                        "weak_topics": ["Gradient descent", "Made up topic", "Gradient descent"]}])
+    d = AgentPolicy(llm).decide(ctx)
+    assert d.policy == "agent" and d.weak_topics == ["Gradient descent"]
+    assert RuleBasedPolicy().decide(ctx).weak_topics == ["Gradient descent", "Other"]
+
+
+def test_shuffle_options_keeps_key_and_skips_positional():
+    from coursepilot.generation import shuffle_options
+    clean = {"options": ["right", "w1", "w2", "w3"], "correct_option": "A"}
+    keys = set()
+    for seed in range(40):
+        out = shuffle_options(clean, str(seed))
+        assert out["options"][ord(out["correct_option"]) - 65] == "right"
+        keys.add(out["correct_option"])
+    assert keys == {"A", "B", "C", "D"}
+    assert shuffle_options(clean, "x") == shuffle_options(clean, "x")       # reproducible
+    pos = {"options": ["a", "b", "Both A and B", "None of the above"], "correct_option": "C"}
+    assert shuffle_options(pos, "1") == pos

@@ -11,3 +11,4 @@ test_slide_docs/
 data/smoke/
 /.vscode/
 /.claude/
+eval/audit/

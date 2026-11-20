@@ -128,7 +128,8 @@ class QuizController:
         return PolicyContext(question=q, attempt=attempt,
                              topic_history=tuple(self.state.topic_attempts(q.topic)),
                              prior_actions=tuple(self.state.topic_activities(q.topic)),
-                             retrieved=tuple(retrieved))
+                             retrieved=tuple(retrieved),
+                             session_record=self.state.session_record())
 
     def _follow_up(self, q: Question, attempt: Attempt, fb: Feedback):
         context = self._context(q, attempt)

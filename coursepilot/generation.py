@@ -1,6 +1,7 @@
 """FR-3: topic extraction, grounded MCQ generation (with validation / flagging), and explanations."""
 from __future__ import annotations
 
+import random
 import re
 import uuid
 
@@ -95,6 +96,23 @@ def select_chunks(topic: str, chunk_ids: list[str], index: RetrievalIndex, ancho
     return [topic_chunks[(int(i * step) + offset) % len(topic_chunks)] for i in range(max_chunks)]
 
 
+_POSITIONAL = re.compile(r"\b(all|none|both) of the above\b|\b(?:options? )?[A-D] (?:and|or) [A-D]\b", re.I)
+
+
+def shuffle_options(clean: dict, seed: str) -> dict:
+    """Models tend to put the right answer first; shuffle so the key is evenly spread over A-D.
+
+    Seeded by the question id, so the order is reproducible. Options that refer to other options
+    by position ("all of the above", "A and B") are left in place.
+    """
+    if any(_POSITIONAL.search(o) for o in clean["options"]):
+        return clean
+    right = clean["options"][OPTION_LETTERS.index(clean["correct_option"])]
+    opts = list(clean["options"])
+    random.Random(seed).shuffle(opts)
+    return {**clean, "options": opts, "correct_option": OPTION_LETTERS[opts.index(right)]}
+
+
 def generate_questions(topic: str, chunk_ids: list[str], index: RetrievalIndex, llm: BaseLLM,
                        purpose: str = "initial", n: int = 1, avoid: list[str] | None = None,
                        keep_flagged: bool = True, anchor: Question | None = None) -> list[Question]:
@@ -110,8 +128,9 @@ def generate_questions(topic: str, chunk_ids: list[str], index: RetrievalIndex, 
         clean, flag = validate_question(raw, allowed, index.by_id)
         if clean is None or (flag and not keep_flagged):
             continue
-        out.append(Question(question_id=f"q_{uuid.uuid4().hex[:8]}", topic=topic, purpose=purpose,
-                            flagged=bool(flag), flag_reason=flag, **clean))
+        qid = f"q_{uuid.uuid4().hex[:8]}"
+        out.append(Question(question_id=qid, topic=topic, purpose=purpose,
+                            flagged=bool(flag), flag_reason=flag, **shuffle_options(clean, qid)))
     return out
 
 

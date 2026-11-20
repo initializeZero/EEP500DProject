@@ -71,13 +71,21 @@ Topic status (`state.topic_status`) never makes a firm call from one answer: 1 c
 - model calls and seconds per loop
 - grading sanity check
 
-`eval/fixture_course.json` is a **placeholder** course. To evaluate on the real course: run the app, download the session JSON, copy its chunks/questions into a fixture, and write ~20 scenarios.
+`eval/fixture_course.json` is a small placeholder course used by the tests. The real-course evaluation uses `eval/cv_course.json` (built by `eval/build_course_fixture.py`; stores hashes, not lecture text) and the 20 scenarios in `eval/cv_scenarios.json`:
 
-> Note: weak-topic identification currently comes from the shared rule in `state.py`, so it scores the same for both strategies. If the team wants the Agent to be compared on it, the Agent output needs a `weak_topics` field.
+```bash
+python eval/run_eval.py --scenarios eval/cv_scenarios.json --llm openai --repeats 3
+python eval/audit.py make            # human audit sheet of questions + explanations (eval/audit/, gitignored)
+python eval/audit.py score eval/audit/<file>.csv
+```
+
+Current results and threats to validity: [eval/RESULTS.md](eval/RESULTS.md).
+
+Both strategies name weak topics: the baseline applies the status rule in `state.py`; the Agent returns `weak_topics` judged from the raw answer record. The Agent's list is advisory and never changes topic status.
 
 ## Frontend Architecture and Interface Documentation
 
-Run `streamlit run app.py` from the repository root after the Setup steps. The tested environment uses Python 3.11 and Streamlit 1.67. The Streamlit process calls the Python backend in memory. There is no separate backend server, frontend HTTP API, build step or frontend authentication service. The optional OpenAI key belongs in the local environment, the ignored .env file or the password input. Try the sample runs offline.
+Run `streamlit run app.py` from the repository root after the Setup steps. The tested environment uses Python 3.11 and Streamlit 1.67. The Streamlit process calls the Python backend in memory. There is no separate backend server, frontend HTTP API, build step or frontend authentication service. The OpenAI key lives only on the server: set OPENAI_API_KEY in the environment or the ignored .env file. The UI never renders it, not even masked; it shows only whether a key is configured. Try the sample runs offline.
 
 ### Pages and navigation
 
@@ -91,7 +99,7 @@ Run `streamlit run app.py` from the repository root after the Setup steps. The t
 
 There is no sidebar. A masthead at the top holds the brand and the five sections as folder-divider tabs. Low-priority status and tools are not in the page flow. A floating desk toolbar (key desk_tools, fixed to the bottom-right corner; a full-width bar on phones) shows the connection mode, the file count, a "Sample · not graded" stamp for offline sessions, the Settings popover and New session. The tab numbers (01–05) come from a CSS counter on the native Streamlit buttons, so the tabs stay keyboard accessible. On narrow screens the tabs scroll sideways on their own row, the active tab is scrolled into view, and Settings and New session become icon buttons. The responsive layout places each question before its grading table. The visual system is a marked exam paper (see "Visual system" below). Every page renders inside a container keyed by view (and, on Practice, by question step), so switching pages replays a short page-turn animation (fade, lift, slight tilt, blur-in, about 0.55 s), and sheets cascade in after it. CSS animations also draw the red-pen marks, highlighter fills and recorded trace steps. Marks are styled in their final state, and animations only supply the starting frame, so reduced-motion users (all animation disabled) still see every mark.
 
-The Settings popover (key workspace_preferences) groups the follow-up strategy, initial question count (3–8), API key and model. Strategy is stored under strategy and question count under initial_count. API key and model are widget values passed to OpenAILLM when practice starts. All four controls are disabled while a controller exists, including after completion. New session clears the in-memory workspace and restores the initial configuration. The desk toolbar status shows one of Offline sample, API key configured or API key needed, plus the library's file count once materials exist. Configured indicates a nonempty key, not a successful API connection check.
+The Settings popover (key workspace_preferences) groups the follow-up strategy, initial question count (3–8), the server key status and the model. Strategy is stored under strategy and question count under initial_count. The model is a widget value passed to OpenAILLM when practice starts; the key is read server-side by OpenAILLM and never passes through a widget. The three controls are disabled while a controller exists, including after completion. New session clears the in-memory workspace and restores the initial configuration. The desk toolbar status shows one of Offline sample, API key configured or API key needed, plus the library's file count once materials exist. Configured indicates a nonempty server-side key, not a successful API connection check.
 
 ### Direct Python interfaces
 
