@@ -26,6 +26,13 @@ def _load_dotenv():
 
 
 _load_dotenv()
+
+
+def server_key_configured() -> bool:
+    """True if the server has an API key. Returns only a boolean so the key itself never reaches the UI."""
+    return bool(os.environ.get("OPENAI_API_KEY", "").strip())
+
+
 DEFAULT_MODEL = os.environ.get("COURSEPILOT_MODEL", "gpt-5.6-luna")
 
 
