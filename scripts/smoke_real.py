@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
 from coursepilot.generation import extract_topics  # noqa: E402
-from coursepilot.llm import OpenAILLM  # noqa: E402
+from coursepilot.llm import make_llm  # noqa: E402
 from coursepilot.models import OPTION_LETTERS  # noqa: E402
 from coursepilot.parsing import parse_files  # noqa: E402
 from coursepilot.policy import AgentPolicy, RuleBasedPolicy  # noqa: E402
@@ -37,7 +37,7 @@ def main(paths):
     print(f"parsed {len(rep.chunks)} chunks; errors={rep.errors}")
     index = RetrievalIndex(rep.chunks)
 
-    setup = OpenAILLM()
+    setup = make_llm()
     t = time.time()
     topics = extract_topics(rep.chunks, setup)
     print(f"\n{len(topics)} topics ({time.time() - t:.1f}s):")
@@ -55,7 +55,7 @@ def main(paths):
 
     results = {"topics": topics, "initial": [q.to_dict() for q in initial]}
     for name in ["rule", "agent"]:
-        llm = OpenAILLM()
+        llm = make_llm()
         policy = AgentPolicy(llm) if name == "agent" else RuleBasedPolicy()
         state = SessionState()
         for q in initial:

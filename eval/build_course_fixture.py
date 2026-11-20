@@ -23,7 +23,7 @@ sys.path.insert(0, str(ROOT))
 
 from coursepilot.generation import extract_topics, generate_questions  # noqa: E402
 from coursepilot.prompts import BASIC_LEVEL  # noqa: E402
-from coursepilot.llm import OpenAILLM  # noqa: E402
+from coursepilot.llm import make_llm  # noqa: E402
 from coursepilot.parsing import parse_files  # noqa: E402
 from coursepilot.retrieval import RetrievalIndex  # noqa: E402
 
@@ -38,7 +38,7 @@ def main(args):
     if rep.errors:
         sys.exit(f"parse errors: {rep.errors}")
     index = RetrievalIndex(rep.chunks, use_embeddings=False)
-    llm = OpenAILLM()
+    llm = make_llm()
     t = time.time()
     topics = extract_topics(rep.chunks, llm)
     print(f"{len(topics)} topics")

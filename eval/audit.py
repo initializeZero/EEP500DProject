@@ -23,7 +23,7 @@ sys.path.insert(0, str(ROOT / "eval"))
 from run_eval import load_course  # noqa: E402
 
 from coursepilot.generation import explain  # noqa: E402
-from coursepilot.llm import OpenAILLM  # noqa: E402
+from coursepilot.llm import make_llm  # noqa: E402
 from coursepilot.models import OPTION_LETTERS  # noqa: E402
 from coursepilot.retrieval import RetrievalIndex  # noqa: E402
 
@@ -49,7 +49,7 @@ def make(args):
                      "content_to_check": q.explanation, "cited_pages": pages, "cited_text": text,
                      "auto_flag": q.flag_reason})
     if args.explanations:
-        llm = OpenAILLM()
+        llm = make_llm()
         seen_topics, picked = set(), []
         for q in questions.values():              # one explanation per topic, up to N
             if q.topic not in seen_topics and not q.flagged:

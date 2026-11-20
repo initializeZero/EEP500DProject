@@ -10,9 +10,17 @@ Students upload lecture PDFs/PPTX. CoursePilot extracts text with page or slide 
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-# Set OPENAI_API_KEY in your local .env or environment for live generation.
-export COURSEPILOT_MODEL=gpt-5.6-luna  # optional; this is the default
+cp .env.example .env   # then fill in the keys you use (.env is gitignored)
 ```
+
+Two model providers are supported. All configuration stays on the server in `.env`; the UI only shows whether a key is set.
+
+| Provider | API | Settings in `.env` |
+|---|---|---|
+| `openai` | OpenAI Responses API | `OPENAI_API_KEY`, optional `COURSEPILOT_MODEL` (default `gpt-5.6-luna`) |
+| `custom` | Any OpenAI-compatible server, Chat Completions | `CUSTOM_API_KEY` (enables it), optional `CUSTOM_API_BASE_URL` (default `http://127.0.0.1:3425/v1`) and `CUSTOM_API_MODEL` |
+
+`COURSEPILOT_PROVIDER` (`openai` or `custom`) sets the default for the app and the scripts. In the app, pick the provider in Settings. For the custom provider, the model list is fetched server-side from its `/models` endpoint.
 
 ## Run
 
@@ -20,7 +28,7 @@ export COURSEPILOT_MODEL=gpt-5.6-luna  # optional; this is the default
 streamlit run app.py                      # demo UI
 python -m pytest -q                       # offline tests (no API key needed)
 python eval/run_eval.py                   # dry run of the evaluation harness (stub LLM)
-python eval/run_eval.py --llm openai      # real baseline vs Agent comparison
+python eval/run_eval.py --llm openai      # real baseline vs Agent comparison (--llm custom for the compatible API)
 python scripts/smoke_real.py              # live run on test_slide_docs/2026-*.pdf (both strategies)
 ```
 
@@ -91,6 +99,7 @@ Current results and threats to validity: [eval/RESULTS.md](eval/RESULTS.md).
 python eval/build_tasks.py                      # regenerate eval/tasks.jsonl
 python eval/harness.py                          # offline dry run (stub LLM)
 python eval/harness.py --llm openai --runs 3    # baseline once, Agent 3 times (needs test_slide_docs/ and a key)
+python eval/harness.py --llm custom --model codex/gpt-5.6-luna --runs 3   # same, through the OpenAI-compatible API
 python eval/build_multi_tasks.py                # 60 tasks over six more courses (eval/courses/*.json)
 python eval/harness.py --tasks eval/tasks_multi.jsonl --llm openai --runs 3
 python eval/build_multi_tasks.py --set ocw      # 80 tasks over eight MIT OCW intro courses (CC BY-NC-SA)
@@ -103,7 +112,7 @@ Both strategies name weak topics: the baseline applies the status rule in `state
 
 ## Frontend Architecture and Interface Documentation
 
-Run `streamlit run app.py` from the repository root after the Setup steps. The tested environment uses Python 3.11 and Streamlit 1.67. The Streamlit process calls the Python backend in memory. There is no separate backend server, frontend HTTP API, build step or frontend authentication service. The OpenAI key lives only on the server: set OPENAI_API_KEY in the environment or the ignored .env file. The UI never renders it, not even masked; it shows only whether a key is configured. Try the sample runs offline.
+Run `streamlit run app.py` from the repository root after the Setup steps. The tested environment uses Python 3.11 and Streamlit 1.67. The Streamlit process calls the Python backend in memory. There is no separate backend server, frontend HTTP API, build step or frontend authentication service. API keys and the custom endpoint URL live only on the server: set them in the environment or the ignored .env file (see Setup). The UI never renders them, not even masked; it shows only whether a key is configured. Try the sample runs offline.
 
 ### Pages and navigation
 
@@ -117,7 +126,7 @@ Run `streamlit run app.py` from the repository root after the Setup steps. The t
 
 There is no sidebar. A masthead at the top holds the brand and the five sections as folder-divider tabs. Low-priority status and tools are not in the page flow. A floating desk toolbar (key desk_tools, fixed to the bottom-right corner; a full-width bar on phones) shows the connection mode, the file count, a "Sample · not graded" stamp for offline sessions, the Settings popover and New session. The tab numbers (01–05) come from a CSS counter on the native Streamlit buttons, so the tabs stay keyboard accessible. On narrow screens the tabs scroll sideways on their own row, the active tab is scrolled into view, and Settings and New session become icon buttons. The responsive layout places each question before its grading table. The visual system is a marked exam paper (see "Visual system" below). Every page renders inside a container keyed by view (and, on Practice, by question step), so switching pages replays a short page-turn animation (fade, lift, slight tilt, blur-in, about 0.55 s), and sheets cascade in after it. CSS animations also draw the red-pen marks, highlighter fills and recorded trace steps. Marks are styled in their final state, and animations only supply the starting frame, so reduced-motion users (all animation disabled) still see every mark.
 
-The Settings popover (key workspace_preferences) groups the follow-up strategy, initial question count (3–8), the server key status and the model. Strategy is stored under strategy and question count under initial_count. The model is a widget value passed to OpenAILLM when practice starts; the key is read server-side by OpenAILLM and never passes through a widget. The three controls are disabled while a controller exists, including after completion. New session clears the in-memory workspace and restores the initial configuration. The desk toolbar status shows one of Offline sample, API key configured or API key needed, plus the library's file count once materials exist. Configured indicates a nonempty server-side key, not a successful API connection check.
+The Settings popover (key workspace_preferences) groups the follow-up strategy, initial question count (3–8), the provider (OpenAI or Custom), its server key status and the model. Strategy is stored under strategy, question count under initial_count and provider under provider. For the custom provider the model is a select box filled from the provider's /models endpoint (fetched server-side, cached 5 minutes); otherwise it is a text input. Provider and model are passed to make_llm when practice starts; keys and the endpoint URL are read server-side and never pass through a widget. The controls are disabled while a controller exists, including after completion. New session clears the in-memory workspace and restores the initial configuration. The desk toolbar status shows one of Offline sample, API key configured or API key needed, plus the library's file count once materials exist. Configured indicates a nonempty server-side key, not a successful API connection check.
 
 ### Direct Python interfaces
 

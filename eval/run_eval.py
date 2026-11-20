@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
 from coursepilot.grading import grade  # noqa: E402
-from coursepilot.llm import OpenAILLM, ScriptedLLM  # noqa: E402
+from coursepilot.llm import ScriptedLLM, make_llm  # noqa: E402
 from coursepilot.models import MaterialChunk, Question  # noqa: E402
 from coursepilot.policy import AgentPolicy, RuleBasedPolicy  # noqa: E402
 from coursepilot.retrieval import RetrievalIndex  # noqa: E402
@@ -88,7 +88,7 @@ def run(args):
     # grading sanity check: the stored key must always grade as correct, every other option as wrong
     grading_ok = all(grade(q, L).is_correct == (L == q.correct_option) for q in questions.values() for L in "ABCD")
 
-    llm = OpenAILLM(model=args.model) if args.llm == "openai" else ScriptedLLM(stub_agent)
+    llm = ScriptedLLM(stub_agent) if args.llm == "stub" else make_llm(args.llm, args.model)
     policies = {"rule": RuleBasedPolicy(), "agent": AgentPolicy(llm)}
     repeats = {"rule": 1, "agent": args.repeats}          # the baseline is deterministic
 
@@ -160,7 +160,7 @@ def _std(xs):
 
 def summarize(rows, grading_ok, args) -> str:
     out = [f"# Evaluation report — {Path(args.scenarios).name} ({args.llm}"
-           + (f", {args.model}" if args.llm == "openai" else "") + ")", ""]
+           + (f", {args.model}" if args.llm != "stub" else "") + ")", ""]
     by = {n: [r for r in rows if r["strategy"] == n] for n in ("rule", "agent")}
     runs = sorted({r["run"] for r in by["agent"]})
     n_sc = len({r["scenario"] for r in rows})
@@ -194,12 +194,13 @@ def summarize(rows, grading_ok, args) -> str:
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--scenarios", default=str(ROOT / "eval" / "scenarios.json"))
-    ap.add_argument("--llm", choices=["stub", "openai"], default="stub")
+    ap.add_argument("--llm", choices=["stub", "openai", "custom"], default="stub",
+                    help="custom = OpenAI-compatible endpoint from CUSTOM_API_* in .env")
     ap.add_argument("--model", default=None)
     ap.add_argument("--no-embeddings", action="store_true", help="TF-IDF only (faster, offline)")
     ap.add_argument("--repeats", type=int, default=1, help="Agent runs per scenario (LLM output varies)")
     a = ap.parse_args()
     if a.model is None:
-        from coursepilot.llm import DEFAULT_MODEL
-        a.model = DEFAULT_MODEL
+        from coursepilot.llm import default_model
+        a.model = default_model(a.llm) if a.llm != "stub" else ""
     run(a)

@@ -11,7 +11,8 @@ import pandas as pd
 import streamlit as st
 
 from coursepilot.generation import extract_topics
-from coursepilot.llm import DEFAULT_MODEL, LLMError, OpenAILLM, server_key_configured
+from coursepilot.llm import (PROVIDERS, LLMError, default_model, default_provider, key_var, list_models, make_llm,
+                             server_key_configured)
 from coursepilot.models import OPTION_LETTERS
 from coursepilot.parsing import MAX_FILES, ParseError, parse_files
 from coursepilot.policy import AgentPolicy, RuleBasedPolicy
@@ -27,6 +28,7 @@ st.set_page_config(page_title="CoursePilot · Practice from your lectures", page
 st.markdown(f"<style>{(Path(__file__).parent / 'ui' / 'styles.css').read_text()}</style>", unsafe_allow_html=True)
 ss = st.session_state
 ss.setdefault('initial_count', 5)
+ss.setdefault('provider', default_provider())
 
 # Navigate to the reading start only after an explicit page/answer transition.
 # This script is static application code; no course content is interpolated. The element is rendered on every run
@@ -195,6 +197,12 @@ setTimeout(() => {{
 }}, 120);
 </script>""", unsafe_allow_javascript=True)
 
+@st.cache_data(ttl=300, show_spinner=False)
+def provider_models(provider):
+    """Model ids from the provider's /models endpoint, fetched server-side (only ids reach the page)."""
+    return list_models(provider)
+
+
 # Desk toolbar: low-priority status and tools, pinned to the bottom-right corner by CSS so they never take page space.
 with st.container(key='desk_tools', horizontal=True, vertical_alignment='center', gap='small', width='content'):
     info = st.empty()
@@ -205,17 +213,25 @@ with st.container(key='desk_tools', horizontal=True, vertical_alignment='center'
         n_initial = st.slider('Initial questions', 3, 8, key='initial_count', disabled=active)
         st.caption('Extra questions may follow a missed answer.')
         sheet_title('Model')
-        # The key stays on the server (environment or .env). Never render it, even masked:
+        # Keys and endpoints stay on the server (environment or .env). Never render them, even masked:
         # a password widget still ships its value to the browser.
-        st.caption('OpenAI API key: ' + ('configured on the server' if server_key_configured() else
-                                         'not set — add OPENAI_API_KEY to .env on the server and restart'))
-        model = st.text_input('Model', value=DEFAULT_MODEL, disabled=active)
+        provider = st.radio('Provider', list(PROVIDERS), key='provider', disabled=active, horizontal=True,
+                            format_func=lambda p: PROVIDERS[p] + ('' if server_key_configured(p) else ' (not set up)'))
+        st.caption(f'{PROVIDERS[provider]} key: ' + ('configured on the server' if server_key_configured(provider) else
+                                                     f'not set — add {key_var(provider)} to .env on the server and restart'))
+        models = provider_models(provider)
+        if models:
+            preferred = default_model(provider)
+            model = st.selectbox('Model', models, index=models.index(preferred) if preferred in models else 0,
+                                 key=f'model_{provider}', disabled=active)
+        else:
+            model = st.text_input('Model', value=default_model(provider), key=f'model_text_{provider}', disabled=active)
         st.caption('Question generation uses the server\'s API account. Grading never calls a model.')
     if has_materials:
         st.button('New session', icon=':material/add:', on_click=reset_session, key='new_session',
                   help='Clears this session. Download your report first to keep it.')
 
-mode = 'Offline sample' if ss.get('demo') else 'API key configured' if server_key_configured() else 'API key needed'
+mode = 'Offline sample' if ss.get('demo') else 'API key configured' if server_key_configured(provider) else 'API key needed'
 label, number = sections[view]
 with info:
     session_detail = None
@@ -223,7 +239,7 @@ with info:
         session_detail = f"Strategy: {STRATEGY_NAMES.get(ss.controller.policy.name, ss.controller.policy.name)} · " + (
             'scripted responses, no API calls' if ss.get('demo') else
             f'model calls: {ss.controller.llm.meter.calls} · model time: {ss.controller.llm.meter.seconds:.1f}s')
-    desk_status(mode, bool(server_key_configured() or ss.get('demo')), sample=bool(ss.get('demo')),
+    desk_status(mode, bool(server_key_configured(provider) or ss.get('demo')), sample=bool(ss.get('demo')),
                 files=len({c.file_name for c in ss.chunks}) if has_materials else None, detail=session_detail)
 
 
@@ -277,8 +293,8 @@ def page_desk():
 
 
 def start_practice():
-    if not server_key_configured():
-        st.error('No OpenAI API key on the server. Add OPENAI_API_KEY to .env and restart the app.')
+    if not server_key_configured(provider):
+        st.error(f'No {PROVIDERS[provider]} key on the server. Add {key_var(provider)} to .env and restart the app.')
         return
     if not model.strip():
         st.error('Add a model name in Settings.')
@@ -286,7 +302,7 @@ def start_practice():
     try:
         with st.status('Preparing your practice…', expanded=True) as status:
             st.write('01 · Connecting your course material')
-            llm = OpenAILLM(model=model.strip())  # key read server-side
+            llm = make_llm(provider, model.strip())  # key and endpoint read server-side
             index = RetrievalIndex(ss.chunks)
             st.write('02 · Finding course topics')
             topics = extract_topics(ss.chunks, llm)

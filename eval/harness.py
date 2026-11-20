@@ -34,7 +34,7 @@ sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "eval"))
 
 from coursepilot.grading import grade  # noqa: E402
-from coursepilot.llm import DEFAULT_MODEL, OpenAILLM, ScriptedLLM  # noqa: E402
+from coursepilot.llm import ScriptedLLM, default_model, make_llm  # noqa: E402
 from coursepilot.models import MaterialChunk, Question  # noqa: E402
 from coursepilot.policy import AgentPolicy, RuleBasedPolicy  # noqa: E402
 from coursepilot.retrieval import RetrievalIndex  # noqa: E402
@@ -109,8 +109,8 @@ def grade_task(task: dict, outcome: str, fb) -> bool:
     raise ValueError(f"unknown task type {task['type']!r}")
 
 
-def run_task(task, strategy, run_no, questions, topics, index, make_llm) -> tuple[dict, dict]:
-    llm = make_llm()
+def run_task(task, strategy, run_no, questions, topics, index, new_llm) -> tuple[dict, dict]:
+    llm = new_llm()
     llm.trace = []
     policy = RuleBasedPolicy() if strategy == "rule" else AgentPolicy(llm)
     row = {"id": task["id"], "type": task["type"], "tags": "|".join(task.get("tags", [])), "strategy": strategy,
@@ -191,7 +191,7 @@ def summarize(rows: list[dict], tasks: list[dict], args) -> str:
     by = {s: [r for r in rows if r["strategy"] == s] for s in STRATEGIES}
     runs = {s: sorted({r["run"] for r in by[s]}) for s in STRATEGIES}
     tmap = {t["id"]: t for t in tasks}
-    model = f", {args.model}" if args.llm == "openai" else ""
+    model = f", {args.model}" if args.llm != "stub" else ""
     out = [f"# Eval harness report — {Path(args.tasks).name} ({args.llm}{model})", "",
            f"{len(tasks)} tasks · baseline {len(runs['rule'])} run(s) · Agent {len(runs['agent'])} run(s)", "",
            "Two graders. **Slide grader** (primary, Week 6 format): a `tool` task passes only if the first call "
@@ -335,7 +335,7 @@ def main(args):
     for path in dict.fromkeys(t.get("course", args.course) for t in tasks):
         chunks, topics, questions = load_course(ROOT / path if not Path(path).is_absolute() else Path(path))
         courses[path] = (questions, topics, RetrievalIndex(chunks, use_embeddings=not args.no_embeddings))
-    make_llm = (lambda: OpenAILLM(model=args.model)) if args.llm == "openai" else (lambda: ScriptedLLM(stub_llm_script))
+    new_llm = (lambda: ScriptedLLM(stub_llm_script)) if args.llm == "stub" else (lambda: make_llm(args.llm, args.model))
 
     jobs = [(t, "rule", i) for i in range(1, args.baseline_runs + 1) for t in tasks]
     jobs += [(t, "agent", i) for i in range(1, args.runs + 1) for t in tasks]
@@ -343,7 +343,7 @@ def main(args):
     done = [0]
 
     def work(job):
-        res = run_task(*job, *courses[job[0].get("course", args.course)], make_llm)
+        res = run_task(*job, *courses[job[0].get("course", args.course)], new_llm)
         done[0] += 1
         if done[0] % 25 == 0 or done[0] == len(jobs):
             print(f"  {done[0]}/{len(jobs)} loops done")
@@ -376,15 +376,19 @@ def parse_args(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--tasks", default=str(ROOT / "eval" / "tasks.jsonl"))
     ap.add_argument("--course", default=str(ROOT / "eval" / "cv_course.json"))
-    ap.add_argument("--llm", choices=["stub", "openai"], default="stub")
-    ap.add_argument("--model", default=DEFAULT_MODEL)
+    ap.add_argument("--llm", choices=["stub", "openai", "custom"], default="stub",
+                    help="custom = OpenAI-compatible endpoint from CUSTOM_API_* in .env")
+    ap.add_argument("--model", default=None, help="default: COURSEPILOT_MODEL / CUSTOM_API_MODEL")
     ap.add_argument("--runs", type=int, default=3, help="Agent runs per task (pass@k / pass^k use k = runs)")
     ap.add_argument("--baseline-runs", type=int, default=1)
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--only", default="", help="comma-separated task ids (debugging)")
     ap.add_argument("--no-embeddings", action="store_true", help="TF-IDF only (faster, offline)")
     ap.add_argument("--from-csv", default="", help="re-render the report of an earlier run's CSV (no model calls)")
-    return ap.parse_args(argv)
+    a = ap.parse_args(argv)
+    if a.model is None:
+        a.model = default_model(a.llm) if a.llm != "stub" else ""
+    return a
 
 
 if __name__ == "__main__":

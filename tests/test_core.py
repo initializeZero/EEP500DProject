@@ -197,3 +197,12 @@ def test_shuffle_options_keeps_key_and_skips_positional():
     assert shuffle_options(clean, "x") == shuffle_options(clean, "x")       # reproducible
     pos = {"options": ["a", "b", "Both A and B", "None of the above"], "correct_option": "C"}
     assert shuffle_options(pos, "1") == pos
+
+
+def test_json_call_retries_once_on_non_json():
+    llm = ScriptedLLM(["* **Answer:** 51\n\nWant to explore further?", {"answer": 51}])
+    assert llm.json_call("s", "u", purpose="probe") == {"answer": 51}
+    assert llm.meter.calls == 2 and llm.meter.by_purpose == {"probe": 1, "probe:json_retry": 1}
+    assert "not a valid JSON object" in llm.log[1][1]
+    with pytest.raises(Exception):
+        ScriptedLLM(["nope", "still nope"]).json_call("s", "u")      # gives up after one retry
