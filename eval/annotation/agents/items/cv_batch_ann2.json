@@ -1,0 +1,548 @@
+[
+ {
+  "item_id": "cv012",
+  "subject": "computer vision",
+  "topic": "Image segmentation",
+  "question": "In a fully convolutional network for semantic segmentation, what do the output channels represent?",
+  "options": {
+   "A": "Different training examples",
+   "B": "Different semantic classes",
+   "C": "Different image resolutions",
+   "D": "Different convolution kernel sizes"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "cv019",
+  "subject": "computer vision",
+  "topic": "Object detection",
+  "question": "What two tasks does object detection combine?",
+  "options": {
+   "A": "Feature extraction and color correction",
+   "B": "Image classification and object localization",
+   "C": "Image segmentation and image compression",
+   "D": "Object tracking and image generation"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "cv039",
+  "subject": "computer vision",
+  "topic": "Object detection",
+  "question": "What two tasks does object detection combine?",
+  "options": {
+   "A": "Feature extraction and color correction",
+   "B": "Image classification and object localization",
+   "C": "Image segmentation and image compression",
+   "D": "Object tracking and image generation"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "cv034",
+  "subject": "computer vision",
+  "topic": "Practical CNN adaptation",
+  "question": "What is the primary objective of domain adaptation when applying a CNN trained on one domain to another?",
+  "options": {
+   "A": "Align the target domain with the source domain",
+   "B": "Train only on synthetic images from a third domain",
+   "C": "Replace all convolutional layers with fully connected layers",
+   "D": "Increase the number of output classes without changing the data"
+  },
+  "correct": "A",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "cv038",
+  "subject": "computer vision",
+  "topic": "Video object tracking",
+  "question": "In video object tracking, what is the goal of the target-association assignment problem?",
+  "options": {
+   "A": "To assign multiple detections to the same target whenever possible",
+   "B": "To estimate 3D object positions without using association costs",
+   "C": "To maximize the number of false positives in each video frame",
+   "D": "To assign each tracking target a unique detection while minimizing the total association cost"
+  },
+  "correct": "D",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "cv021",
+  "subject": "computer vision",
+  "topic": "Practical CNN adaptation",
+  "question": "When adapting a pre-trained CNN from a 1000-class ImageNet task to a new 20-class task, what is the standard modification?",
+  "options": {
+   "A": "Reinitialize the convolutional layers while keeping the original final fully connected layer fixed.",
+   "B": "Discard all convolutional and pooling layers and train only the original 1000-class output layer.",
+   "C": "Replace and reinitialize the final fully connected layer so it outputs 20 classes, then continue training with labeled data from the new task.",
+   "D": "Keep the 1000-class final layer unchanged and map its outputs to 20 classes without further training."
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "cv002",
+  "subject": "computer vision",
+  "topic": "Image segmentation",
+  "question": "What is the primary purpose of skip connections in fully convolutional networks for image segmentation?",
+  "options": {
+   "A": "To replace pixel-level predictions with bounding boxes",
+   "B": "To classify the entire image using a single label",
+   "C": "To combine information from lower and higher layers",
+   "D": "To remove all pooling layers from the network"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "cv024",
+  "subject": "computer vision",
+  "topic": "Transformers, multimodality, and 3D perception",
+  "question": "Which statement correctly describes a limitation of cameras as visual sensors in 3D perception?",
+  "options": {
+   "A": "They are unable to capture rich RGB information but provide precise depth.",
+   "B": "They provide accurate position and velocity but perform poorly in bad weather or at night.",
+   "C": "They lack depth information and are sensitive to lighting conditions.",
+   "D": "They have high cost and computational requirements because they produce dense point clouds."
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "cv008",
+  "subject": "computer vision",
+  "topic": "Object detection",
+  "question": "Which of the following correctly identifies examples of one-stage and two-stage CNN-based object detectors?",
+  "options": {
+   "A": "One-stage: ImageNet and Darknet; Two-stage: YOLOv3 and YOLOv8",
+   "B": "One-stage: Faster R-CNN and Mask R-CNN; Two-stage: YOLO and SSD",
+   "C": "One-stage: YOLO and SSD; Two-stage: Faster R-CNN and Mask R-CNN",
+   "D": "One-stage: RPN and NMS; Two-stage: RetinaNet and CenterNet"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "cv016",
+  "subject": "computer vision",
+  "topic": "Human pose estimation",
+  "question": "How does HRNet differ from Keypoint R-CNN in the way it defines the loss for human pose estimation?",
+  "options": {
+   "A": "HRNet does not use a loss function because keypoints are extracted directly from image pixels",
+   "B": "HRNet uses mean squared error with Gaussian-encoded ground-truth points, whereas Keypoint R-CNN uses one-hot single-point cross-entropy",
+   "C": "HRNet uses an instance-segmentation loss, whereas Keypoint R-CNN uses only classification loss",
+   "D": "HRNet uses one-hot single-point cross-entropy, whereas Keypoint R-CNN uses mean squared error with Gaussian-encoded points"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "cv001",
+  "subject": "computer vision",
+  "topic": "Object detection",
+  "question": "What two tasks does object detection combine?",
+  "options": {
+   "A": "Feature extraction and color correction",
+   "B": "Image classification and object localization",
+   "C": "Image segmentation and image compression",
+   "D": "Object tracking and image generation"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "cv003",
+  "subject": "computer vision",
+  "topic": "Reinforcement learning for visual agents",
+  "question": "What is the core goal of an agent in reinforcement learning?",
+  "options": {
+   "A": "To imitate a teacher's actions exactly",
+   "B": "To select actions randomly until the environment ends",
+   "C": "To minimize the number of actions taken regardless of their outcomes",
+   "D": "To learn a policy through interaction with the environment that maximizes future accumulated rewards"
+  },
+  "correct": "D",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "cv036",
+  "subject": "computer vision",
+  "topic": "Visual deep learning applications",
+  "question": "Which visual deep learning application follows one or more objects across a sequence of video frames?",
+  "options": {
+   "A": "Image classification",
+   "B": "Image generation",
+   "C": "Dimensionality reduction",
+   "D": "Visual object tracking"
+  },
+  "correct": "D",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "cv007",
+  "subject": "computer vision",
+  "topic": "Multilayer perceptrons and backpropagation",
+  "question": "Which sequence best describes the basic training process for a multilayer perceptron?",
+  "options": {
+   "A": "Update the weights once before any training pattern is presented and use the same output thereafter",
+   "B": "Randomly change the input features, select the largest input, and leave the weights unchanged",
+   "C": "Compare the target with the input before presenting the pattern, then remove the hidden layers",
+   "D": "Present a training pattern, feed it through the network, compare the output with the target, and update the weights"
+  },
+  "correct": "D",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "cv004",
+  "subject": "computer vision",
+  "topic": "Transformers, multimodality, and 3D perception",
+  "question": "What is the primary purpose of Contrastive Language-Image Pre-training (CLIP) as described in the lecture?",
+  "options": {
+   "A": "To generate text by predicting the next word",
+   "B": "To project 3D world coordinates onto a 2D image plane",
+   "C": "To align text and image representations",
+   "D": "To train diffusion models only during forward diffusion"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "cv030",
+  "subject": "computer vision",
+  "topic": "Reinforcement learning for visual agents",
+  "question": "In AlphaGo’s Monte Carlo Tree Search, how are the policy and value networks used?",
+  "options": {
+   "A": "They prioritize promising moves and help evaluate positions to guide the search",
+   "B": "They replace convolutional networks with randomly selected actions",
+   "C": "They train exclusively on labeled human games to maximize softmax likelihood",
+   "D": "They generate the final game outcome without simulating any moves"
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "cv037",
+  "subject": "computer vision",
+  "topic": "Reinforcement learning for visual agents",
+  "question": "In reinforcement learning for a visual game agent, what is the primary role of a policy network?",
+  "options": {
+   "A": "To provide a nonzero reward at every time step",
+   "B": "To estimate how good a given game position is",
+   "C": "To select or assign probabilities to actions given a state",
+   "D": "To enumerate every possible future move in the game"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "cv014",
+  "subject": "computer vision",
+  "topic": "Machine learning paradigms and evaluation",
+  "question": "What does a discriminative method model in classification?",
+  "options": {
+   "A": "Only the prior probability of each class",
+   "B": "The posterior probability of a class given the input",
+   "C": "The distance between predicted and target vectors",
+   "D": "The likelihood of the input given a class and the class prior"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "cv033",
+  "subject": "computer vision",
+  "topic": "Image segmentation",
+  "question": "In a fully convolutional network for semantic segmentation, what do the output channels represent?",
+  "options": {
+   "A": "Different training examples",
+   "B": "Different semantic classes",
+   "C": "Different image resolutions",
+   "D": "Different convolution kernel sizes"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "cv028",
+  "subject": "computer vision",
+  "topic": "Transformers, multimodality, and 3D perception",
+  "question": "Which statement correctly describes a limitation of cameras as visual sensors in 3D perception?",
+  "options": {
+   "A": "They are unable to capture rich RGB information but provide precise depth.",
+   "B": "They provide accurate position and velocity but perform poorly in bad weather or at night.",
+   "C": "They lack depth information and are sensitive to lighting conditions.",
+   "D": "They have high cost and computational requirements because they produce dense point clouds."
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "cv023",
+  "subject": "computer vision",
+  "topic": "Video object tracking",
+  "question": "In a tracking-by-detection approach, what are the two primary components used to maintain object identities across video frames?",
+  "options": {
+   "A": "Image classification and semantic segmentation",
+   "B": "Pose estimation and depth prediction",
+   "C": "Object detection and data association",
+   "D": "Optical flow and image compression"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "cv006",
+  "subject": "computer vision",
+  "topic": "Human pose estimation",
+  "question": "Which metric is used to evaluate human keypoint detection on the COCO dataset instead of intersection over union (IoU)?",
+  "options": {
+   "A": "Object Keypoint Similarity (OKS)",
+   "B": "Pixel accuracy",
+   "C": "Mean squared error (MSE)",
+   "D": "Dice coefficient"
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "cv027",
+  "subject": "computer vision",
+  "topic": "Machine learning paradigms and evaluation",
+  "question": "What does a discriminative method model in classification?",
+  "options": {
+   "A": "Only the prior probability of each class",
+   "B": "The posterior probability of a class given the input",
+   "C": "The distance between predicted and target vectors",
+   "D": "The likelihood of the input given a class and the class prior"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "cv017",
+  "subject": "computer vision",
+  "topic": "Convolutional neural networks",
+  "question": "Which combination best characterizes a convolutional neural network (CNN) compared with a standard multilayer perceptron (MLP)?",
+  "options": {
+   "A": "Partial connections and shared weights",
+   "B": "Random connections and independently trained weights for each image",
+   "C": "Fully connected layers and unique weights for every connection",
+   "D": "No learnable weights and no backpropagation"
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "cv009",
+  "subject": "computer vision",
+  "topic": "Practical CNN adaptation",
+  "question": "Why can a CNN’s classification accuracy decrease when it is applied to a different dataset, such as training on MNIST and testing on USPS?",
+  "options": {
+   "A": "Because the target dataset must always contain fewer images than the source dataset",
+   "B": "Because CNNs can only classify images with exactly 1,000 classes",
+   "C": "Because the model encounters domain shift between the source and target data",
+   "D": "Because CNNs are designed only for regression applications"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "cv015",
+  "subject": "computer vision",
+  "topic": "Video object tracking",
+  "question": "What does the IDF1 metric primarily compare in video object tracking?",
+  "options": {
+   "A": "The similarity between ground-truth trajectories and computed trajectories",
+   "B": "The accuracy of individual object detections in each frame",
+   "C": "The number of camera views used to observe each object",
+   "D": "The processing speed of the tracking algorithm"
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "cv022",
+  "subject": "computer vision",
+  "topic": "Reinforcement learning for visual agents",
+  "question": "In AlphaGo’s Monte Carlo Tree Search, how are the policy and value networks used?",
+  "options": {
+   "A": "They prioritize promising moves and help evaluate positions to guide the search",
+   "B": "They replace convolutional networks with randomly selected actions",
+   "C": "They train exclusively on labeled human games to maximize softmax likelihood",
+   "D": "They generate the final game outcome without simulating any moves"
+  },
+  "correct": "A",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "cv029",
+  "subject": "computer vision",
+  "topic": "Human pose estimation",
+  "question": "What is the primary task of Human Pose Estimation (HPE)?",
+  "options": {
+   "A": "Localizing human joints or keypoints in images or videos",
+   "B": "Classifying entire images into human and non-human categories",
+   "C": "Segmenting every pixel in an image into semantic object classes",
+   "D": "Estimating the camera’s position relative to a human subject"
+  },
+  "correct": "A",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "cv032",
+  "subject": "computer vision",
+  "topic": "Transformers, multimodality, and 3D perception",
+  "question": "Which statement correctly describes a limitation of cameras as visual sensors in 3D perception?",
+  "options": {
+   "A": "They are unable to capture rich RGB information but provide precise depth.",
+   "B": "They provide accurate position and velocity but perform poorly in bad weather or at night.",
+   "C": "They lack depth information and are sensitive to lighting conditions.",
+   "D": "They have high cost and computational requirements because they produce dense point clouds."
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "cv011",
+  "subject": "computer vision",
+  "topic": "Convolutional neural networks",
+  "question": "What is a key benefit of weight sharing in convolutional neural networks?",
+  "options": {
+   "A": "It eliminates the need for training data by using fixed features",
+   "B": "It ensures every neuron is connected to every input pixel with unique weights",
+   "C": "It allows features to be detected regardless of their position while reducing the number of learned parameters",
+   "D": "It restricts feature detection to one specific location in the visual field"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "cv025",
+  "subject": "computer vision",
+  "topic": "Multilayer perceptrons and backpropagation",
+  "question": "In multilayer perceptron training, what is the primary role of the backward pass?",
+  "options": {
+   "A": "To initialize all weights to random values",
+   "B": "To perform inference and produce the network's output",
+   "C": "To select the input patterns for the dataset",
+   "D": "To learn by propagating error information and updating the weights"
+  },
+  "correct": "D",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "cv020",
+  "subject": "computer vision",
+  "topic": "Transformers, multimodality, and 3D perception",
+  "question": "What mechanism is highlighted as central to the Transformer architecture in the lecture material?",
+  "options": {
+   "A": "Self-attention",
+   "B": "Next-word prediction",
+   "C": "Reverse diffusion",
+   "D": "3D physical interaction"
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "cv035",
+  "subject": "computer vision",
+  "topic": "Practical CNN adaptation",
+  "question": "When adapting a pre-trained CNN from a 1000-class ImageNet task to a new 20-class task, what is the standard modification?",
+  "options": {
+   "A": "Reinitialize the convolutional layers while keeping the original final fully connected layer fixed.",
+   "B": "Discard all convolutional and pooling layers and train only the original 1000-class output layer.",
+   "C": "Replace and reinitialize the final fully connected layer so it outputs 20 classes, then continue training with labeled data from the new task.",
+   "D": "Keep the 1000-class final layer unchanged and map its outputs to 20 classes without further training."
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "cv013",
+  "subject": "computer vision",
+  "topic": "Visual deep learning applications",
+  "question": "Which visual perception task identifies and delineates each individual object separately when multiple objects appear in an image?",
+  "options": {
+   "A": "Image classification",
+   "B": "Instance segmentation",
+   "C": "Object detection",
+   "D": "Classification with localization"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "cv010",
+  "subject": "computer vision",
+  "topic": "Video object tracking",
+  "question": "In video object tracking, what is the goal of the target-association assignment problem?",
+  "options": {
+   "A": "To assign multiple detections to the same target whenever possible",
+   "B": "To estimate 3D object positions without using association costs",
+   "C": "To maximize the number of false positives in each video frame",
+   "D": "To assign each tracking target a unique detection while minimizing the total association cost"
+  },
+  "correct": "D",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "cv005",
+  "subject": "computer vision",
+  "topic": "Machine learning paradigms and evaluation",
+  "question": "In hold-out cross-validation, what is the primary purpose of the validation subset?",
+  "options": {
+   "A": "To train the model’s parameters directly",
+   "B": "To ensure that every data point is used only once",
+   "C": "To replace the testing subset when comparing multiple models",
+   "D": "To evaluate performance during training and help prevent over-training"
+  },
+  "correct": "D",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "cv031",
+  "subject": "computer vision",
+  "topic": "Machine learning paradigms and evaluation",
+  "question": "In hold-out cross-validation, what is the primary purpose of the validation subset?",
+  "options": {
+   "A": "To train the model’s parameters directly",
+   "B": "To ensure that every data point is used only once",
+   "C": "To replace the testing subset when comparing multiple models",
+   "D": "To evaluate performance during training and help prevent over-training"
+  },
+  "correct": "D",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "cv026",
+  "subject": "computer vision",
+  "topic": "Convolutional neural networks",
+  "question": "Which operation does maximum pooling perform in a convolutional neural network?",
+  "options": {
+   "A": "It selects the largest value within each spatial pooling region",
+   "B": "It fully connects every feature-map value to every output unit",
+   "C": "It sums the weights of all convolutional kernels",
+   "D": "It averages all values within each spatial pooling region"
+  },
+  "correct": "A",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "cv018",
+  "subject": "computer vision",
+  "topic": "Object detection",
+  "question": "Which of the following correctly identifies examples of one-stage and two-stage CNN-based object detectors?",
+  "options": {
+   "A": "One-stage: ImageNet and Darknet; Two-stage: YOLOv3 and YOLOv8",
+   "B": "One-stage: Faster R-CNN and Mask R-CNN; Two-stage: YOLO and SSD",
+   "C": "One-stage: YOLO and SSD; Two-stage: Faster R-CNN and Mask R-CNN",
+   "D": "One-stage: RPN and NMS; Two-stage: RetinaNet and CenterNet"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ }
+]

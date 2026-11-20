@@ -1,0 +1,1228 @@
+[
+ {
+  "item_id": "i0318",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Malformed formula, not a related concept."
+ },
+ {
+  "item_id": "i0060",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "p alone is not E[X] for related geometric form."
+ },
+ {
+  "item_id": "i0094",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "False statement about output."
+ },
+ {
+  "item_id": "i0238",
+  "label": "confusion",
+  "confused_with": "swapped definitions",
+  "asked_terms": [
+   "permutation"
+  ],
+  "confused_terms": [
+   "combination"
+  ],
+  "note": "Terms swapped."
+ },
+ {
+  "item_id": "i0253",
+  "label": "confusion",
+  "confused_with": "primary reinforcer",
+  "asked_terms": [
+   "secondary reinforcer"
+  ],
+  "confused_terms": [
+   "primary reinforcer"
+  ],
+  "note": "Food is a primary reinforcer."
+ },
+ {
+  "item_id": "i0054",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Opportunity costs cannot be eliminated."
+ },
+ {
+  "item_id": "i0348",
+  "label": "confusion",
+  "confused_with": "Spanish capture of Inca capital",
+  "asked_terms": [
+   "Tenochtitlan",
+   "Aztec"
+  ],
+  "confused_terms": [
+   "Cuzco",
+   "Inca"
+  ],
+  "note": "Cuzco was the Inca capital captured by Pizarro."
+ },
+ {
+  "item_id": "i0373",
+  "label": "confusion",
+  "confused_with": "proton (positive particle)",
+  "asked_terms": [
+   "electron",
+   "negative charge"
+  ],
+  "confused_terms": [
+   "proton",
+   "positive charge"
+  ],
+  "note": "Proton is the positive particle from discharge-tube experiments."
+ },
+ {
+  "item_id": "i0176",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Not the propulsion function; vague grid conversion."
+ },
+ {
+  "item_id": "i0276",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Brook is a historian, not a painter."
+ },
+ {
+  "item_id": "i0267",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Induced voltage does not determine inductance."
+ },
+ {
+  "item_id": "i0258",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Absurd overstatement."
+ },
+ {
+  "item_id": "i0006",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Wrong century, numeric slip."
+ },
+ {
+  "item_id": "i0187",
+  "label": "confusion",
+  "confused_with": "Class 2 value-argument instruction",
+  "asked_terms": [
+   "memory read",
+   "address argument"
+  ],
+  "confused_terms": [
+   "value argument",
+   "immediate"
+  ],
+  "note": "Class 2 also fetches two bytes but no memory read."
+ },
+ {
+  "item_id": "i0346",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Havana not the noted capture."
+ },
+ {
+  "item_id": "i0185",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "No-argument class shares no features."
+ },
+ {
+  "item_id": "i0311",
+  "label": "confusion",
+  "confused_with": "marginal product",
+  "asked_terms": [
+   "returns to scale"
+  ],
+  "confused_terms": [
+   "marginal product"
+  ],
+  "note": "Describes increasing one input, i.e., marginal product."
+ },
+ {
+  "item_id": "i0232",
+  "label": "confusion",
+  "confused_with": "heat of core formation",
+  "asked_terms": [
+   "radioactive heat"
+  ],
+  "confused_terms": [
+   "core formation heat"
+  ],
+  "note": "Differentiation heat is a lesser, early heat source."
+ },
+ {
+  "item_id": "i0164",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Overlooked future sample; no specific concept."
+ },
+ {
+  "item_id": "i0075",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "[e] is mid front, unrelated features."
+ },
+ {
+  "item_id": "i0275",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Champlain was an explorer, not a painter."
+ },
+ {
+  "item_id": "i0096",
+  "label": "confusion",
+  "confused_with": "long run",
+  "asked_terms": [
+   "short run"
+  ],
+  "confused_terms": [
+   "long run"
+  ],
+  "note": "All inputs variable defines the long run."
+ },
+ {
+  "item_id": "i0341",
+  "label": "confusion",
+  "confused_with": "energy signal",
+  "asked_terms": [
+   "power signal"
+  ],
+  "confused_terms": [
+   "energy signal"
+  ],
+  "note": "Finite energy defines an energy signal."
+ },
+ {
+  "item_id": "i0208",
+  "label": "confusion",
+  "confused_with": "memory data register",
+  "asked_terms": [
+   "instruction register"
+  ],
+  "confused_terms": [
+   "memory data register"
+  ],
+  "note": "MDR holds data read from memory."
+ },
+ {
+  "item_id": "i0082",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Absurd: always zero."
+ },
+ {
+  "item_id": "i0178",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Absurd: gasoline from braking."
+ },
+ {
+  "item_id": "i0020",
+  "label": "confusion",
+  "confused_with": "CG output port",
+  "asked_terms": [
+   "input"
+  ],
+  "confused_terms": [
+   "output"
+  ],
+  "note": "Drain-to-gate is where CG output is taken."
+ },
+ {
+  "item_id": "i0231",
+  "label": "confusion",
+  "confused_with": "primordial accretion heat",
+  "asked_terms": [
+   "radiogenic heat"
+  ],
+  "confused_terms": [
+   "primordial heat",
+   "accretion"
+  ],
+  "note": "Accretion heat is primordial, not main source."
+ },
+ {
+  "item_id": "i0171",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "False: map was a world map."
+ },
+ {
+  "item_id": "i0014",
+  "label": "confusion",
+  "confused_with": "marginal rate of substitution",
+  "asked_terms": [
+   "budget constraint"
+  ],
+  "confused_terms": [
+   "MRS",
+   "indifference curve"
+  ],
+  "note": "Describes preference trade-off rate, MRS."
+ },
+ {
+  "item_id": "i0191",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Vermeer painting, not a map."
+ },
+ {
+  "item_id": "i0028",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Orbitofrontal cortex does not connect hemispheres."
+ },
+ {
+  "item_id": "i0199",
+  "label": "confusion",
+  "confused_with": "swapped causes",
+  "asked_terms": [
+   "movement along curve"
+  ],
+  "confused_terms": [
+   "shift of curve"
+  ],
+  "note": "Roles of price and income swapped."
+ },
+ {
+  "item_id": "i0047",
+  "label": "confusion",
+  "confused_with": "addition rule for mutually exclusive events",
+  "asked_terms": [
+   "independence"
+  ],
+  "confused_terms": [
+   "mutually exclusive"
+  ],
+  "note": "Sum rule belongs to disjoint events."
+ },
+ {
+  "item_id": "i0012",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Max utility regardless of income is not a concept."
+ },
+ {
+  "item_id": "i0089",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "No inductors used in dynamic logic."
+ },
+ {
+  "item_id": "i0284",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Default-only assignment is wrong, not a related rule."
+ },
+ {
+  "item_id": "i0326",
+  "label": "confusion",
+  "confused_with": "static logic",
+  "asked_terms": [
+   "dynamic logic"
+  ],
+  "confused_terms": [
+   "static logic"
+  ],
+  "note": "Describes static logic operation."
+ },
+ {
+  "item_id": "i0266",
+  "label": "confusion",
+  "confused_with": "induced voltage",
+  "asked_terms": [
+   "inductance"
+  ],
+  "confused_terms": [
+   "induced voltage"
+  ],
+  "note": "Induced voltage depends on di/dt, not inductance."
+ },
+ {
+  "item_id": "i0310",
+  "label": "confusion",
+  "confused_with": "decreasing returns to scale",
+  "asked_terms": [
+   "increasing returns"
+  ],
+  "confused_terms": [
+   "decreasing returns"
+  ],
+  "note": "Less than proportional is decreasing returns."
+ },
+ {
+  "item_id": "i0144",
+  "label": "unclear",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "'The reference' can also be topicalized; key debatable."
+ },
+ {
+  "item_id": "i0136",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Negation of selectivity, no related concept."
+ },
+ {
+  "item_id": "i0207",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Accumulator does not hold instructions."
+ },
+ {
+  "item_id": "i0034",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Timbre is tone color, unrelated to form."
+ },
+ {
+  "item_id": "i0332",
+  "label": "confusion",
+  "confused_with": "accumulator",
+  "asked_terms": [
+   "program counter"
+  ],
+  "confused_terms": [
+   "accumulator"
+  ],
+  "note": "Storing result data is the accumulator's role."
+ },
+ {
+  "item_id": "i0379",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Absurd signal meaning."
+ },
+ {
+  "item_id": "i0333",
+  "label": "confusion",
+  "confused_with": "ALU",
+  "asked_terms": [
+   "program counter"
+  ],
+  "confused_terms": [
+   "ALU"
+  ],
+  "note": "Arithmetic on operands is the ALU's role."
+ },
+ {
+  "item_id": "i0355",
+  "label": "confusion",
+  "confused_with": "perfect conductor",
+  "asked_terms": [
+   "perfect dielectric"
+  ],
+  "confused_terms": [
+   "perfect conductor"
+  ],
+  "note": "Infinite conductivity case, not zero."
+ },
+ {
+  "item_id": "i0124",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Waves do propagate in semiconductors."
+ },
+ {
+  "item_id": "i0101",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Numeric labels, not coin outcomes."
+ },
+ {
+  "item_id": "i0143",
+  "label": "confusion",
+  "confused_with": "phrasal verb unit",
+  "asked_terms": [
+   "constituent"
+  ],
+  "confused_terms": [
+   "phrasal verb"
+  ],
+  "note": "Verb plus particle is lexical unit, not movable constituent."
+ },
+ {
+  "item_id": "i0259",
+  "label": "confusion",
+  "confused_with": "left hemisphere speech",
+  "asked_terms": [
+   "left hemisphere"
+  ],
+  "confused_terms": [
+   "right hemisphere"
+  ],
+  "note": "Hemispheres swapped for speech."
+ },
+ {
+  "item_id": "i0145",
+  "label": "confusion",
+  "confused_with": "prepositional phrase",
+  "asked_terms": [
+   "particle"
+  ],
+  "confused_terms": [
+   "prepositional phrase"
+  ],
+  "note": "Treats particle+NP like PP 'up the stairs'."
+ },
+ {
+  "item_id": "i0186",
+  "label": "confusion",
+  "confused_with": "Class 4 memory write",
+  "asked_terms": [
+   "memory read"
+  ],
+  "confused_terms": [
+   "memory write"
+  ],
+  "note": "Class 4 writes instead of reads."
+ },
+ {
+  "item_id": "i0077",
+  "label": "confusion",
+  "confused_with": "high front vowel",
+  "asked_terms": [
+   "back vowel"
+  ],
+  "confused_terms": [
+   "front vowel"
+  ],
+  "note": "[i] is high front; front/back swapped."
+ },
+ {
+  "item_id": "i0396",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Tang dynasty is Chinese and wrong era."
+ },
+ {
+  "item_id": "i0274",
+  "label": "confusion",
+  "confused_with": "Rembrandt as Dutch painter",
+  "asked_terms": [
+   "Vermeer"
+  ],
+  "confused_terms": [
+   "Rembrandt"
+  ],
+  "note": "Confuses two Dutch Golden Age painters."
+ },
+ {
+  "item_id": "i0309",
+  "label": "confusion",
+  "confused_with": "constant returns to scale",
+  "asked_terms": [
+   "increasing returns"
+  ],
+  "confused_terms": [
+   "constant returns"
+  ],
+  "note": "Same proportion is constant returns."
+ },
+ {
+  "item_id": "i0177",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Fixed voltage, one speed is not EV propulsion."
+ },
+ {
+  "item_id": "i0367",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Temperature unrelated to wavefunction."
+ },
+ {
+  "item_id": "i0042",
+  "label": "confusion",
+  "confused_with": "reversed relationship",
+  "asked_terms": [
+   "standard deviation"
+  ],
+  "confused_terms": [
+   "variance"
+  ],
+  "note": "Relationship reversed."
+ },
+ {
+  "item_id": "i0061",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "1-p is failure probability, not this expectation."
+ },
+ {
+  "item_id": "i0213",
+  "label": "confusion",
+  "confused_with": "common-gate/swapped resistances",
+  "asked_terms": [
+   "input resistance"
+  ],
+  "confused_terms": [
+   "output resistance"
+  ],
+  "note": "Input and output resistances swapped."
+ },
+ {
+  "item_id": "i0129",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Sum of density values is meaningless."
+ },
+ {
+  "item_id": "i0285",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Signedness unrelated to latches."
+ },
+ {
+  "item_id": "i0387",
+  "label": "confusion",
+  "confused_with": "permutations without repetition",
+  "asked_terms": [
+   "with repetition"
+  ],
+  "confused_terms": [
+   "without repetition"
+  ],
+  "note": "4x3x2 counts arrangements without repetition."
+ },
+ {
+  "item_id": "i0347",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Cartagena not the noted capture."
+ },
+ {
+  "item_id": "i0362",
+  "label": "confusion",
+  "confused_with": "morphology",
+  "asked_terms": [
+   "phonology"
+  ],
+  "confused_terms": [
+   "morphology"
+  ],
+  "note": "Word structure is morphology."
+ },
+ {
+  "item_id": "i0334",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Interrupt type identification is not a PC-related role."
+ },
+ {
+  "item_id": "i0007",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Wrong century, numeric slip."
+ },
+ {
+  "item_id": "i0068",
+  "label": "confusion",
+  "confused_with": "D latch",
+  "asked_terms": [
+   "flip-flop"
+  ],
+  "confused_terms": [
+   "latch"
+  ],
+  "note": "Transparent following describes a latch."
+ },
+ {
+  "item_id": "i0033",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Dynamics is loudness, unrelated to form."
+ },
+ {
+  "item_id": "i0095",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "All inputs fixed is not a standard concept."
+ },
+ {
+  "item_id": "i0243",
+  "label": "confusion",
+  "confused_with": "BIBO stability",
+  "asked_terms": [
+   "causality"
+  ],
+  "confused_terms": [
+   "stability"
+  ],
+  "note": "Absolute summability is the stability condition."
+ },
+ {
+  "item_id": "i0116",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Scrambled movement order."
+ },
+ {
+  "item_id": "i0117",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Scrambled movement order."
+ },
+ {
+  "item_id": "i0395",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Jesuit mission not a political regime."
+ },
+ {
+  "item_id": "i0108",
+  "label": "confusion",
+  "confused_with": "reversed rule ordering",
+  "asked_terms": [
+   "rule ordering"
+  ],
+  "confused_terms": [
+   "reversed order"
+  ],
+  "note": "Rule order swapped."
+ },
+ {
+  "item_id": "i0135",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Eye control unrelated to V1 selectivity."
+ },
+ {
+  "item_id": "i0372",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Neutron is neutral, no clear link."
+ },
+ {
+  "item_id": "i0222",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Not the PWM switching criterion."
+ },
+ {
+  "item_id": "i0283",
+  "label": "confusion",
+  "confused_with": "Verilog sensitivity list",
+  "asked_terms": [
+   "always_comb"
+  ],
+  "confused_terms": [
+   "sensitivity list"
+  ],
+  "note": "Complete sensitivity lists matter for always @ blocks."
+ },
+ {
+  "item_id": "i0300",
+  "label": "confusion",
+  "confused_with": "linear polarization",
+  "asked_terms": [
+   "circular polarization"
+  ],
+  "confused_terms": [
+   "linear polarization"
+  ],
+  "note": "Single component gives linear polarization."
+ },
+ {
+  "item_id": "i0190",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Vermeer painting, not a map."
+ },
+ {
+  "item_id": "i0297",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Different event, wrong date."
+ },
+ {
+  "item_id": "i0026",
+  "label": "confusion",
+  "confused_with": "projection fibers",
+  "asked_terms": [
+   "commissures"
+  ],
+  "confused_terms": [
+   "pyramidal tracts"
+  ],
+  "note": "Pyramidal tracts connect cortex to spinal cord."
+ },
+ {
+  "item_id": "i0292",
+  "label": "confusion",
+  "confused_with": "P(B|A)",
+  "asked_terms": [
+   "P(A|B)"
+  ],
+  "confused_terms": [
+   "P(B|A)"
+  ],
+  "note": "Conditioning event swapped."
+ },
+ {
+  "item_id": "i0045",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Equal inverse conditionals is not independence."
+ },
+ {
+  "item_id": "i0386",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Multiplied 4 by 3, arithmetic slip."
+ },
+ {
+  "item_id": "i0206",
+  "label": "confusion",
+  "confused_with": "program counter",
+  "asked_terms": [
+   "instruction register"
+  ],
+  "confused_terms": [
+   "program counter"
+  ],
+  "note": "PC holds address, not instruction."
+ },
+ {
+  "item_id": "i0397",
+  "label": "confusion",
+  "confused_with": "Chinese regime",
+  "asked_terms": [
+   "Japan",
+   "Tokugawa"
+  ],
+  "confused_terms": [
+   "China",
+   "Ming"
+  ],
+  "note": "Ming ruled China; Japan/China swapped."
+ },
+ {
+  "item_id": "i0166",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Overlooked future sample; no specific concept."
+ },
+ {
+  "item_id": "i0192",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Vermeer painting, not a map."
+ },
+ {
+  "item_id": "i0152",
+  "label": "confusion",
+  "confused_with": "polytextuality",
+  "asked_terms": [
+   "isorhythm"
+  ],
+  "confused_terms": [
+   "polytextual motet"
+  ],
+  "note": "Different texts in voices is polytextuality."
+ },
+ {
+  "item_id": "i0005",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Wrong century."
+ },
+ {
+  "item_id": "i0154",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Not isorhythm, no clear sibling concept."
+ },
+ {
+  "item_id": "i0223",
+  "label": "confusion",
+  "confused_with": "swapped comparison",
+  "asked_terms": [
+   "control voltage"
+  ],
+  "confused_terms": [
+   "ramp voltage"
+  ],
+  "note": "Comparator inputs swapped."
+ },
+ {
+  "item_id": "i0248",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Position restriction is false."
+ },
+ {
+  "item_id": "i0356",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "J equals E is meaningless."
+ },
+ {
+  "item_id": "i0021",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Drain-source not CG input."
+ },
+ {
+  "item_id": "i0019",
+  "label": "confusion",
+  "confused_with": "common-source input",
+  "asked_terms": [
+   "common gate"
+  ],
+  "confused_terms": [
+   "common source"
+  ],
+  "note": "Gate-to-source input is common-source."
+ },
+ {
+  "item_id": "i0224",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "50% duty ratio unrelated."
+ },
+ {
+  "item_id": "i0134",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Sounds unrelated to visual cortex."
+ },
+ {
+  "item_id": "i0115",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Scrambled movement order."
+ },
+ {
+  "item_id": "i0215",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Zero gain is false."
+ },
+ {
+  "item_id": "i0388",
+  "label": "confusion",
+  "confused_with": "swapped base and exponent",
+  "asked_terms": [
+   "4^3"
+  ],
+  "confused_terms": [
+   "3^4"
+  ],
+  "note": "Base and exponent swapped."
+ },
+ {
+  "item_id": "i0302",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Longitudinal field not a polarization type."
+ },
+ {
+  "item_id": "i0325",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Resistor storage is false."
+ },
+ {
+  "item_id": "i0165",
+  "label": "confusion",
+  "confused_with": "time delay vs advance",
+  "asked_terms": [
+   "delay"
+  ],
+  "confused_terms": [
+   "advance"
+  ],
+  "note": "x[n+2] is an advance; sign swapped for delay."
+ },
+ {
+  "item_id": "i0260",
+  "label": "confusion",
+  "confused_with": "intact corpus callosum function",
+  "asked_terms": [
+   "callosotomy"
+  ],
+  "confused_terms": [
+   "corpus callosum"
+  ],
+  "note": "True of intact callosum, not after surgery."
+ },
+ {
+  "item_id": "i0265",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Current-only overstatement for linear coil."
+ },
+ {
+  "item_id": "i0301",
+  "label": "confusion",
+  "confused_with": "linear polarization",
+  "asked_terms": [
+   "circular polarization"
+  ],
+  "confused_terms": [
+   "linear polarization"
+  ],
+  "note": "In-phase components give linear polarization."
+ },
+ {
+  "item_id": "i0027",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Phrenology is pseudoscience, unrelated."
+ },
+ {
+  "item_id": "i0059",
+  "label": "confusion",
+  "confused_with": "inverted ratio",
+  "asked_terms": [
+   "(1-p)/p"
+  ],
+  "confused_terms": [
+   "p/(1-p)"
+  ],
+  "note": "Ratio inverted."
+ },
+ {
+  "item_id": "i0214",
+  "label": "confusion",
+  "confused_with": "common-gate amplifier",
+  "asked_terms": [
+   "source follower"
+  ],
+  "confused_terms": [
+   "common gate"
+  ],
+  "note": "High gain, low Rin, high Rout is CG."
+ },
+ {
+  "item_id": "i0076",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "[ae] is low front, unrelated."
+ },
+ {
+  "item_id": "i0374",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Nucleus is not a particle from cathode rays."
+ },
+ {
+  "item_id": "i0327",
+  "label": "confusion",
+  "confused_with": "static CMOS logic",
+  "asked_terms": [
+   "dynamic logic"
+  ],
+  "confused_terms": [
+   "static CMOS"
+  ],
+  "note": "Complementary pull-up without clock is static CMOS."
+ },
+ {
+  "item_id": "i0357",
+  "label": "confusion",
+  "confused_with": "convection current",
+  "asked_terms": [
+   "conduction current"
+  ],
+  "confused_terms": [
+   "convection current"
+  ],
+  "note": "Charge-density dependence describes convection current."
+ },
+ {
+  "item_id": "i0013",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Minimum consumption idea is not a concept."
+ },
+ {
+  "item_id": "i0046",
+  "label": "confusion",
+  "confused_with": "union vs intersection",
+  "asked_terms": [
+   "intersection"
+  ],
+  "confused_terms": [
+   "union"
+  ],
+  "note": "Union used instead of intersection."
+ },
+ {
+  "item_id": "i0153",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Opposite of definition, no sibling concept."
+ },
+ {
+  "item_id": "i0159",
+  "label": "confusion",
+  "confused_with": "BIBO stability",
+  "asked_terms": [
+   "invertibility"
+  ],
+  "confused_terms": [
+   "stability"
+  ],
+  "note": "Bounded-input bounded-output is stability."
+ },
+ {
+  "item_id": "i0233",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Minor heat source, no clear contrast."
+ },
+ {
+  "item_id": "i0035",
+  "label": "plain",
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": [],
+  "note": "Rhythm unrelated to large-scale form."
+ }
+]

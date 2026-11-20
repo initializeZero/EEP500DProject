@@ -1,0 +1,177 @@
+# CoursePilot evaluation: final results
+
+Final design: **Hybrid Agent** (`HybridAgentPolicy`). It is compared with four baselines and four ablations on two task sets plus two closed-loop simulations.
+
+**Intervals.**
+- All `[a, b]` are 95% bootstrap confidence intervals over **tasks**: 4,000 resamples, runs of the same task averaged first [Efron & Tibshirani, 1993].
+- Differences are **paired by task**.
+
+## 1. Benchmarks and labels
+
+**Held-out set 3** (`eval/tasks/tasks_heldout3.jsonl`), the main test.
+- **Size:** 228 tasks over 13 English courses: 5 of our own EE courses and 8 MIT OpenCourseWare introductory courses.
+- **Labelling.** 9 independent Claude Code annotator agents labelled 400 (question, wrong option) items, 3 per item, from a written guideline (`eval/annotation/agents/GUIDELINE.md`).
+  - Label: does the chosen option reveal a *specific confusion* (it is right for a related concept) or a *plain mistake*?
+  - Agreement: **Fleiss' κ = 0.82** [Fleiss, 1971], "almost perfect" in the usual reading [Landis & Koch, 1977]. 86% of items were unanimous.
+  - Calibration: the earlier single-author labels agreed with the independent majority on **57/58** calibration items.
+- **Task construction.**
+  - Only unanimous items are used: 114 confusions (82 first misses, 32 after a correct answer on the topic) and 114 plain mistakes (72 first misses, 42 slips), sampled to match.
+  - None of these items was used during development.
+  - The agent under test runs on a different model family (OpenAI) than the annotators.
+- **Labels:** the expected action follows from the written rules in `eval/annotation.py`:
+  - confusion → diagnose;
+  - slip → reinforce;
+  - first miss → explain.
+
+**CV course set** (`eval/tasks/tasks.jsonl`).
+- **Contents:** 50 tasks on one computer-vision course. They cover what counting decides (repeated misses, after explanation + diagnosis, the follow-up cap), plus prompt injection and unanswerable questions.
+- **Relabelled.** Its confusion labels were originally written only for tasks designed as confusion scenarios. All 39 distinct wrong answers were therefore **re-annotated by 3 independent annotator agents** (κ = 0.85, 35/39 unanimous).
+  - 6 labels changed, all from first miss / slip / cross-topic to *specific confusion*. Example: t04 now agrees with t28, which has the same question and the same option.
+  - No original confusion label was overturned.
+  - Recorded decisions were re-graded against the new labels (`eval/builders/regrade_runs.py`); task inputs did not change.
+
+**Graders.** Code only, no LLM judge:
+- **Right follow-up:** the first action equals the annotated preferred action.
+- **Acceptable:** the action is in the annotated acceptable set.
+- **Follow-up names both concepts:** the next explanation/question contains keywords of both annotated concepts.
+
+## 2. Strategies
+
+| Strategy | What it does | Model calls to decide |
+|---|---|---|
+| Always explain | Rule: explain, then a reinforcement question | 0 |
+| History rule | State machine over follow-ups given and the right/wrong record; cannot read text | 0 |
+| Pure-LLM tutor | One large call decides and writes the explanation and next question | 1 (also writes) |
+| Single-call Agent | One call picks the action with a fixed precedence | 1 |
+| **Hybrid Agent** | See the list below | 0–2 |
+
+The Hybrid Agent works in five steps:
+1. **Count** in code.
+2. **Propose** a confusion from the question and options (substitution and swap tests).
+3. **Verify** it in an independent call against 2–3 slides. The same call writes a contrast **probe** with a trap option, and refuses if the slides do not cover the concept.
+4. **Observe**: the student's answer to the probe confirms or rules out the confusion.
+5. **Remember**: a learner model, plus a (question, option) cache.
+
+Ablations remove one part of the Hybrid Agent at a time: −count stage, −verifier, −probe, −memory.
+
+## 3. Held-out set 3: decisions (model strategies × 2 runs)
+
+| Strategy | Right follow-up | Hybrid minus this | Acceptable | Tokens / wrong answer | Calls | Tokens per right decision |
+|---|---|---|---|---|---|---|
+| Always explain | 32% [25, 38] | **+51 pts [+44, +58]** | 100% | 2,451 | 2.00 | 7,763 |
+| History rule | 50% [43, 57] | **+33 [+26, +40]** | 100% | 2,192 | 1.68 | 4,384 |
+| Pure-LLM tutor | 32% [26, 38] | **+51 [+44, +58]** | 100% | **1,467** | 1.00 | 4,646 |
+| Single-call Agent | 64% [59, 70] | **+19 [+12, +25]** | 91% | 3,385 | 2.21 | 5,268 |
+| **Hybrid Agent** | **83% [79, 87]** | — | 98% | 2,435 | 2.43 | **2,937** |
+| − verifier | 83% [78, 88] | +0 [−4, +4] | 95% | 2,607 | 2.32 | 3,145 |
+| − probe | 83% [78, 88] | +0 [−4, +4] | 98% | 3,134 | 2.86 | 3,781 |
+
+**Confusions vs plain mistakes** (diagnose rate on each group; per-task bootstrap):
+
+| | Confusions caught (recall) | False alarms on plain mistakes | Follow-up names both concepts |
+|---|---|---|---|
+| Rules (both) | 0% | 0% | 32–33% |
+| Pure-LLM tutor | 1% [0, 3] | 1% [0, 4] | 59% [50, 68] |
+| Single-call Agent | 88% [82, 93] | 54% [47, 61] | 13% [8, 18] |
+| **Hybrid Agent** | 77% [70, 84] | **11% [7, 17]** | **64% [56, 72]** |
+| − verifier | 85% [78, 91] | 19% [12, 26] | 71% [62, 79] |
+| − probe | 77% [69, 85] | 11% [6, 18] | 15% [9, 22] |
+
+**Paired differences:**
+- False alarms: Single-call Agent − Hybrid **+43 pts [+36, +50]**; −verifier − Hybrid **+8 [+2, +14]**.
+- Follow-up names both concepts: Hybrid − (−probe) **+49 [+40, +58]**; Hybrid − Single-call Agent **+51 [+43, +59]**; Hybrid − Pure-LLM tutor +5 [−4, +14] (not significant).
+
+## 4. CV course set: counting-heavy decisions (relabelled; model strategies × 2 runs)
+
+| Strategy | Right follow-up | Hybrid minus this | Tokens / wrong answer | Tokens per right decision | Decisions with 0 calls |
+|---|---|---|---|---|---|
+| Always explain | 30% [18, 42] | **+57 [+41, +72]** | 1,793 | 5,977 | 100% |
+| History rule | 70% [56, 82] | **+17 [+4, +31]** | 1,484 | **2,120** | 100% |
+| Pure-LLM tutor | 56% [42, 69] | **+31 [+17, +45]** | **1,324** | 2,365 | 0% |
+| Single-call Agent | 74% [63, 84] | **+13 [+1, +25]** | 2,665 | 3,602 | 0% |
+| **Hybrid Agent** | **87% [78, 95]** | — | 1,887 | 2,169 | 29% |
+| − count stage | 70% [56, 82] | **+17 [+5, +30]** | 2,117 | 3,024 | 0% |
+
+- **Counting is a rule's job, and the agent keeps it.** Removing the count stage costs 17 points (repeated-miss situations collapse) and +12% tokens.
+- On this counting-heavy set, the History rule is as cheap per right decision as the agent: 2,120 vs 2,169 tokens.
+- All unanswerable tasks pass (3/3). The verify-and-probe call refuses to build a probe when the slides do not cover the concept.
+
+## 5. Closed loop: simulated learners (60 confusion tasks × 2 learner types)
+
+Every confusion task's wrong answer is replayed twice:
+- once by a learner who **holds** the confusion;
+- once by one who **slipped**.
+
+The two are identical from the outside. One fixed simulator prompt answers every strategy's follow-up question, and the strategy then processes that answer.
+
+| | History rule | Pure-LLM tutor | − probe | − memory | **Hybrid Agent** |
+|---|---|---|---|---|---|
+| **Diagnostic power**: P(follow-up wrong given misconception) − P(follow-up wrong given slip) | +62 [47, 77] | +73 [62, 83] | +63 [52, 75] | +87 [78, 95] | **+87 [77, 95]** |
+| Follow-up is a designed probe | 0% | 0% | 0% | 70% | 75% |
+| **Learner model right** (confirmed for the misconception learner, not for the slip learner) | 50% | 50% | 50% | 50% | **85% [79, 91]** |
+| Remediation names both concepts (misconception learners) | 12% | 30% | 13% | 67% | **77%** |
+| Tokens per 2-step episode | 4,216 | 3,165 | 5,755 | 4,423 | 4,488 |
+
+- **The probe makes the follow-up diagnostic.** Without it, diagnostic power is +63, no better than the rules.
+- **Memory turns that evidence into knowledge of the learner.** Without memory the probe still separates the learners (+87), but the record stays at chance (50%).
+- The full agent's learner model is right 85% of the time [79, 91].
+- Against the pure-LLM tutor, the difference in diagnostic power (+87 vs +73) has overlapping intervals.
+- **Cost:** the full agent spends 1,323 more tokens per episode (+42%) than the pure-LLM tutor.
+
+## 6. Class scale: one verified judgement serves every later student (30 tasks × 5 students)
+
+| | History rule | Pure-LLM tutor | **Hybrid Agent + class cache** |
+|---|---|---|---|
+| Student 1 | 2,065 | 1,456 | 2,226 |
+| Students 2–5, tokens per wrong answer | 2,063 [1,828, 2,316] | 1,446 [1,364, 1,530] | **960 [591, 1,344]** |
+| Class mean | 2,064 [1,829, 2,316] | 1,448 [1,366, 1,533] | 1,213 [883, 1,560] |
+| Right follow-up | 50% | 27% | **73%** |
+| Model calls per wrong answer | 1.60 | 1.00 | 1.10 |
+
+- What a wrong option reveals depends on the question, not the student. The agent therefore caches each verified judgement and its probe per (question, option).
+- From the second student on, it costs about a third less than the pure-LLM tutor per wrong answer (intervals do not overlap).
+- Over a class of only 5, the mean saving (1,213 vs 1,448) is within the interval.
+
+## 7. Strengths, limitations, tradeoffs
+
+**Strengths.**
+- Only the agent recognises specific confusions without flooding plain mistakes with false alarms: 77% caught, 11% false alarms.
+- Only the agent turns them into follow-ups that separate the two concepts (64%), and into a learner model that is right 85% of the time.
+- It is the most accurate strategy on both sets, with every paired difference above zero. On the main test it is the cheapest per right decision.
+
+**Tradeoffs.**
+- **Precision over recall:** the verifier gives up confusion recall (77% vs 85% without it) to cut false alarms (11% vs 19%).
+- **Cost per wrong answer:** the agent spends more than a one-call pure-LLM tutor (2,435 vs 1,467 tokens on the main test). It pays this back per right decision, and per student once its cache is warm.
+
+**Limitations.**
+- The annotators are AI agents, not instructors (κ = 0.82; 98% agreement with our labels).
+- Simulated learners are LLM role-play with fixed beliefs; they do not learn from explanations.
+- One agent model family was tested.
+- The targeting metric is a keyword check.
+- No real-student outcome study yet.
+
+## 8. Development history (summary)
+
+1. **The take-home Agent lost to a strong rule.** The first Agent was one call with competing heuristics. Its advantage over always-explain came entirely from counting, and a 4-line History rule beat it (82% vs 67% on CV).
+2. **Precedence prompts traded one error for another.** Precedence prompts made the model read the wrong option. A loosely phrased test then called 87% of plain mistakes "confusions"; asked to explain a mistake, a model can always invent one. This is consistent with LLMs' weakness at checking their own reasoning without external feedback [Huang et al., 2024].
+3. **Separating the steps fixed it.** We split *propose* from an independent *verify* step, added the swap test, and then the probe → observe → remember loop.
+4. **Cost work cut tokens 43% at unchanged accuracy.** The propose step stopped reading slides; verify and probe were fused into one call that sees 2–3 slides.
+5. **One regression found and fixed.** A slide-free claim on an uncovered topic led to the coverage refusal.
+6. **Task sets retired.** Held-out sets 1 and 2 (development and an early clean test), 140 template tasks on 14 courses, and the 20-scenario runner were retired once the independently labelled sets replaced them. The Chinese Java course was removed from all sets.
+
+## 9. Data provenance
+
+The numbers above come from `eval/reports/cost_summary.json`, built on 2026-11-20 by `eval/builders/build_cost_summary.py` from the runs listed in it. Interval computations use `eval/stats.py`.
+
+The raw run files under `eval/results/` (gitignored) were **accidentally deleted** during the final cleanup. As a result:
+- the summary cannot be rebuilt without re-running the evaluations (commands in the README);
+- the Agent Lab "Evaluation runs" tab is empty until then.
+
+The aggregated reports printed by each run remain consistent with this summary.
+
+## References
+
+- Efron, B., & Tibshirani, R. J. (1993). *An Introduction to the Bootstrap*. Chapman & Hall.
+- Fleiss, J. L. (1971). Measuring nominal scale agreement among many raters. *Psychological Bulletin*, 76(5), 378–382.
+- Huang, J., Chen, X., Mishra, S., Zheng, H. S., Yu, A. W., Song, X., & Zhou, D. (2024). Large language models cannot self-correct reasoning yet. *ICLR 2024*.
+- Landis, J. R., & Koch, G. G. (1977). The measurement of observer agreement for categorical data. *Biometrics*, 33(1), 159–174.

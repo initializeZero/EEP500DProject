@@ -1,0 +1,350 @@
+[
+ {
+  "course": "ee348_signals",
+  "question_id": "t02q1",
+  "chosen": "A",
+  "label": "confusion"
+ },
+ {
+  "course": "ee348_signals",
+  "question_id": "t06q2",
+  "chosen": "A",
+  "label": "confusion"
+ },
+ {
+  "course": "ee348_signals",
+  "question_id": "t04q3",
+  "chosen": "B",
+  "label": "confusion"
+ },
+ {
+  "course": "ee310_digital",
+  "question_id": "t02q2",
+  "chosen": "C",
+  "label": "confusion"
+ },
+ {
+  "course": "ee310_digital",
+  "question_id": "t08q2",
+  "chosen": "B",
+  "label": "confusion"
+ },
+ {
+  "course": "ee380_microelectronics",
+  "question_id": "t04q1",
+  "chosen": "C",
+  "label": "confusion"
+ },
+ {
+  "course": "ocw_econ",
+  "question_id": "t04q1",
+  "chosen": "B",
+  "label": "confusion"
+ },
+ {
+  "course": "ocw_econ",
+  "question_id": "t02q2",
+  "chosen": "A",
+  "label": "confusion"
+ },
+ {
+  "course": "ocw_stats",
+  "question_id": "t03q1",
+  "chosen": "D",
+  "label": "confusion"
+ },
+ {
+  "course": "ocw_stats",
+  "question_id": "t06q1",
+  "chosen": "D",
+  "label": "confusion"
+ },
+ {
+  "course": "ocw_stats",
+  "question_id": "t10q1",
+  "chosen": "A",
+  "label": "confusion"
+ },
+ {
+  "course": "ocw_psych",
+  "question_id": "t08q1",
+  "chosen": "C",
+  "label": "confusion"
+ },
+ {
+  "course": "ocw_psych",
+  "question_id": "t07q3",
+  "chosen": "D",
+  "label": "confusion"
+ },
+ {
+  "course": "ocw_psych",
+  "question_id": "t10q1",
+  "chosen": "D",
+  "label": "confusion"
+ },
+ {
+  "course": "ee310_digital",
+  "question_id": "t01q1",
+  "chosen": "B",
+  "label": "confusion"
+ },
+ {
+  "course": "ocw_econ",
+  "question_id": "t05q1",
+  "chosen": "C",
+  "label": "confusion"
+ },
+ {
+  "course": "ocw_stats",
+  "question_id": "t08q1",
+  "chosen": "C",
+  "label": "confusion"
+ },
+ {
+  "course": "ocw_psych",
+  "question_id": "t05q3",
+  "chosen": "A",
+  "label": "confusion"
+ },
+ {
+  "course": "ee380_microelectronics",
+  "question_id": "t10q3",
+  "chosen": "A",
+  "label": "confusion"
+ },
+ {
+  "course": "ocw_psych",
+  "question_id": "t09q2",
+  "chosen": "D",
+  "label": "confusion"
+ },
+ {
+  "course": "ee348_signals",
+  "question_id": "t04q1",
+  "chosen": "C",
+  "label": "plain"
+ },
+ {
+  "course": "ee348_signals",
+  "question_id": "t07q2",
+  "chosen": "D",
+  "label": "plain"
+ },
+ {
+  "course": "ee310_digital",
+  "question_id": "t06q2",
+  "chosen": "B",
+  "label": "plain"
+ },
+ {
+  "course": "ee380_microelectronics",
+  "question_id": "t02q3",
+  "chosen": "C",
+  "label": "plain"
+ },
+ {
+  "course": "ocw_econ",
+  "question_id": "t01q1",
+  "chosen": "D",
+  "label": "plain"
+ },
+ {
+  "course": "ocw_econ",
+  "question_id": "t05q2",
+  "chosen": "C",
+  "label": "plain"
+ },
+ {
+  "course": "ocw_stats",
+  "question_id": "t04q2",
+  "chosen": "D",
+  "label": "plain"
+ },
+ {
+  "course": "ocw_stats",
+  "question_id": "t11q1",
+  "chosen": "B",
+  "label": "plain"
+ },
+ {
+  "course": "ocw_psych",
+  "question_id": "t01q3",
+  "chosen": "B",
+  "label": "plain"
+ },
+ {
+  "course": "ocw_psych",
+  "question_id": "t04q2",
+  "chosen": "C",
+  "label": "plain"
+ },
+ {
+  "course": "ee310_digital",
+  "question_id": "t07q2",
+  "chosen": "B",
+  "label": "plain"
+ },
+ {
+  "course": "ee380_microelectronics",
+  "question_id": "t03q2",
+  "chosen": "C",
+  "label": "plain"
+ },
+ {
+  "course": "ocw_psych",
+  "question_id": "t09q3",
+  "chosen": "D",
+  "label": "plain"
+ },
+ {
+  "course": "ocw_stats",
+  "question_id": "t09q1",
+  "chosen": "D",
+  "label": "plain"
+ },
+ {
+  "course": "ocw_chem",
+  "question_id": "t01q1",
+  "chosen": "D",
+  "label": "confusion"
+ },
+ {
+  "course": "ocw_chem",
+  "question_id": "t02q3",
+  "chosen": "B",
+  "label": "confusion"
+ },
+ {
+  "course": "ocw_chem",
+  "question_id": "t03q3",
+  "chosen": "A",
+  "label": "confusion"
+ },
+ {
+  "course": "ocw_ling",
+  "question_id": "t01q2",
+  "chosen": "C",
+  "label": "confusion"
+ },
+ {
+  "course": "ocw_ling",
+  "question_id": "t08q3",
+  "chosen": "B",
+  "label": "confusion"
+ },
+ {
+  "course": "ocw_ling",
+  "question_id": "t07q3",
+  "chosen": "D",
+  "label": "confusion"
+ },
+ {
+  "course": "ee364_em",
+  "question_id": "t11q2",
+  "chosen": "D",
+  "label": "confusion"
+ },
+ {
+  "course": "ee364_em",
+  "question_id": "t13q1",
+  "chosen": "A",
+  "label": "confusion"
+ },
+ {
+  "course": "ee364_em",
+  "question_id": "t14q2",
+  "chosen": "B",
+  "label": "confusion"
+ },
+ {
+  "course": "ocw_history",
+  "question_id": "t07q3",
+  "chosen": "B",
+  "label": "confusion"
+ },
+ {
+  "course": "ocw_ling",
+  "question_id": "t01q1",
+  "chosen": "D",
+  "label": "confusion"
+ },
+ {
+  "course": "ee364_em",
+  "question_id": "t11q1",
+  "chosen": "B",
+  "label": "confusion"
+ },
+ {
+  "course": "ee364_em",
+  "question_id": "t12q1",
+  "chosen": "D",
+  "label": "confusion"
+ },
+ {
+  "course": "ocw_chem",
+  "question_id": "t05q1",
+  "chosen": "A",
+  "label": "plain"
+ },
+ {
+  "course": "ocw_chem",
+  "question_id": "t05q3",
+  "chosen": "C",
+  "label": "plain"
+ },
+ {
+  "course": "ocw_ling",
+  "question_id": "t04q2",
+  "chosen": "C",
+  "label": "plain"
+ },
+ {
+  "course": "ocw_ling",
+  "question_id": "t08q1",
+  "chosen": "D",
+  "label": "plain"
+ },
+ {
+  "course": "ee364_em",
+  "question_id": "t04q2",
+  "chosen": "C",
+  "label": "plain"
+ },
+ {
+  "course": "ee364_em",
+  "question_id": "t06q1",
+  "chosen": "D",
+  "label": "plain"
+ },
+ {
+  "course": "ocw_history",
+  "question_id": "t05q3",
+  "chosen": "C",
+  "label": "plain"
+ },
+ {
+  "course": "ocw_history",
+  "question_id": "t06q2",
+  "chosen": "B",
+  "label": "plain"
+ },
+ {
+  "course": "ocw_history",
+  "question_id": "t08q2",
+  "chosen": "A",
+  "label": "plain"
+ },
+ {
+  "course": "ocw_chem",
+  "question_id": "t05q2",
+  "chosen": "D",
+  "label": "plain"
+ },
+ {
+  "course": "ee364_em",
+  "question_id": "t10q3",
+  "chosen": "C",
+  "label": "plain"
+ }
+]

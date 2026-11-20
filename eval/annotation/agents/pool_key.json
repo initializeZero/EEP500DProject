@@ -1,0 +1,2802 @@
+{
+ "i0001": {
+  "course": "ocw_geo",
+  "question_id": "t07q2",
+  "chosen": "A",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0002": {
+  "course": "ocw_geo",
+  "question_id": "t07q2",
+  "chosen": "C",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0003": {
+  "course": "ocw_geo",
+  "question_id": "t07q2",
+  "chosen": "D",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0004": {
+  "course": "ocw_ling",
+  "question_id": "t01q1",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": "confusion"
+ },
+ "i0005": {
+  "course": "ocw_history",
+  "question_id": "t02q3",
+  "chosen": "A",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0006": {
+  "course": "ocw_history",
+  "question_id": "t02q3",
+  "chosen": "B",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0007": {
+  "course": "ocw_history",
+  "question_id": "t02q3",
+  "chosen": "C",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0008": {
+  "course": "ocw_psych",
+  "question_id": "t07q3",
+  "chosen": "D",
+  "batch": 1,
+  "calibration": "confusion"
+ },
+ "i0009": {
+  "course": "ee348_signals",
+  "question_id": "t08q2",
+  "chosen": "A",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0010": {
+  "course": "ee348_signals",
+  "question_id": "t08q2",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0011": {
+  "course": "ee348_signals",
+  "question_id": "t08q2",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0012": {
+  "course": "ocw_econ",
+  "question_id": "t03q1",
+  "chosen": "A",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0013": {
+  "course": "ocw_econ",
+  "question_id": "t03q1",
+  "chosen": "C",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0014": {
+  "course": "ocw_econ",
+  "question_id": "t03q1",
+  "chosen": "D",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0015": {
+  "course": "ocw_stats",
+  "question_id": "t08q1",
+  "chosen": "C",
+  "batch": 1,
+  "calibration": "confusion"
+ },
+ "i0016": {
+  "course": "ocw_chem",
+  "question_id": "t03q2",
+  "chosen": "A",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0017": {
+  "course": "ocw_chem",
+  "question_id": "t03q2",
+  "chosen": "B",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0018": {
+  "course": "ocw_chem",
+  "question_id": "t03q2",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0019": {
+  "course": "ee380_microelectronics",
+  "question_id": "t07q2",
+  "chosen": "B",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0020": {
+  "course": "ee380_microelectronics",
+  "question_id": "t07q2",
+  "chosen": "C",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0021": {
+  "course": "ee380_microelectronics",
+  "question_id": "t07q2",
+  "chosen": "D",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0022": {
+  "course": "ocw_psych",
+  "question_id": "t05q3",
+  "chosen": "A",
+  "batch": 1,
+  "calibration": "confusion"
+ },
+ "i0023": {
+  "course": "ocw_music",
+  "question_id": "t01q1",
+  "chosen": "A",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0024": {
+  "course": "ocw_music",
+  "question_id": "t01q1",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0025": {
+  "course": "ocw_music",
+  "question_id": "t01q1",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0026": {
+  "course": "ocw_psych",
+  "question_id": "t04q3",
+  "chosen": "A",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0027": {
+  "course": "ocw_psych",
+  "question_id": "t04q3",
+  "chosen": "B",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0028": {
+  "course": "ocw_psych",
+  "question_id": "t04q3",
+  "chosen": "C",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0029": {
+  "course": "ocw_history",
+  "question_id": "t07q1",
+  "chosen": "A",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0030": {
+  "course": "ocw_history",
+  "question_id": "t07q1",
+  "chosen": "B",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0031": {
+  "course": "ocw_history",
+  "question_id": "t07q1",
+  "chosen": "C",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0032": {
+  "course": "ocw_econ",
+  "question_id": "t05q2",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": "plain"
+ },
+ "i0033": {
+  "course": "ocw_music",
+  "question_id": "t01q3",
+  "chosen": "A",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0034": {
+  "course": "ocw_music",
+  "question_id": "t01q3",
+  "chosen": "B",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0035": {
+  "course": "ocw_music",
+  "question_id": "t01q3",
+  "chosen": "D",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0036": {
+  "course": "ocw_stats",
+  "question_id": "t05q1",
+  "chosen": "A",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0037": {
+  "course": "ocw_stats",
+  "question_id": "t05q1",
+  "chosen": "B",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0038": {
+  "course": "ocw_stats",
+  "question_id": "t05q1",
+  "chosen": "D",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0039": {
+  "course": "ocw_history",
+  "question_id": "t04q1",
+  "chosen": "B",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0040": {
+  "course": "ocw_history",
+  "question_id": "t04q1",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0041": {
+  "course": "ocw_history",
+  "question_id": "t04q1",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0042": {
+  "course": "ocw_stats",
+  "question_id": "t10q1",
+  "chosen": "A",
+  "batch": 3,
+  "calibration": "confusion"
+ },
+ "i0043": {
+  "course": "ee364_em",
+  "question_id": "t13q1",
+  "chosen": "A",
+  "batch": 1,
+  "calibration": "confusion"
+ },
+ "i0044": {
+  "course": "ee310_digital",
+  "question_id": "t01q1",
+  "chosen": "B",
+  "batch": 2,
+  "calibration": "confusion"
+ },
+ "i0045": {
+  "course": "ocw_stats",
+  "question_id": "t07q3",
+  "chosen": "B",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0046": {
+  "course": "ocw_stats",
+  "question_id": "t07q3",
+  "chosen": "C",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0047": {
+  "course": "ocw_stats",
+  "question_id": "t07q3",
+  "chosen": "D",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0048": {
+  "course": "ocw_geo",
+  "question_id": "t06q3",
+  "chosen": "A",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0049": {
+  "course": "ocw_geo",
+  "question_id": "t06q3",
+  "chosen": "B",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0050": {
+  "course": "ocw_geo",
+  "question_id": "t06q3",
+  "chosen": "D",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0051": {
+  "course": "ee348_signals",
+  "question_id": "t05q2",
+  "chosen": "A",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0052": {
+  "course": "ee348_signals",
+  "question_id": "t05q2",
+  "chosen": "B",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0053": {
+  "course": "ee348_signals",
+  "question_id": "t05q2",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0054": {
+  "course": "ocw_econ",
+  "question_id": "t01q1",
+  "chosen": "D",
+  "batch": 3,
+  "calibration": "plain"
+ },
+ "i0055": {
+  "course": "ee380_microelectronics",
+  "question_id": "t03q2",
+  "chosen": "C",
+  "batch": 1,
+  "calibration": "plain"
+ },
+ "i0056": {
+  "course": "ocw_ling",
+  "question_id": "t06q2",
+  "chosen": "A",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0057": {
+  "course": "ocw_ling",
+  "question_id": "t06q2",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0058": {
+  "course": "ocw_ling",
+  "question_id": "t06q2",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0059": {
+  "course": "ocw_stats",
+  "question_id": "t09q3",
+  "chosen": "B",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0060": {
+  "course": "ocw_stats",
+  "question_id": "t09q3",
+  "chosen": "C",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0061": {
+  "course": "ocw_stats",
+  "question_id": "t09q3",
+  "chosen": "D",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0062": {
+  "course": "ee380_microelectronics",
+  "question_id": "t06q1",
+  "chosen": "A",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0063": {
+  "course": "ee380_microelectronics",
+  "question_id": "t06q1",
+  "chosen": "C",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0064": {
+  "course": "ee380_microelectronics",
+  "question_id": "t06q1",
+  "chosen": "D",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0065": {
+  "course": "ocw_stats",
+  "question_id": "t06q3",
+  "chosen": "A",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0066": {
+  "course": "ocw_stats",
+  "question_id": "t06q3",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0067": {
+  "course": "ocw_stats",
+  "question_id": "t06q3",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0068": {
+  "course": "ee380_microelectronics",
+  "question_id": "t10q3",
+  "chosen": "A",
+  "batch": 3,
+  "calibration": "confusion"
+ },
+ "i0069": {
+  "course": "ocw_psych",
+  "question_id": "t01q1",
+  "chosen": "A",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0070": {
+  "course": "ocw_psych",
+  "question_id": "t01q1",
+  "chosen": "B",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0071": {
+  "course": "ocw_psych",
+  "question_id": "t01q1",
+  "chosen": "C",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0072": {
+  "course": "ee380_microelectronics",
+  "question_id": "t01q1",
+  "chosen": "A",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0073": {
+  "course": "ee380_microelectronics",
+  "question_id": "t01q1",
+  "chosen": "B",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0074": {
+  "course": "ee380_microelectronics",
+  "question_id": "t01q1",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0075": {
+  "course": "ocw_ling",
+  "question_id": "t10q2",
+  "chosen": "A",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0076": {
+  "course": "ocw_ling",
+  "question_id": "t10q2",
+  "chosen": "B",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0077": {
+  "course": "ocw_ling",
+  "question_id": "t10q2",
+  "chosen": "D",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0078": {
+  "course": "ocw_chem",
+  "question_id": "t05q3",
+  "chosen": "C",
+  "batch": 1,
+  "calibration": "plain"
+ },
+ "i0079": {
+  "course": "ocw_chem",
+  "question_id": "t02q1",
+  "chosen": "B",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0080": {
+  "course": "ocw_chem",
+  "question_id": "t02q1",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0081": {
+  "course": "ocw_chem",
+  "question_id": "t02q1",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0082": {
+  "course": "ocw_chem",
+  "question_id": "t05q2",
+  "chosen": "D",
+  "batch": 3,
+  "calibration": "plain"
+ },
+ "i0083": {
+  "course": "ee310_digital",
+  "question_id": "t05q1",
+  "chosen": "A",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0084": {
+  "course": "ee310_digital",
+  "question_id": "t05q1",
+  "chosen": "B",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0085": {
+  "course": "ee310_digital",
+  "question_id": "t05q1",
+  "chosen": "C",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0086": {
+  "course": "ee364_em",
+  "question_id": "t07q3",
+  "chosen": "A",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0087": {
+  "course": "ee364_em",
+  "question_id": "t07q3",
+  "chosen": "B",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0088": {
+  "course": "ee364_em",
+  "question_id": "t07q3",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0089": {
+  "course": "ee380_microelectronics",
+  "question_id": "t02q3",
+  "chosen": "C",
+  "batch": 3,
+  "calibration": "plain"
+ },
+ "i0090": {
+  "course": "ocw_psych",
+  "question_id": "t04q2",
+  "chosen": "C",
+  "batch": 1,
+  "calibration": "plain"
+ },
+ "i0091": {
+  "course": "ocw_music",
+  "question_id": "t08q2",
+  "chosen": "A",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0092": {
+  "course": "ocw_music",
+  "question_id": "t08q2",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0093": {
+  "course": "ocw_music",
+  "question_id": "t08q2",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0094": {
+  "course": "ocw_econ",
+  "question_id": "t05q3",
+  "chosen": "A",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0095": {
+  "course": "ocw_econ",
+  "question_id": "t05q3",
+  "chosen": "B",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0096": {
+  "course": "ocw_econ",
+  "question_id": "t05q3",
+  "chosen": "C",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0097": {
+  "course": "ocw_econ",
+  "question_id": "t02q2",
+  "chosen": "A",
+  "batch": 1,
+  "calibration": "confusion"
+ },
+ "i0098": {
+  "course": "ocw_geo",
+  "question_id": "t06q2",
+  "chosen": "B",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0099": {
+  "course": "ocw_geo",
+  "question_id": "t06q2",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0100": {
+  "course": "ocw_geo",
+  "question_id": "t06q2",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0101": {
+  "course": "ocw_stats",
+  "question_id": "t04q2",
+  "chosen": "D",
+  "batch": 3,
+  "calibration": "plain"
+ },
+ "i0102": {
+  "course": "ocw_econ",
+  "question_id": "t03q3",
+  "chosen": "A",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0103": {
+  "course": "ocw_econ",
+  "question_id": "t03q3",
+  "chosen": "B",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0104": {
+  "course": "ocw_econ",
+  "question_id": "t03q3",
+  "chosen": "C",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0105": {
+  "course": "ocw_ling",
+  "question_id": "t09q1",
+  "chosen": "A",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0106": {
+  "course": "ocw_ling",
+  "question_id": "t09q1",
+  "chosen": "B",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0107": {
+  "course": "ocw_ling",
+  "question_id": "t09q1",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0108": {
+  "course": "ocw_ling",
+  "question_id": "t07q3",
+  "chosen": "D",
+  "batch": 3,
+  "calibration": "confusion"
+ },
+ "i0109": {
+  "course": "ocw_ling",
+  "question_id": "t05q3",
+  "chosen": "A",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0110": {
+  "course": "ocw_ling",
+  "question_id": "t05q3",
+  "chosen": "B",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0111": {
+  "course": "ocw_ling",
+  "question_id": "t05q3",
+  "chosen": "C",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0112": {
+  "course": "ee310_digital",
+  "question_id": "t10q1",
+  "chosen": "A",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0113": {
+  "course": "ee310_digital",
+  "question_id": "t10q1",
+  "chosen": "B",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0114": {
+  "course": "ee310_digital",
+  "question_id": "t10q1",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0115": {
+  "course": "ocw_music",
+  "question_id": "t08q3",
+  "chosen": "B",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0116": {
+  "course": "ocw_music",
+  "question_id": "t08q3",
+  "chosen": "C",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0117": {
+  "course": "ocw_music",
+  "question_id": "t08q3",
+  "chosen": "D",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0118": {
+  "course": "ocw_stats",
+  "question_id": "t12q1",
+  "chosen": "A",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0119": {
+  "course": "ocw_stats",
+  "question_id": "t12q1",
+  "chosen": "B",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0120": {
+  "course": "ocw_stats",
+  "question_id": "t12q1",
+  "chosen": "D",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0121": {
+  "course": "ocw_geo",
+  "question_id": "t05q2",
+  "chosen": "A",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0122": {
+  "course": "ocw_geo",
+  "question_id": "t05q2",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0123": {
+  "course": "ocw_geo",
+  "question_id": "t05q2",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0124": {
+  "course": "ee364_em",
+  "question_id": "t04q2",
+  "chosen": "C",
+  "batch": 3,
+  "calibration": "plain"
+ },
+ "i0125": {
+  "course": "ee348_signals",
+  "question_id": "t07q2",
+  "chosen": "D",
+  "batch": 1,
+  "calibration": "plain"
+ },
+ "i0126": {
+  "course": "ee406_power",
+  "question_id": "t09q1",
+  "chosen": "B",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0127": {
+  "course": "ee406_power",
+  "question_id": "t09q1",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0128": {
+  "course": "ee406_power",
+  "question_id": "t09q1",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0129": {
+  "course": "ocw_stats",
+  "question_id": "t11q1",
+  "chosen": "B",
+  "batch": 3,
+  "calibration": "plain"
+ },
+ "i0130": {
+  "course": "ee364_em",
+  "question_id": "t14q2",
+  "chosen": "B",
+  "batch": 1,
+  "calibration": "confusion"
+ },
+ "i0131": {
+  "course": "ocw_history",
+  "question_id": "t08q3",
+  "chosen": "B",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0132": {
+  "course": "ocw_history",
+  "question_id": "t08q3",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0133": {
+  "course": "ocw_history",
+  "question_id": "t08q3",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0134": {
+  "course": "ocw_psych",
+  "question_id": "t07q1",
+  "chosen": "A",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0135": {
+  "course": "ocw_psych",
+  "question_id": "t07q1",
+  "chosen": "B",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0136": {
+  "course": "ocw_psych",
+  "question_id": "t07q1",
+  "chosen": "D",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0137": {
+  "course": "ocw_ling",
+  "question_id": "t03q2",
+  "chosen": "B",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0138": {
+  "course": "ocw_ling",
+  "question_id": "t03q2",
+  "chosen": "C",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0139": {
+  "course": "ocw_ling",
+  "question_id": "t03q2",
+  "chosen": "D",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0140": {
+  "course": "ocw_stats",
+  "question_id": "t08q2",
+  "chosen": "A",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0141": {
+  "course": "ocw_stats",
+  "question_id": "t08q2",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0142": {
+  "course": "ocw_stats",
+  "question_id": "t08q2",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0143": {
+  "course": "ocw_ling",
+  "question_id": "t02q2",
+  "chosen": "A",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0144": {
+  "course": "ocw_ling",
+  "question_id": "t02q2",
+  "chosen": "B",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0145": {
+  "course": "ocw_ling",
+  "question_id": "t02q2",
+  "chosen": "D",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0146": {
+  "course": "ee348_signals",
+  "question_id": "t03q3",
+  "chosen": "A",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0147": {
+  "course": "ee348_signals",
+  "question_id": "t03q3",
+  "chosen": "B",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0148": {
+  "course": "ee348_signals",
+  "question_id": "t03q3",
+  "chosen": "C",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0149": {
+  "course": "ee406_power",
+  "question_id": "t08q1",
+  "chosen": "A",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0150": {
+  "course": "ee406_power",
+  "question_id": "t08q1",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0151": {
+  "course": "ee406_power",
+  "question_id": "t08q1",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0152": {
+  "course": "ocw_music",
+  "question_id": "t03q1",
+  "chosen": "A",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0153": {
+  "course": "ocw_music",
+  "question_id": "t03q1",
+  "chosen": "B",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0154": {
+  "course": "ocw_music",
+  "question_id": "t03q1",
+  "chosen": "C",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0155": {
+  "course": "ocw_ling",
+  "question_id": "t08q3",
+  "chosen": "B",
+  "batch": 1,
+  "calibration": "confusion"
+ },
+ "i0156": {
+  "course": "ocw_psych",
+  "question_id": "t08q3",
+  "chosen": "A",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0157": {
+  "course": "ocw_psych",
+  "question_id": "t08q3",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0158": {
+  "course": "ocw_psych",
+  "question_id": "t08q3",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0159": {
+  "course": "ee348_signals",
+  "question_id": "t04q3",
+  "chosen": "B",
+  "batch": 3,
+  "calibration": "confusion"
+ },
+ "i0160": {
+  "course": "ee310_digital",
+  "question_id": "t07q2",
+  "chosen": "B",
+  "batch": 1,
+  "calibration": "plain"
+ },
+ "i0161": {
+  "course": "ocw_psych",
+  "question_id": "t08q2",
+  "chosen": "B",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0162": {
+  "course": "ocw_psych",
+  "question_id": "t08q2",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0163": {
+  "course": "ocw_psych",
+  "question_id": "t08q2",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0164": {
+  "course": "ee348_signals",
+  "question_id": "t04q2",
+  "chosen": "A",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0165": {
+  "course": "ee348_signals",
+  "question_id": "t04q2",
+  "chosen": "B",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0166": {
+  "course": "ee348_signals",
+  "question_id": "t04q2",
+  "chosen": "C",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0167": {
+  "course": "ee364_em",
+  "question_id": "t11q1",
+  "chosen": "B",
+  "batch": 1,
+  "calibration": "confusion"
+ },
+ "i0168": {
+  "course": "ocw_econ",
+  "question_id": "t02q3",
+  "chosen": "A",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0169": {
+  "course": "ocw_econ",
+  "question_id": "t02q3",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0170": {
+  "course": "ocw_econ",
+  "question_id": "t02q3",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0171": {
+  "course": "ocw_history",
+  "question_id": "t08q2",
+  "chosen": "A",
+  "batch": 3,
+  "calibration": "plain"
+ },
+ "i0172": {
+  "course": "ee380_microelectronics",
+  "question_id": "t01q3",
+  "chosen": "A",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0173": {
+  "course": "ee380_microelectronics",
+  "question_id": "t01q3",
+  "chosen": "B",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0174": {
+  "course": "ee380_microelectronics",
+  "question_id": "t01q3",
+  "chosen": "D",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0175": {
+  "course": "ocw_econ",
+  "question_id": "t05q1",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": "confusion"
+ },
+ "i0176": {
+  "course": "ee406_power",
+  "question_id": "t02q2",
+  "chosen": "A",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0177": {
+  "course": "ee406_power",
+  "question_id": "t02q2",
+  "chosen": "B",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0178": {
+  "course": "ee406_power",
+  "question_id": "t02q2",
+  "chosen": "D",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0179": {
+  "course": "ee364_em",
+  "question_id": "t05q1",
+  "chosen": "B",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0180": {
+  "course": "ee364_em",
+  "question_id": "t05q1",
+  "chosen": "C",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0181": {
+  "course": "ee364_em",
+  "question_id": "t05q1",
+  "chosen": "D",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0182": {
+  "course": "ee364_em",
+  "question_id": "t13q2",
+  "chosen": "A",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0183": {
+  "course": "ee364_em",
+  "question_id": "t13q2",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0184": {
+  "course": "ee364_em",
+  "question_id": "t13q2",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0185": {
+  "course": "ee310_digital",
+  "question_id": "t09q1",
+  "chosen": "A",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0186": {
+  "course": "ee310_digital",
+  "question_id": "t09q1",
+  "chosen": "B",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0187": {
+  "course": "ee310_digital",
+  "question_id": "t09q1",
+  "chosen": "C",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0188": {
+  "course": "ocw_psych",
+  "question_id": "t09q2",
+  "chosen": "D",
+  "batch": 1,
+  "calibration": "confusion"
+ },
+ "i0189": {
+  "course": "ocw_chem",
+  "question_id": "t02q3",
+  "chosen": "B",
+  "batch": 2,
+  "calibration": "confusion"
+ },
+ "i0190": {
+  "course": "ocw_history",
+  "question_id": "t06q1",
+  "chosen": "A",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0191": {
+  "course": "ocw_history",
+  "question_id": "t06q1",
+  "chosen": "B",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0192": {
+  "course": "ocw_history",
+  "question_id": "t06q1",
+  "chosen": "D",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0193": {
+  "course": "ocw_music",
+  "question_id": "t05q1",
+  "chosen": "A",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0194": {
+  "course": "ocw_music",
+  "question_id": "t05q1",
+  "chosen": "C",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0195": {
+  "course": "ocw_music",
+  "question_id": "t05q1",
+  "chosen": "D",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0196": {
+  "course": "ocw_econ",
+  "question_id": "t06q1",
+  "chosen": "B",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0197": {
+  "course": "ocw_econ",
+  "question_id": "t06q1",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0198": {
+  "course": "ocw_econ",
+  "question_id": "t06q1",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0199": {
+  "course": "ocw_econ",
+  "question_id": "t04q1",
+  "chosen": "B",
+  "batch": 3,
+  "calibration": "confusion"
+ },
+ "i0200": {
+  "course": "ee406_power",
+  "question_id": "t06q1",
+  "chosen": "A",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0201": {
+  "course": "ee406_power",
+  "question_id": "t06q1",
+  "chosen": "B",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0202": {
+  "course": "ee406_power",
+  "question_id": "t06q1",
+  "chosen": "C",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0203": {
+  "course": "ocw_geo",
+  "question_id": "t02q3",
+  "chosen": "A",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0204": {
+  "course": "ocw_geo",
+  "question_id": "t02q3",
+  "chosen": "B",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0205": {
+  "course": "ocw_geo",
+  "question_id": "t02q3",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0206": {
+  "course": "ee310_digital",
+  "question_id": "t01q2",
+  "chosen": "A",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0207": {
+  "course": "ee310_digital",
+  "question_id": "t01q2",
+  "chosen": "B",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0208": {
+  "course": "ee310_digital",
+  "question_id": "t01q2",
+  "chosen": "D",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0209": {
+  "course": "ocw_music",
+  "question_id": "t04q2",
+  "chosen": "A",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0210": {
+  "course": "ocw_music",
+  "question_id": "t04q2",
+  "chosen": "B",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0211": {
+  "course": "ocw_music",
+  "question_id": "t04q2",
+  "chosen": "D",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0212": {
+  "course": "ocw_history",
+  "question_id": "t05q3",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": "plain"
+ },
+ "i0213": {
+  "course": "ee380_microelectronics",
+  "question_id": "t09q1",
+  "chosen": "A",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0214": {
+  "course": "ee380_microelectronics",
+  "question_id": "t09q1",
+  "chosen": "C",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0215": {
+  "course": "ee380_microelectronics",
+  "question_id": "t09q1",
+  "chosen": "D",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0216": {
+  "course": "ocw_stats",
+  "question_id": "t07q1",
+  "chosen": "A",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0217": {
+  "course": "ocw_stats",
+  "question_id": "t07q1",
+  "chosen": "B",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0218": {
+  "course": "ocw_stats",
+  "question_id": "t07q1",
+  "chosen": "D",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0219": {
+  "course": "ee364_em",
+  "question_id": "t01q3",
+  "chosen": "B",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0220": {
+  "course": "ee364_em",
+  "question_id": "t01q3",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0221": {
+  "course": "ee364_em",
+  "question_id": "t01q3",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0222": {
+  "course": "ee406_power",
+  "question_id": "t07q2",
+  "chosen": "A",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0223": {
+  "course": "ee406_power",
+  "question_id": "t07q2",
+  "chosen": "B",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0224": {
+  "course": "ee406_power",
+  "question_id": "t07q2",
+  "chosen": "D",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0225": {
+  "course": "ee406_power",
+  "question_id": "t12q2",
+  "chosen": "B",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0226": {
+  "course": "ee406_power",
+  "question_id": "t12q2",
+  "chosen": "C",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0227": {
+  "course": "ee406_power",
+  "question_id": "t12q2",
+  "chosen": "D",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0228": {
+  "course": "ocw_psych",
+  "question_id": "t02q1",
+  "chosen": "A",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0229": {
+  "course": "ocw_psych",
+  "question_id": "t02q1",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0230": {
+  "course": "ocw_psych",
+  "question_id": "t02q1",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0231": {
+  "course": "ocw_geo",
+  "question_id": "t08q2",
+  "chosen": "A",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0232": {
+  "course": "ocw_geo",
+  "question_id": "t08q2",
+  "chosen": "C",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0233": {
+  "course": "ocw_geo",
+  "question_id": "t08q2",
+  "chosen": "D",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0234": {
+  "course": "ocw_psych",
+  "question_id": "t01q3",
+  "chosen": "B",
+  "batch": 1,
+  "calibration": "plain"
+ },
+ "i0235": {
+  "course": "ee364_em",
+  "question_id": "t06q3",
+  "chosen": "B",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0236": {
+  "course": "ee364_em",
+  "question_id": "t06q3",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0237": {
+  "course": "ee364_em",
+  "question_id": "t06q3",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0238": {
+  "course": "ocw_stats",
+  "question_id": "t03q1",
+  "chosen": "D",
+  "batch": 3,
+  "calibration": "confusion"
+ },
+ "i0239": {
+  "course": "ee364_em",
+  "question_id": "t06q1",
+  "chosen": "D",
+  "batch": 1,
+  "calibration": "plain"
+ },
+ "i0240": {
+  "course": "ee348_signals",
+  "question_id": "t05q1",
+  "chosen": "A",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0241": {
+  "course": "ee348_signals",
+  "question_id": "t05q1",
+  "chosen": "B",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0242": {
+  "course": "ee348_signals",
+  "question_id": "t05q1",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0243": {
+  "course": "ee348_signals",
+  "question_id": "t06q2",
+  "chosen": "A",
+  "batch": 3,
+  "calibration": "confusion"
+ },
+ "i0244": {
+  "course": "ocw_chem",
+  "question_id": "t01q1",
+  "chosen": "D",
+  "batch": 1,
+  "calibration": "confusion"
+ },
+ "i0245": {
+  "course": "ee348_signals",
+  "question_id": "t08q3",
+  "chosen": "A",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0246": {
+  "course": "ee348_signals",
+  "question_id": "t08q3",
+  "chosen": "B",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0247": {
+  "course": "ee348_signals",
+  "question_id": "t08q3",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0248": {
+  "course": "ocw_ling",
+  "question_id": "t08q1",
+  "chosen": "D",
+  "batch": 3,
+  "calibration": "plain"
+ },
+ "i0249": {
+  "course": "ee364_em",
+  "question_id": "t09q2",
+  "chosen": "A",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0250": {
+  "course": "ee364_em",
+  "question_id": "t09q2",
+  "chosen": "C",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0251": {
+  "course": "ee364_em",
+  "question_id": "t09q2",
+  "chosen": "D",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0252": {
+  "course": "ocw_history",
+  "question_id": "t06q2",
+  "chosen": "B",
+  "batch": 2,
+  "calibration": "plain"
+ },
+ "i0253": {
+  "course": "ocw_psych",
+  "question_id": "t10q1",
+  "chosen": "D",
+  "batch": 3,
+  "calibration": "confusion"
+ },
+ "i0254": {
+  "course": "ocw_history",
+  "question_id": "t04q3",
+  "chosen": "A",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0255": {
+  "course": "ocw_history",
+  "question_id": "t04q3",
+  "chosen": "C",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0256": {
+  "course": "ocw_history",
+  "question_id": "t04q3",
+  "chosen": "D",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0257": {
+  "course": "ee310_digital",
+  "question_id": "t06q2",
+  "chosen": "B",
+  "batch": 2,
+  "calibration": "plain"
+ },
+ "i0258": {
+  "course": "ocw_psych",
+  "question_id": "t05q1",
+  "chosen": "A",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0259": {
+  "course": "ocw_psych",
+  "question_id": "t05q1",
+  "chosen": "C",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0260": {
+  "course": "ocw_psych",
+  "question_id": "t05q1",
+  "chosen": "D",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0261": {
+  "course": "ocw_music",
+  "question_id": "t02q3",
+  "chosen": "A",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0262": {
+  "course": "ocw_music",
+  "question_id": "t02q3",
+  "chosen": "B",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0263": {
+  "course": "ocw_music",
+  "question_id": "t02q3",
+  "chosen": "C",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0264": {
+  "course": "ee364_em",
+  "question_id": "t11q2",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": "confusion"
+ },
+ "i0265": {
+  "course": "ee406_power",
+  "question_id": "t11q1",
+  "chosen": "A",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0266": {
+  "course": "ee406_power",
+  "question_id": "t11q1",
+  "chosen": "B",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0267": {
+  "course": "ee406_power",
+  "question_id": "t11q1",
+  "chosen": "C",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0268": {
+  "course": "ocw_ling",
+  "question_id": "t08q2",
+  "chosen": "A",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0269": {
+  "course": "ocw_ling",
+  "question_id": "t08q2",
+  "chosen": "C",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0270": {
+  "course": "ocw_ling",
+  "question_id": "t08q2",
+  "chosen": "D",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0271": {
+  "course": "ocw_econ",
+  "question_id": "t04q3",
+  "chosen": "A",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0272": {
+  "course": "ocw_econ",
+  "question_id": "t04q3",
+  "chosen": "B",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0273": {
+  "course": "ocw_econ",
+  "question_id": "t04q3",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0274": {
+  "course": "ocw_history",
+  "question_id": "t06q3",
+  "chosen": "A",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0275": {
+  "course": "ocw_history",
+  "question_id": "t06q3",
+  "chosen": "B",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0276": {
+  "course": "ocw_history",
+  "question_id": "t06q3",
+  "chosen": "C",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0277": {
+  "course": "ocw_ling",
+  "question_id": "t03q3",
+  "chosen": "A",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0278": {
+  "course": "ocw_ling",
+  "question_id": "t03q3",
+  "chosen": "B",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0279": {
+  "course": "ocw_ling",
+  "question_id": "t03q3",
+  "chosen": "D",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0280": {
+  "course": "ocw_psych",
+  "question_id": "t02q2",
+  "chosen": "A",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0281": {
+  "course": "ocw_psych",
+  "question_id": "t02q2",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0282": {
+  "course": "ocw_psych",
+  "question_id": "t02q2",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0283": {
+  "course": "ee310_digital",
+  "question_id": "t04q1",
+  "chosen": "B",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0284": {
+  "course": "ee310_digital",
+  "question_id": "t04q1",
+  "chosen": "C",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0285": {
+  "course": "ee310_digital",
+  "question_id": "t04q1",
+  "chosen": "D",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0286": {
+  "course": "ocw_chem",
+  "question_id": "t03q1",
+  "chosen": "B",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0287": {
+  "course": "ocw_chem",
+  "question_id": "t03q1",
+  "chosen": "C",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0288": {
+  "course": "ocw_chem",
+  "question_id": "t03q1",
+  "chosen": "D",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0289": {
+  "course": "ee310_digital",
+  "question_id": "t06q3",
+  "chosen": "A",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0290": {
+  "course": "ee310_digital",
+  "question_id": "t06q3",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0291": {
+  "course": "ee310_digital",
+  "question_id": "t06q3",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0292": {
+  "course": "ocw_stats",
+  "question_id": "t06q1",
+  "chosen": "D",
+  "batch": 3,
+  "calibration": "confusion"
+ },
+ "i0293": {
+  "course": "ee364_em",
+  "question_id": "t12q1",
+  "chosen": "D",
+  "batch": 1,
+  "calibration": "confusion"
+ },
+ "i0294": {
+  "course": "ocw_geo",
+  "question_id": "t05q1",
+  "chosen": "A",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0295": {
+  "course": "ocw_geo",
+  "question_id": "t05q1",
+  "chosen": "B",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0296": {
+  "course": "ocw_geo",
+  "question_id": "t05q1",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0297": {
+  "course": "ocw_history",
+  "question_id": "t07q3",
+  "chosen": "B",
+  "batch": 3,
+  "calibration": "confusion"
+ },
+ "i0298": {
+  "course": "ee380_microelectronics",
+  "question_id": "t04q1",
+  "chosen": "C",
+  "batch": 1,
+  "calibration": "confusion"
+ },
+ "i0299": {
+  "course": "ocw_chem",
+  "question_id": "t03q3",
+  "chosen": "A",
+  "batch": 2,
+  "calibration": "confusion"
+ },
+ "i0300": {
+  "course": "ee364_em",
+  "question_id": "t14q3",
+  "chosen": "B",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0301": {
+  "course": "ee364_em",
+  "question_id": "t14q3",
+  "chosen": "C",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0302": {
+  "course": "ee364_em",
+  "question_id": "t14q3",
+  "chosen": "D",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0303": {
+  "course": "ee380_microelectronics",
+  "question_id": "t05q3",
+  "chosen": "A",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0304": {
+  "course": "ee380_microelectronics",
+  "question_id": "t05q3",
+  "chosen": "C",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0305": {
+  "course": "ee380_microelectronics",
+  "question_id": "t05q3",
+  "chosen": "D",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0306": {
+  "course": "ocw_chem",
+  "question_id": "t06q1",
+  "chosen": "A",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0307": {
+  "course": "ocw_chem",
+  "question_id": "t06q1",
+  "chosen": "B",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0308": {
+  "course": "ocw_chem",
+  "question_id": "t06q1",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0309": {
+  "course": "ocw_econ",
+  "question_id": "t06q2",
+  "chosen": "B",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0310": {
+  "course": "ocw_econ",
+  "question_id": "t06q2",
+  "chosen": "C",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0311": {
+  "course": "ocw_econ",
+  "question_id": "t06q2",
+  "chosen": "D",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0312": {
+  "course": "ee348_signals",
+  "question_id": "t02q3",
+  "chosen": "B",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0313": {
+  "course": "ee348_signals",
+  "question_id": "t02q3",
+  "chosen": "C",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0314": {
+  "course": "ee348_signals",
+  "question_id": "t02q3",
+  "chosen": "D",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0315": {
+  "course": "ee380_microelectronics",
+  "question_id": "t09q3",
+  "chosen": "A",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0316": {
+  "course": "ee380_microelectronics",
+  "question_id": "t09q3",
+  "chosen": "B",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0317": {
+  "course": "ee380_microelectronics",
+  "question_id": "t09q3",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0318": {
+  "course": "ocw_stats",
+  "question_id": "t09q1",
+  "chosen": "D",
+  "batch": 3,
+  "calibration": "plain"
+ },
+ "i0319": {
+  "course": "ocw_music",
+  "question_id": "t07q3",
+  "chosen": "A",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0320": {
+  "course": "ocw_music",
+  "question_id": "t07q3",
+  "chosen": "B",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0321": {
+  "course": "ocw_music",
+  "question_id": "t07q3",
+  "chosen": "D",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0322": {
+  "course": "ee348_signals",
+  "question_id": "t08q1",
+  "chosen": "B",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0323": {
+  "course": "ee348_signals",
+  "question_id": "t08q1",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0324": {
+  "course": "ee348_signals",
+  "question_id": "t08q1",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0325": {
+  "course": "ee380_microelectronics",
+  "question_id": "t02q1",
+  "chosen": "A",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0326": {
+  "course": "ee380_microelectronics",
+  "question_id": "t02q1",
+  "chosen": "B",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0327": {
+  "course": "ee380_microelectronics",
+  "question_id": "t02q1",
+  "chosen": "D",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0328": {
+  "course": "ee406_power",
+  "question_id": "t10q2",
+  "chosen": "A",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0329": {
+  "course": "ee406_power",
+  "question_id": "t10q2",
+  "chosen": "C",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0330": {
+  "course": "ee406_power",
+  "question_id": "t10q2",
+  "chosen": "D",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0331": {
+  "course": "ee364_em",
+  "question_id": "t10q3",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": "plain"
+ },
+ "i0332": {
+  "course": "ee310_digital",
+  "question_id": "t07q1",
+  "chosen": "A",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0333": {
+  "course": "ee310_digital",
+  "question_id": "t07q1",
+  "chosen": "B",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0334": {
+  "course": "ee310_digital",
+  "question_id": "t07q1",
+  "chosen": "D",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0335": {
+  "course": "ocw_ling",
+  "question_id": "t10q1",
+  "chosen": "A",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0336": {
+  "course": "ocw_ling",
+  "question_id": "t10q1",
+  "chosen": "B",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0337": {
+  "course": "ocw_ling",
+  "question_id": "t10q1",
+  "chosen": "C",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0338": {
+  "course": "ocw_geo",
+  "question_id": "t08q3",
+  "chosen": "B",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0339": {
+  "course": "ocw_geo",
+  "question_id": "t08q3",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0340": {
+  "course": "ocw_geo",
+  "question_id": "t08q3",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0341": {
+  "course": "ee348_signals",
+  "question_id": "t02q1",
+  "chosen": "A",
+  "batch": 3,
+  "calibration": "confusion"
+ },
+ "i0342": {
+  "course": "ee310_digital",
+  "question_id": "t07q3",
+  "chosen": "A",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0343": {
+  "course": "ee310_digital",
+  "question_id": "t07q3",
+  "chosen": "C",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0344": {
+  "course": "ee310_digital",
+  "question_id": "t07q3",
+  "chosen": "D",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0345": {
+  "course": "ee348_signals",
+  "question_id": "t04q1",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": "plain"
+ },
+ "i0346": {
+  "course": "ocw_history",
+  "question_id": "t04q2",
+  "chosen": "A",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0347": {
+  "course": "ocw_history",
+  "question_id": "t04q2",
+  "chosen": "C",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0348": {
+  "course": "ocw_history",
+  "question_id": "t04q2",
+  "chosen": "D",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0349": {
+  "course": "ee380_microelectronics",
+  "question_id": "t07q3",
+  "chosen": "A",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0350": {
+  "course": "ee380_microelectronics",
+  "question_id": "t07q3",
+  "chosen": "B",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0351": {
+  "course": "ee380_microelectronics",
+  "question_id": "t07q3",
+  "chosen": "C",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0352": {
+  "course": "ocw_psych",
+  "question_id": "t06q2",
+  "chosen": "A",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0353": {
+  "course": "ocw_psych",
+  "question_id": "t06q2",
+  "chosen": "B",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0354": {
+  "course": "ocw_psych",
+  "question_id": "t06q2",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0355": {
+  "course": "ee364_em",
+  "question_id": "t10q1",
+  "chosen": "B",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0356": {
+  "course": "ee364_em",
+  "question_id": "t10q1",
+  "chosen": "C",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0357": {
+  "course": "ee364_em",
+  "question_id": "t10q1",
+  "chosen": "D",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0358": {
+  "course": "ee310_digital",
+  "question_id": "t08q2",
+  "chosen": "B",
+  "batch": 1,
+  "calibration": "confusion"
+ },
+ "i0359": {
+  "course": "ocw_stats",
+  "question_id": "t10q2",
+  "chosen": "A",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0360": {
+  "course": "ocw_stats",
+  "question_id": "t10q2",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0361": {
+  "course": "ocw_stats",
+  "question_id": "t10q2",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0362": {
+  "course": "ocw_ling",
+  "question_id": "t01q2",
+  "chosen": "C",
+  "batch": 3,
+  "calibration": "confusion"
+ },
+ "i0363": {
+  "course": "ocw_econ",
+  "question_id": "t01q2",
+  "chosen": "A",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0364": {
+  "course": "ocw_econ",
+  "question_id": "t01q2",
+  "chosen": "B",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0365": {
+  "course": "ocw_econ",
+  "question_id": "t01q2",
+  "chosen": "D",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0366": {
+  "course": "ee310_digital",
+  "question_id": "t02q2",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": "confusion"
+ },
+ "i0367": {
+  "course": "ocw_chem",
+  "question_id": "t05q1",
+  "chosen": "A",
+  "batch": 3,
+  "calibration": "plain"
+ },
+ "i0368": {
+  "course": "ocw_psych",
+  "question_id": "t08q1",
+  "chosen": "C",
+  "batch": 1,
+  "calibration": "confusion"
+ },
+ "i0369": {
+  "course": "ee364_em",
+  "question_id": "t07q1",
+  "chosen": "A",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0370": {
+  "course": "ee364_em",
+  "question_id": "t07q1",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0371": {
+  "course": "ee364_em",
+  "question_id": "t07q1",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0372": {
+  "course": "ocw_chem",
+  "question_id": "t01q2",
+  "chosen": "A",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0373": {
+  "course": "ocw_chem",
+  "question_id": "t01q2",
+  "chosen": "B",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0374": {
+  "course": "ocw_chem",
+  "question_id": "t01q2",
+  "chosen": "D",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0375": {
+  "course": "ee406_power",
+  "question_id": "t12q3",
+  "chosen": "B",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0376": {
+  "course": "ee406_power",
+  "question_id": "t12q3",
+  "chosen": "C",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0377": {
+  "course": "ee406_power",
+  "question_id": "t12q3",
+  "chosen": "D",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0378": {
+  "course": "ocw_ling",
+  "question_id": "t04q2",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": "plain"
+ },
+ "i0379": {
+  "course": "ocw_psych",
+  "question_id": "t09q3",
+  "chosen": "D",
+  "batch": 3,
+  "calibration": "plain"
+ },
+ "i0380": {
+  "course": "ee310_digital",
+  "question_id": "t08q3",
+  "chosen": "A",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0381": {
+  "course": "ee310_digital",
+  "question_id": "t08q3",
+  "chosen": "B",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0382": {
+  "course": "ee310_digital",
+  "question_id": "t08q3",
+  "chosen": "C",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0383": {
+  "course": "ocw_chem",
+  "question_id": "t02q2",
+  "chosen": "A",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0384": {
+  "course": "ocw_chem",
+  "question_id": "t02q2",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0385": {
+  "course": "ocw_chem",
+  "question_id": "t02q2",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0386": {
+  "course": "ocw_stats",
+  "question_id": "t02q1",
+  "chosen": "A",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0387": {
+  "course": "ocw_stats",
+  "question_id": "t02q1",
+  "chosen": "B",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0388": {
+  "course": "ocw_stats",
+  "question_id": "t02q1",
+  "chosen": "C",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0389": {
+  "course": "ocw_econ",
+  "question_id": "t04q2",
+  "chosen": "A",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0390": {
+  "course": "ocw_econ",
+  "question_id": "t04q2",
+  "chosen": "C",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0391": {
+  "course": "ocw_econ",
+  "question_id": "t04q2",
+  "chosen": "D",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0392": {
+  "course": "ee348_signals",
+  "question_id": "t06q1",
+  "chosen": "A",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0393": {
+  "course": "ee348_signals",
+  "question_id": "t06q1",
+  "chosen": "C",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0394": {
+  "course": "ee348_signals",
+  "question_id": "t06q1",
+  "chosen": "D",
+  "batch": 2,
+  "calibration": ""
+ },
+ "i0395": {
+  "course": "ocw_history",
+  "question_id": "t08q1",
+  "chosen": "A",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0396": {
+  "course": "ocw_history",
+  "question_id": "t08q1",
+  "chosen": "C",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0397": {
+  "course": "ocw_history",
+  "question_id": "t08q1",
+  "chosen": "D",
+  "batch": 3,
+  "calibration": ""
+ },
+ "i0398": {
+  "course": "ocw_geo",
+  "question_id": "t04q2",
+  "chosen": "A",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0399": {
+  "course": "ocw_geo",
+  "question_id": "t04q2",
+  "chosen": "B",
+  "batch": 1,
+  "calibration": ""
+ },
+ "i0400": {
+  "course": "ocw_geo",
+  "question_id": "t04q2",
+  "chosen": "D",
+  "batch": 1,
+  "calibration": ""
+ }
+}

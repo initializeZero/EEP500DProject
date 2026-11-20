@@ -70,6 +70,8 @@ class Question(_Serde):
     purpose: str = "initial"            # initial | diagnostic | reinforcement | reassessment
     flagged: bool = False               # FR-3: weak/unverified grounding → review
     flag_reason: str = ""
+    probes: str = ""                    # hypothesis this question tests: the concept the student may confuse it with
+    trap_option: str = ""               # the option a student holding that confusion would choose ("" = none)
 
 
 @dataclass
@@ -102,3 +104,9 @@ class Decision(_Serde):
     weak_topics: list[str] = field(default_factory=list)   # advisory; never written to TopicState
     model_calls: int = 0
     latency_s: float = 0.0
+    decided_by: str = ""                # hybrid: "rule" | "model" | "model (claim rejected)" | "fallback"
+    confused_with: str = ""             # hybrid: the related concept the chosen option is right for (verified)
+    evidence_chunk_ids: list[str] = field(default_factory=list)   # hybrid: where that was checked
+    prepared_question: dict | None = None     # a follow-up question the policy already wrote (saves a generation call)
+    prepared_explanation: dict | None = None  # an explanation the policy already wrote (pure-LLM tutor)
+    cache_hit: bool = False                   # hybrid: the judgement came from the (question, option) cache

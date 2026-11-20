@@ -10,7 +10,7 @@ from coursepilot.llm import ScriptedLLM  # noqa: E402
 from coursepilot.models import MaterialChunk  # noqa: E402
 from coursepilot.retrieval import RetrievalIndex  # noqa: E402
 
-FIXTURE = Path(__file__).resolve().parent.parent / "eval" / "fixture_course.json"
+FIXTURE = Path(__file__).resolve().parent.parent / "eval" / "fixtures" / "fixture_course.json"
 
 
 @pytest.fixture
