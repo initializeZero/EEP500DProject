@@ -1,0 +1,611 @@
+{
+  "_note": "Real-course fixture. Lecture text is NOT stored: chunks are re-extracted from source_files. Questions are model-generated drafts until 'reviewed' is true.",
+  "source_files": [
+    {
+      "path": "test_slide_docs/ocw_history/MIT21H_009S14_Lec_2.pdf",
+      "sha256": "0f2d043ba308698f938e9289d1b4317dd197b9b6188d99c0ea34f4f1d238798d",
+      "chunks": 12
+    },
+    {
+      "path": "test_slide_docs/ocw_history/MIT21H_009S14_Lec_3.pdf",
+      "sha256": "b1b7b8039d5f65ff52113a3cd8c72102cae393684c162899a6a8fa1c94bd7f5d",
+      "chunks": 22
+    },
+    {
+      "path": "test_slide_docs/ocw_history/MIT21H_009S14_Lec_5.pdf",
+      "sha256": "4ab3d1ed9774e361516c1344e01d7d85409ac3f2abd417c4bae684de99724bdc",
+      "chunks": 14
+    },
+    {
+      "path": "test_slide_docs/ocw_history/MIT21H_009S14_Lec_6.pdf",
+      "sha256": "71c91cbef428356e297d7d9ce900279bbe60f08d964278090cc95223b539e1a3",
+      "chunks": 14
+    },
+    {
+      "path": "test_slide_docs/ocw_history/MIT21H_009S14_Lec_7.pdf",
+      "sha256": "4bc4f2268d06541917147279200d9dad81a0c992a7a701106886f420d92efc9f",
+      "chunks": 15
+    }
+  ],
+  "topics": {
+    "Cosmologies and world maps": [
+      "L1_p2",
+      "L1_p3",
+      "L1_p4",
+      "L1_p5",
+      "L1_p6",
+      "L1_p7",
+      "L1_p8",
+      "L1_p9",
+      "L1_p10",
+      "L1_p11"
+    ],
+    "Mongol expansion and Eurasian connections": [
+      "L2_p2",
+      "L2_p3",
+      "L2_p4",
+      "L2_p5"
+    ],
+    "Afro-Eurasian populations and empires": [
+      "L2_p6",
+      "L2_p7",
+      "L2_p8",
+      "L2_p9",
+      "L2_p10",
+      "L2_p11",
+      "L2_p12",
+      "L2_p13",
+      "L2_p14",
+      "L2_p15",
+      "L2_p16",
+      "L2_p17",
+      "L2_p18",
+      "L2_p19",
+      "L2_p20"
+    ],
+    "Iberian expansion in the Americas": [
+      "L2_p21",
+      "L3_p2",
+      "L5_p1",
+      "L5_p10",
+      "L5_p11",
+      "L5_p12",
+      "L5_p13",
+      "L5_p14"
+    ],
+    "Silver and the first global economy": [
+      "L3_p3",
+      "L3_p4",
+      "L3_p5"
+    ],
+    "Global worlds in seventeenth-century art and exploration": [
+      "L3_p6",
+      "L3_p7",
+      "L3_p8",
+      "L3_p9",
+      "L3_p10",
+      "L3_p11",
+      "L3_p12",
+      "L3_p13"
+    ],
+    "Religious reformations and Christianity in East Asia": [
+      "L4_p2",
+      "L4_p3",
+      "L4_p4",
+      "L4_p6",
+      "L4_p7",
+      "L4_p8",
+      "L4_p10",
+      "L4_p11",
+      "L4_p12",
+      "L4_p13",
+      "L5_p6",
+      "L5_p7",
+      "L5_p8",
+      "L5_p9"
+    ],
+    "Japan, China, and political-cultural exchange": [
+      "L4_p5",
+      "L4_p9",
+      "L5_p2",
+      "L5_p3",
+      "L5_p4",
+      "L5_p5"
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "t01q1",
+      "topic": "Cosmologies and world maps",
+      "prompt": "Which item is identified as the Japanese “Map of all the Countries” from the early 17th century?",
+      "options": [
+        "Earthrise",
+        "Bankoku Ezu",
+        "Figura dos corpos celestes",
+        "The Religious Cosmos from the Ma'rifetname"
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture identifies the Japanese Bankoku Ezu as the “Map of all the Countries,” dating to the early 17th century.",
+      "source_chunk_ids": [
+        "L1_p8"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t01q2",
+      "topic": "Cosmologies and world maps",
+      "prompt": "According to the lecture material, what format was the Japanese Bankoku Ezu presented in?",
+      "options": [
+        "A painted royal portrait",
+        "A set of folding screens",
+        "A printed city atlas",
+        "A bound astronomical textbook"
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture identifies the Japanese Bankoku Ezu as an early-17th-century map presented on folding screens.",
+      "source_chunk_ids": [
+        "L1_p8"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t01q3",
+      "topic": "Cosmologies and world maps",
+      "prompt": "According to the lecture material, what kind of maps does the Chinese map from 1790 begin a scroll devoted to?",
+      "options": [
+        "Religious cosmologies",
+        "Maps of European cities",
+        "Maps of the celestial bodies",
+        "Coastal maps"
+      ],
+      "correct_option": "D",
+      "explanation": "The lecture identifies the 1790 Chinese map as appearing at the beginning of a scroll devoted to coastal maps.",
+      "source_chunk_ids": [
+        "L1_p7"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q1",
+      "topic": "Mongol expansion and Eurasian connections",
+      "prompt": "Around what year did the Mongol conquests reach their height?",
+      "options": [
+        "1200 CE",
+        "1066 CE",
+        "1450 CE",
+        "1260 CE"
+      ],
+      "correct_option": "D",
+      "explanation": "The lecture identifies the height of the Mongol conquests as approximately 1260 CE.",
+      "source_chunk_ids": [
+        "L2_p3"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q2",
+      "topic": "Mongol expansion and Eurasian connections",
+      "prompt": "Which European religious leader sent an embassy to Güyük Khan in 1246?",
+      "options": [
+        "King Louis IX of France",
+        "Pope Innocent IV",
+        "Emperor Frederick II",
+        "Pope Urban II"
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture material identifies Pope Innocent IV as the sender of an embassy to Güyük Khan in 1246, illustrating diplomatic connections across Eurasia.",
+      "source_chunk_ids": [
+        "L2_p4"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q3",
+      "topic": "Mongol expansion and Eurasian connections",
+      "prompt": "In which century did the major Mongol expansion described in the lecture take place?",
+      "options": [
+        "The 15th century",
+        "The 12th century",
+        "The 10th century",
+        "The 13th century"
+      ],
+      "correct_option": "D",
+      "explanation": "The lecture dates Mongolian expansion to the 1200s, which is the 13th century.",
+      "source_chunk_ids": [
+        "L2_p2",
+        "L2_p3"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q1",
+      "topic": "Afro-Eurasian populations and empires",
+      "prompt": "Who was Mansa Musa I?",
+      "options": [
+        "A. A ruler of the Malian Empire",
+        "C. A Mughal emperor who held interfaith assemblies",
+        "B. An Ottoman sultan during sixteenth-century expansion",
+        "D. A Ming emperor who ruled from 1402 to 1424"
+      ],
+      "correct_option": "A",
+      "explanation": "Mansa Musa I was the ruler of the Malian Empire from approximately 1312 to 1337. The lecture identifies him in connection with Islam and Christianity in Africa before 1500.",
+      "source_chunk_ids": [
+        "L2_p8"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q2",
+      "topic": "Afro-Eurasian populations and empires",
+      "prompt": "Which Ottoman ruler is identified as the conqueror of Constantinople?",
+      "options": [
+        "Akbar",
+        "Mehmet II",
+        "Shah Abbas",
+        "Mansa Musa I"
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture identifies Mehmet II, who ruled from 1451 to 1481, as the conqueror of Constantinople.",
+      "source_chunk_ids": [
+        "L2_p12"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q3",
+      "topic": "Afro-Eurasian populations and empires",
+      "prompt": "Who was the Yongle Emperor?",
+      "options": [
+        "The first ruler of the Ottoman Empire",
+        "The Holy Roman Emperor from 1519 to 1556",
+        "A ruler of the Malian Empire",
+        "The third ruler of the Ming dynasty"
+      ],
+      "correct_option": "D",
+      "explanation": "The lecture identifies the Yongle Emperor as the third Ming ruler, who reigned from 1402 to 1424.",
+      "source_chunk_ids": [
+        "L2_p18"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q1",
+      "topic": "Iberian expansion in the Americas",
+      "prompt": "Who met Moctezuma II on November 8, 1519, according to the lecture material?",
+      "options": [
+        "Hernán Cortés and La Malinche",
+        "John Smith and Pocahontas",
+        "Christopher Columbus and Queen Isabella",
+        "Francisco Pizarro and Atahualpa"
+      ],
+      "correct_option": "A",
+      "explanation": "The lecture identifies the meeting as one between Cortés, accompanied by La Malinche, and Moctezuma II on November 8, 1519.",
+      "source_chunk_ids": [
+        "L5_p1"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q2",
+      "topic": "Iberian expansion in the Americas",
+      "prompt": "Which city is identified in the lecture material as the site of a major capture during Iberian expansion in the Americas?",
+      "options": [
+        "Havana",
+        "Tenochtitlan",
+        "Cartagena",
+        "Cuzco"
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture material includes a section titled “The Capture of Tenochtitlan,” identifying Tenochtitlan as the captured city.",
+      "source_chunk_ids": [
+        "L5_p10"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q3",
+      "topic": "Iberian expansion in the Americas",
+      "prompt": "The lecture characterizes Iberian contact and conflict in the Americas as taking place primarily during which century?",
+      "options": [
+        "The 18th century",
+        "The 16th century",
+        "The 15th century",
+        "The 14th century"
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture is titled “Contact and Conflict in the Americas, 16th Century,” identifying the 16th century as the period emphasized.",
+      "source_chunk_ids": [
+        "L5_p1"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q1",
+      "topic": "Silver and the first global economy",
+      "prompt": "Which precious metal was drawn into China and helped drive global trade from about 1540 to 1640?",
+      "options": [
+        "Silver",
+        "Copper",
+        "Platinum",
+        "Gold"
+      ],
+      "correct_option": "A",
+      "explanation": "Silver was drawn inevitably to China and was a major Chinese import from Japan and Potosí, helping drive China-based global trade.",
+      "source_chunk_ids": [
+        "L3_p4"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q2",
+      "topic": "Silver and the first global economy",
+      "prompt": "Which major exports from China helped connect its economy to global trade during the silver-driven trade era?",
+      "options": [
+        "Gold, wheat, and horses",
+        "Silk, porcelain, and tea",
+        "Spices, cotton, and tobacco",
+        "Mercury, timber, and cattle"
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture identifies silk, porcelain, and tea as major Chinese exports during the China-based, silver-driven global trade of 1540–1640.",
+      "source_chunk_ids": [
+        "L3_p4"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q3",
+      "topic": "Silver and the first global economy",
+      "prompt": "What was Potosí best known for during the silver-driven global trade of the sixteenth and seventeenth centuries?",
+      "options": [
+        "Being a major silver-producing center in Bolivia",
+        "Producing mercury for Japan’s economy",
+        "Becoming Spain’s largest shipbuilding port",
+        "Serving as China’s main producer of porcelain"
+      ],
+      "correct_option": "A",
+      "explanation": "Potosí in Bolivia was a major source of silver imported into China and had a population of about 160,000 around 1600.",
+      "source_chunk_ids": [
+        "L3_p4"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q1",
+      "topic": "Global worlds in seventeenth-century art and exploration",
+      "prompt": "Which work is associated with Samuel Champlain’s exploration and mapping of “New France”?",
+      "options": [
+        "Officer and Laughing Girl",
+        "The Procuress",
+        "Carte géographique de la nouvelle France (1612)",
+        "View of Delft"
+      ],
+      "correct_option": "C",
+      "explanation": "Samuel Champlain created the Carte géographique de la nouvelle France in 1612. The other works are paintings by Jan Vermeer.",
+      "source_chunk_ids": [
+        "L3_p11",
+        "L3_p6",
+        "L3_p7",
+        "L3_p8"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q2",
+      "topic": "Global worlds in seventeenth-century art and exploration",
+      "prompt": "What subject is shown in the images from Samuel Champlain’s 1612 *Carte géographique de la nouvelle France*?",
+      "options": [
+        "Scenes from Vermeer’s domestic interiors",
+        "The construction of seventeenth-century ships",
+        "Dutch merchants in Amsterdam",
+        "Peoples and plants of “New France”"
+      ],
+      "correct_option": "D",
+      "explanation": "The lecture identifies the images as depicting the peoples and plants of “New France” from Champlain’s 1612 map.",
+      "source_chunk_ids": [
+        "L3_p12"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q3",
+      "topic": "Global worlds in seventeenth-century art and exploration",
+      "prompt": "Who painted *View of Delft* (ca. 1659–60)?",
+      "options": [
+        "Rembrandt van Rijn",
+        "Samuel Champlain",
+        "Timothy Brook",
+        "Jan Vermeer"
+      ],
+      "correct_option": "D",
+      "explanation": "The lecture identifies *View of Delft* (ca. 1659–60) as a work by Jan Vermeer.",
+      "source_chunk_ids": [
+        "L3_p6"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q1",
+      "topic": "Religious reformations and Christianity in East Asia",
+      "prompt": "Which Jesuit missionary is associated with the Jesuits in Macao in 1582?",
+      "options": [
+        "Martin Luther",
+        "Desiderius Erasmus",
+        "Albrecht Dürer",
+        "Matteo Ricci"
+      ],
+      "correct_option": "D",
+      "explanation": "The lecture identifies Matteo Ricci in connection with the Jesuits in Macao in 1582. The other figures are associated with sixteenth-century European religious or artistic history.",
+      "source_chunk_ids": [
+        "L4_p7"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q2",
+      "topic": "Religious reformations and Christianity in East Asia",
+      "prompt": "In what year did the Jesuits arrive in Japan, according to the lecture material?",
+      "options": [
+        "1597",
+        "1543",
+        "1628",
+        "1550"
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture identifies 1543 as the year the Jesuits arrived in Japan. The other dates refer to different events or periods in the history of Christianity in Japan.",
+      "source_chunk_ids": [
+        "L4_p6"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q3",
+      "topic": "Religious reformations and Christianity in East Asia",
+      "prompt": "What significant event involving Christians took place in Nagasaki in 1597?",
+      "options": [
+        "The crucifixion of 26 Christian martyrs",
+        "The arrival of the first Jesuits in Japan",
+        "The Shimabara Rebellion",
+        "The publication of Kirishitan Monogatori"
+      ],
+      "correct_option": "A",
+      "explanation": "The lecture identifies 1597 as the year of the 26 Christian martyrs in Nagasaki, whose crucifixion was later depicted in a 1628 drawing.",
+      "source_chunk_ids": [
+        "L4_p10"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q1",
+      "topic": "Japan, China, and political-cultural exchange",
+      "prompt": "Under which political regime was Japan unified, according to the lecture?",
+      "options": [
+        "The Jesuit mission",
+        "The Tokugawa Shogunate",
+        "The Tang Dynasty",
+        "The Ming Dynasty"
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture identifies the unification of Japan with the Tokugawa Shogunate. The Ming Dynasty refers to China, while the Jesuit mission and Tang Dynasty are not identified as the regime responsible for Japan’s unification.",
+      "source_chunk_ids": [
+        "L4_p9",
+        "L5_p5"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q2",
+      "topic": "Japan, China, and political-cultural exchange",
+      "prompt": "What was a notable feature of Matteo Ricci’s world map produced for a Chinese audience in the early 1600s?",
+      "options": [
+        "It depicted only Japan",
+        "It was created during the Tokugawa unification of Japan",
+        "It contained an engraving of Confucius",
+        "It used Chinese labels"
+      ],
+      "correct_option": "D",
+      "explanation": "The lecture identifies a 1602 world map by Ricci with Chinese labels, showing cultural exchange between European and Chinese traditions.",
+      "source_chunk_ids": [
+        "L5_p2",
+        "L5_p3"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q3",
+      "topic": "Japan, China, and political-cultural exchange",
+      "prompt": "Which leader is associated with the unification of Japan under the Tokugawa Shogunate?",
+      "options": [
+        "Tokugawa Ieyasu",
+        "Matteo Ricci",
+        "Xu Guangxi",
+        "Confucius"
+      ],
+      "correct_option": "A",
+      "explanation": "Tokugawa Ieyasu is identified in the lecture as a central figure in Japan’s unification under the Tokugawa Shogunate.",
+      "source_chunk_ids": [
+        "L5_p5"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    }
+  ],
+  "build": {
+    "model": "gpt-5.6-luna",
+    "level": "basic",
+    "calls": 25,
+    "seconds": 71.3,
+    "date": "2026-11-19"
+  }
+}

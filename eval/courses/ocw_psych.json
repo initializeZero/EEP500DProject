@@ -1,0 +1,898 @@
+{
+  "_note": "Real-course fixture. Lecture text is NOT stored: chunks are re-extracted from source_files. Questions are model-generated drafts until 'reviewed' is true.",
+  "source_files": [
+    {
+      "path": "test_slide_docs/ocw_psych/MIT9_00SCF11_lec01.pdf",
+      "sha256": "a4e7b7fb1710620fbedd6d4e3df9a3c8c0ec75db4518458bfd287d3336ed7e3e",
+      "chunks": 43
+    },
+    {
+      "path": "test_slide_docs/ocw_psych/MIT9_00SCF11_lec03_brain1.pdf",
+      "sha256": "55afe89ceb3131baf3d8d5b0aebd64322bb340579bb2937da4da238727705bd9",
+      "chunks": 54
+    },
+    {
+      "path": "test_slide_docs/ocw_psych/MIT9_00SCF11_lec05_vis1.pdf",
+      "sha256": "dd0f9f0a080e3bf88eb5fa6f0b37a28bc9c57a8cefb9c6a1f9a57b1577b709c4",
+      "chunks": 60
+    },
+    {
+      "path": "test_slide_docs/ocw_psych/MIT9_00SCF11_lec07_attn.pdf",
+      "sha256": "07255284368ef79357565d045881ac2b836001c517d735e29ee84ef8783d2bc4",
+      "chunks": 36
+    },
+    {
+      "path": "test_slide_docs/ocw_psych/MIT9_00SCF11_lec09_learning.pdf",
+      "sha256": "46eddb2229a501933b93acc8653ce74e8fcfe79155f929b6eac6b28ae93bd32d",
+      "chunks": 51
+    }
+  ],
+  "topics": {
+    "Psychology and mental-world construction": [
+      "L1_p2",
+      "L1_p3",
+      "L1_p5",
+      "L1_p6",
+      "L1_p7",
+      "L1_p25",
+      "L1_p28",
+      "L1_p34",
+      "L1_p53"
+    ],
+    "Perception, memory, and cognitive biases": [
+      "L1_p12",
+      "L1_p13",
+      "L1_p14",
+      "L1_p15",
+      "L1_p16",
+      "L1_p17",
+      "L1_p18",
+      "L1_p19",
+      "L1_p20",
+      "L1_p21",
+      "L1_p23",
+      "L1_p24",
+      "L1_p26",
+      "L1_p27",
+      "L1_p29",
+      "L1_p30",
+      "L1_p31",
+      "L1_p32",
+      "L1_p33",
+      "L1_p35",
+      "L1_p40",
+      "L1_p43",
+      "L1_p44",
+      "L1_p45",
+      "L1_p46",
+      "L1_p47",
+      "L1_p48",
+      "L1_p49",
+      "L1_p50",
+      "L1_p51",
+      "L1_p52"
+    ],
+    "Brain structure and neural computation": [
+      "L2_p2",
+      "L2_p3",
+      "L2_p4",
+      "L2_p5",
+      "L2_p6",
+      "L2_p7",
+      "L2_p8",
+      "L2_p9",
+      "L2_p10",
+      "L2_p12",
+      "L2_p13",
+      "L2_p14",
+      "L2_p15",
+      "L2_p16",
+      "L2_p17",
+      "L2_p18",
+      "L2_p19",
+      "L2_p21",
+      "L2_p22"
+    ],
+    "Localization of brain function": [
+      "L2_p23",
+      "L2_p24",
+      "L2_p25",
+      "L2_p26",
+      "L2_p27",
+      "L2_p28",
+      "L2_p29",
+      "L2_p30",
+      "L2_p31",
+      "L2_p32",
+      "L2_p33",
+      "L2_p34",
+      "L2_p35",
+      "L2_p36"
+    ],
+    "Language lateralization and split-brain research": [
+      "L2_p37",
+      "L2_p38",
+      "L2_p39",
+      "L2_p40",
+      "L2_p41",
+      "L2_p42",
+      "L2_p43",
+      "L2_p44",
+      "L2_p45",
+      "L2_p46",
+      "L2_p47",
+      "L2_p48",
+      "L2_p49",
+      "L2_p50",
+      "L2_p51",
+      "L2_p53",
+      "L2_p54",
+      "L2_p55",
+      "L2_p56"
+    ],
+    "Visual perception and perceptual organization": [
+      "L3_p2",
+      "L3_p3",
+      "L3_p4",
+      "L3_p5",
+      "L3_p6",
+      "L3_p7",
+      "L3_p8",
+      "L3_p9",
+      "L3_p10",
+      "L3_p12",
+      "L3_p13",
+      "L3_p14",
+      "L3_p15",
+      "L3_p16",
+      "L3_p17",
+      "L3_p18",
+      "L3_p19",
+      "L3_p20",
+      "L3_p21",
+      "L3_p22",
+      "L3_p23",
+      "L3_p24",
+      "L3_p25",
+      "L3_p26",
+      "L3_p27",
+      "L3_p28",
+      "L3_p29",
+      "L3_p30",
+      "L3_p31",
+      "L3_p33"
+    ],
+    "Neural organization of vision": [
+      "L3_p11",
+      "L3_p34",
+      "L3_p35",
+      "L3_p36",
+      "L3_p37",
+      "L3_p38",
+      "L3_p39",
+      "L3_p40",
+      "L3_p41",
+      "L3_p42",
+      "L3_p43",
+      "L3_p44",
+      "L3_p45",
+      "L3_p46",
+      "L3_p47",
+      "L3_p48",
+      "L3_p49",
+      "L3_p50",
+      "L3_p51",
+      "L3_p52",
+      "L3_p53",
+      "L3_p54",
+      "L3_p55",
+      "L3_p56",
+      "L3_p57",
+      "L3_p58",
+      "L3_p59",
+      "L3_p60"
+    ],
+    "Attention and consciousness": [
+      "L4_p2",
+      "L4_p3",
+      "L4_p4",
+      "L4_p5",
+      "L4_p6",
+      "L4_p7",
+      "L4_p8",
+      "L4_p9",
+      "L4_p10",
+      "L4_p11",
+      "L4_p13",
+      "L4_p14",
+      "L4_p15",
+      "L4_p16",
+      "L4_p17",
+      "L4_p18",
+      "L4_p19",
+      "L4_p20",
+      "L4_p21",
+      "L4_p22",
+      "L4_p23",
+      "L4_p24",
+      "L4_p25",
+      "L4_p26",
+      "L4_p27",
+      "L4_p28",
+      "L4_p29",
+      "L4_p30",
+      "L4_p31",
+      "L4_p32",
+      "L4_p33",
+      "L4_p34",
+      "L4_p35",
+      "L4_p36"
+    ],
+    "Classical conditioning": [
+      "L5_p3",
+      "L5_p4",
+      "L5_p5",
+      "L5_p6",
+      "L5_p7",
+      "L5_p8",
+      "L5_p9",
+      "L5_p10",
+      "L5_p11",
+      "L5_p13",
+      "L5_p15",
+      "L5_p16",
+      "L5_p17",
+      "L5_p18",
+      "L5_p19",
+      "L5_p20",
+      "L5_p21",
+      "L5_p22",
+      "L5_p24"
+    ],
+    "Operant conditioning and limits of learning": [
+      "L5_p25",
+      "L5_p26",
+      "L5_p27",
+      "L5_p28",
+      "L5_p29",
+      "L5_p30",
+      "L5_p31",
+      "L5_p32",
+      "L5_p33",
+      "L5_p34",
+      "L5_p35",
+      "L5_p36",
+      "L5_p37",
+      "L5_p38",
+      "L5_p39",
+      "L5_p40",
+      "L5_p41",
+      "L5_p42",
+      "L5_p43",
+      "L5_p44",
+      "L5_p45",
+      "L5_p46",
+      "L5_p47",
+      "L5_p48",
+      "L5_p49",
+      "L5_p50",
+      "L5_p51",
+      "L5_p52",
+      "L5_p53"
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "t01q1",
+      "topic": "Psychology and mental-world construction",
+      "prompt": "What is a central objective of psychology according to the lecture?",
+      "options": [
+        "The measurement of weather and environmental change",
+        "The classification of all physical illnesses",
+        "The study of only brain anatomy",
+        "The scientific study of human nature, mind, and behavior"
+      ],
+      "correct_option": "D",
+      "explanation": "The lecture defines psychology as the scientific study of human nature, mind, and behavior. It also emphasizes how minds construct our worlds through processes such as perception, cognition, learning, and memory.",
+      "source_chunk_ids": [
+        "L1_p2",
+        "L1_p6",
+        "L1_p34"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t01q2",
+      "topic": "Psychology and mental-world construction",
+      "prompt": "Which statement best captures the idea that the mind helps construct our mental world?",
+      "options": [
+        "Our behavior is determined entirely by social interaction.",
+        "Our minds influence what we see, hear, remember, know, think, feel, and do.",
+        "Our minds only record sensory information without influencing it.",
+        "Psychology studies only the physical structure of the brain."
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture describes psychology as examining how our minds make our worlds, including perception, memory, knowledge, thought, feeling, and action.",
+      "source_chunk_ids": [
+        "L1_p53"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t01q3",
+      "topic": "Psychology and mental-world construction",
+      "prompt": "Which of the following is one aspect of human experience studied in introductory psychology according to the lecture?",
+      "options": [
+        "How we remember",
+        "How planets form",
+        "How mountains erode",
+        "How stars produce light"
+      ],
+      "correct_option": "A",
+      "explanation": "The lecture identifies what we remember as one aspect of human experience studied by psychology, along with perception, thinking, feeling, and action.",
+      "source_chunk_ids": [
+        "L1_p53"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q1",
+      "topic": "Perception, memory, and cognitive biases",
+      "prompt": "What is affective forecasting?",
+      "options": [
+        "Changing one’s beliefs to match the opinions of others",
+        "Predicting how future events will affect one’s happiness or emotional state",
+        "Focusing attention only on emotionally meaningful information",
+        "Remembering emotional reactions to events from the distant past"
+      ],
+      "correct_option": "B",
+      "explanation": "Affective forecasting involves predicting how events such as gaining tenure or winning the lottery will affect future happiness. The lecture examples show that people often overestimate how long these effects will last.",
+      "source_chunk_ids": [
+        "L1_p47"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q2",
+      "topic": "Perception, memory, and cognitive biases",
+      "prompt": "For a group of 30 people, what is the approximate probability that at least two people share the exact same birthday?",
+      "options": [
+        "50%",
+        "70%",
+        "90%",
+        "30%"
+      ],
+      "correct_option": "B",
+      "explanation": "The approximate probability is 70%, illustrating that shared birthdays become surprisingly likely even in a relatively small group.",
+      "source_chunk_ids": [
+        "L1_p43"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q3",
+      "topic": "Perception, memory, and cognitive biases",
+      "prompt": "Which phenomenon is identified in the lecture as a visual/optical illusion?",
+      "options": [
+        "Criss-Cross Effect",
+        "Affective forecasting",
+        "McGurk Effect",
+        "Birthday paradox"
+      ],
+      "correct_option": "A",
+      "explanation": "The lecture lists the Criss-Cross Effect under “Visual/Optical Illusions.” The McGurk Effect is presented separately as a demonstration, while the other options are not listed as visual illusions.",
+      "source_chunk_ids": [
+        "L1_p14",
+        "L1_p26",
+        "L1_p44"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q1",
+      "topic": "Brain structure and neural computation",
+      "prompt": "Which three structures are shown in the basic schematic of a neuron?",
+      "options": [
+        "Basal ganglia, cortex, and hippocampus",
+        "Cell body, axon, and dendrites",
+        "Cerebellum, spinal cord, and thalamus",
+        "Nucleus, ventricles, and meninges"
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture’s basic neuron schematic identifies the cell body, axon, and dendrites as the three structures shown.",
+      "source_chunk_ids": [
+        "L2_p8"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q2",
+      "topic": "Brain structure and neural computation",
+      "prompt": "What is the primary role of a neuron's axon?",
+      "options": [
+        "To connect groups of cell bodies into a nucleus",
+        "To serve as the cell body containing the nucleus",
+        "To receive input from other neurons",
+        "To transmit output from the neuron"
+      ],
+      "correct_option": "D",
+      "explanation": "The lecture identifies the axon as the neuron's output, while dendrites receive input and the soma is the cell body.",
+      "source_chunk_ids": [
+        "L2_p6"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q3",
+      "topic": "Brain structure and neural computation",
+      "prompt": "What is meant by massively parallel processing in the brain?",
+      "options": [
+        "A single neuron performs all computations needed for behavior",
+        "Only the cerebral cortex performs neural computations",
+        "Billions of neurons perform computations simultaneously across the brain",
+        "Information travels instantly between neurons"
+      ],
+      "correct_option": "C",
+      "explanation": "The brain can process information in parallel because it contains billions of neurons, each capable of computation, even though communication between individual neurons is relatively slow.",
+      "source_chunk_ids": [
+        "L2_p7"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q1",
+      "topic": "Localization of brain function",
+      "prompt": "What conclusion did Franz Gall draw from a soldier’s left frontal-lobe injury that resulted in aphasia?",
+      "options": [
+        "Language function is localized near the area below the orbit",
+        "The two cerebral hemispheres have no functional relationship",
+        "All mental functions are distributed equally throughout the body",
+        "Language function is located exclusively in the spinal cord"
+      ],
+      "correct_option": "A",
+      "explanation": "Gall interpreted the soldier’s aphasia after a left frontal-lobe wound as evidence that language was localized to a region below the orbit.",
+      "source_chunk_ids": [
+        "L2_p25"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q2",
+      "topic": "Localization of brain function",
+      "prompt": "What did the case of Phineas Gage demonstrate about brain function?",
+      "options": [
+        "Brain injury can produce major changes in personality and behavior",
+        "The brain has no role in planning or decision-making",
+        "All brain injuries cause immediate death",
+        "Personality is unaffected by damage to the brain"
+      ],
+      "correct_option": "A",
+      "explanation": "After Gage’s injury, observers reported marked changes in his personality, judgment, and behavior, indicating that brain damage can affect these functions (L2_p31, L2_p35).",
+      "source_chunk_ids": [
+        "L2_p31",
+        "L2_p35"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q3",
+      "topic": "Localization of brain function",
+      "prompt": "According to the lecture, how are the brain’s two hemispheres connected?",
+      "options": [
+        "By the pyramidal tracts",
+        "By phrenological organs",
+        "By orbital frontal cortex",
+        "By commissures"
+      ],
+      "correct_option": "D",
+      "explanation": "The lecture states that the symmetrical hemispheres are connected by commissures. The other options refer to different structures or concepts.",
+      "source_chunk_ids": [
+        "L2_p25"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q1",
+      "topic": "Language lateralization and split-brain research",
+      "prompt": "What is a typical finding in patients who have undergone a callosotomy (split-brain surgery)?",
+      "options": [
+        "Both hemispheres always become completely unaware of all sensory information",
+        "Information presented to the left visual field may be unavailable for verbal report",
+        "Speech production is usually controlled only by the right hemisphere",
+        "The corpus callosum increases communication between the hemispheres"
+      ],
+      "correct_option": "B",
+      "explanation": "In typical callosotomy results, a stimulus presented to the left visual field may be reported as unseen because speech production is usually controlled by the left hemisphere, even though the right hemisphere received the information.",
+      "source_chunk_ids": [
+        "L2_p49"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q2",
+      "topic": "Language lateralization and split-brain research",
+      "prompt": "What conclusion about language lateralization was supported by early reports of speech disorders following left-hemisphere lesions?",
+      "options": [
+        "Speech is primarily controlled by the left hemisphere",
+        "Speech is primarily controlled by the right hemisphere",
+        "Speech is controlled equally by both hemispheres",
+        "Speech does not depend on brain function"
+      ],
+      "correct_option": "A",
+      "explanation": "Early reports by Marc Dax and others linked speech disorders to left-hemisphere lesions, supporting the idea that speech is primarily controlled by the left hemisphere.",
+      "source_chunk_ids": [
+        "L2_p38"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q3",
+      "topic": "Language lateralization and split-brain research",
+      "prompt": "What is Broca’s aphasia?",
+      "options": [
+        "An inability to understand speech despite fluent speaking ability",
+        "A condition in which both hemispheres cannot communicate",
+        "An inability to speak despite intact vocal mechanisms and normal comprehension",
+        "A complete loss of vision in the right visual field"
+      ],
+      "correct_option": "C",
+      "explanation": "Broca’s aphasia is defined as an inability to speak despite intact vocal mechanisms and normal comprehension.",
+      "source_chunk_ids": [
+        "L2_p39"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q1",
+      "topic": "Visual perception and perceptual organization",
+      "prompt": "What is brightness constancy?",
+      "options": [
+        "The tendency to perceive all objects as equally bright in every setting",
+        "The tendency to perceive an object’s brightness as relatively stable despite changes in illumination",
+        "The belief that visual perception always precisely reflects the physical world",
+        "The ability to detect only differences in luminance at object edges"
+      ],
+      "correct_option": "B",
+      "explanation": "Brightness constancy is the perception of an object’s brightness as stable even when ambient illumination changes, such as between sunlight, shade, and indoor lighting.",
+      "source_chunk_ids": [
+        "L3_p18"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q2",
+      "topic": "Visual perception and perceptual organization",
+      "prompt": "According to the Gestalt view, how are percepts best understood?",
+      "options": [
+        "As exact copies of the physical world",
+        "As conscious decisions made independently of sensory input",
+        "As experiences evoked by the world but shaped by the brain’s neural structures",
+        "As random sensations unrelated to the world"
+      ],
+      "correct_option": "C",
+      "explanation": "The Gestalt view holds that perceptions are evoked by the world but are personal experiences constrained by the neural structures of the brain, rather than exact copies of nature.",
+      "source_chunk_ids": [
+        "L3_p14"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q3",
+      "topic": "Visual perception and perceptual organization",
+      "prompt": "According to the lecture, what is vision best described as?",
+      "options": [
+        "A process used only to recognize familiar objects",
+        "An interpretation of the world around us",
+        "A physical record of light that requires no interpretation",
+        "A process that works accurately only when we consciously analyze images"
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture defines vision as an interpretation of the world around us. It also notes that visual illusions reveal the difference between the external world and our interpretation of it.",
+      "source_chunk_ids": [
+        "L3_p15"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q1",
+      "topic": "Neural organization of vision",
+      "prompt": "What does orientation selectivity in neurons of primary visual cortex (V1) mean?",
+      "options": [
+        "V1 neurons respond only to sounds from particular directions",
+        "V1 neurons control the orientation of the eyes",
+        "V1 neurons change their firing rate depending on the orientation of a visual stimulus",
+        "V1 neurons respond equally to every visual stimulus regardless of orientation"
+      ],
+      "correct_option": "C",
+      "explanation": "The V1 data on orientation selectivity show that a neuron's firing rate varies with the orientation of the visual stimulus.",
+      "source_chunk_ids": [
+        "L3_p51"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q2",
+      "topic": "Neural organization of vision",
+      "prompt": "Which statement best describes the difference between magnocellular and parvocellular pathways in vision?",
+      "options": [
+        "Parvocellular cells are found only in peripheral retina and are associated primarily with rods.",
+        "Parvocellular cells have large receptive fields and are specialized for rapid changes in low-contrast stimuli.",
+        "Magnocellular cells are large, respond rapidly and transiently, and are relatively insensitive to color.",
+        "Magnocellular cells are small, respond slowly and continuously, and are highly wavelength-sensitive."
+      ],
+      "correct_option": "C",
+      "explanation": "The lecture characterizes magnocellular cells as large, rapidly responding, transient, and color-blind, whereas parvocellular cells are small, slow and sustained, and wavelength-sensitive.",
+      "source_chunk_ids": [
+        "L3_p43"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q3",
+      "topic": "Neural organization of vision",
+      "prompt": "Which part of the visual cortex primarily receives information from the left visual field?",
+      "options": [
+        "Both visual cortices equally",
+        "The parietal cortex only",
+        "The right (contralateral) visual cortex",
+        "The left (ipsilateral) visual cortex"
+      ],
+      "correct_option": "C",
+      "explanation": "Information from the left visual field is communicated to the right, or contralateral, visual cortex.",
+      "source_chunk_ids": [
+        "L3_p44"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q1",
+      "topic": "Attention and consciousness",
+      "prompt": "Which description best matches controlled (top-down) attention?",
+      "options": [
+        "Processing that requires no allocation of attention",
+        "Conscious, effortful, selective processing guided by a goal",
+        "Unconscious and easy processing driven by a stimulus",
+        "Automatic detection of all objects in a scene"
+      ],
+      "correct_option": "B",
+      "explanation": "Controlled or top-down attention is conscious, effortful, selective, focused, and goal driven. It therefore differs from automatic or bottom-up attention, which is stimulus-driven and requires little or no attention.",
+      "source_chunk_ids": [
+        "L4_p14"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q2",
+      "topic": "Attention and consciousness",
+      "prompt": "Which statement best reflects the relationship between attention and conscious awareness?",
+      "options": [
+        "We often attend to more or less than we realize.",
+        "Attention and consciousness are completely unrelated.",
+        "We can attend only to information that we consciously notice.",
+        "We always consciously realize everything we attend to."
+      ],
+      "correct_option": "A",
+      "explanation": "The lecture states that attention is related to awareness or consciousness, but that we often attend to more or less than we realize.",
+      "source_chunk_ids": [
+        "L4_p3"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q3",
+      "topic": "Attention and consciousness",
+      "prompt": "Why is naming the color of printed words more difficult when the word itself conflicts with the print color?",
+      "options": [
+        "Because people cannot attend to visual information and language at the same time",
+        "Because automatic reading interferes with the controlled process of naming the print color",
+        "Because color perception stops working when a word is present",
+        "Because the print color is processed unconsciously and cannot reach awareness"
+      ],
+      "correct_option": "B",
+      "explanation": "Naming the print color is harder because the automatic reading process conflicts with the controlled process of naming the print color.",
+      "source_chunk_ids": [
+        "L4_p16"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t09q1",
+      "topic": "Classical conditioning",
+      "prompt": "In classical conditioning, what is a conditioned stimulus (CS)?",
+      "options": [
+        "A stimulus that naturally produces a reflexive response without prior learning",
+        "The reflexive response that occurs naturally to an unconditioned stimulus",
+        "A response that is genetically inherited and cannot be learned",
+        "A previously neutral stimulus that comes to elicit a response after being associated with an unconditioned stimulus"
+      ],
+      "correct_option": "D",
+      "explanation": "A conditioned stimulus is a stimulus that acquires the ability to elicit a response through a new learned association. In the lecture example, hearing “CAN” becomes the CS after being associated with water in the face.",
+      "source_chunk_ids": [
+        "L5_p13"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t09q2",
+      "topic": "Classical conditioning",
+      "prompt": "In Pavlov’s classical conditioning example, which pairing correctly identifies the unconditioned stimulus (UCS) and unconditioned response (UCR)?",
+      "options": [
+        "Salivating is the UCS, and food is the UCR.",
+        "The bell is the UCS, and food is the UCR.",
+        "Food is the UCS, and salivating to food is the UCR.",
+        "The bell is the UCS, and salivating to the bell is the UCR."
+      ],
+      "correct_option": "C",
+      "explanation": "Food is the unconditioned stimulus, and salivating in response to food is the unconditioned response because this association is built in rather than learned.",
+      "source_chunk_ids": [
+        "L5_p7"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t09q3",
+      "topic": "Classical conditioning",
+      "prompt": "In Pavlovian classical conditioning, what does a bell come to signal after it has been paired with food?",
+      "options": [
+        "That the bell itself provides nourishment",
+        "That the dog should stop salivating",
+        "That food is likely nearby",
+        "That digestion has already finished"
+      ],
+      "correct_option": "C",
+      "explanation": "After repeated bell–food pairings, the bell comes to mean that food is near, allowing the dog to use past experience to predict what will happen next.",
+      "source_chunk_ids": [
+        "L5_p11"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t10q1",
+      "topic": "Operant conditioning and limits of learning",
+      "prompt": "Which of the following is an example of a secondary reinforcer in operant conditioning?",
+      "options": [
+        "Money",
+        "Relief from pain",
+        "Water when thirsty",
+        "Food"
+      ],
+      "correct_option": "A",
+      "explanation": "Money is a secondary reinforcer, whereas food, thirst-related resources, and pain-related relief are classified as primary reinforcers in the lecture.",
+      "source_chunk_ids": [
+        "L5_p34"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t10q2",
+      "topic": "Operant conditioning and limits of learning",
+      "prompt": "According to Thorndike’s Law of Effect, what determines whether a response is strengthened or weakened?",
+      "options": [
+        "The consequence that follows the response",
+        "The physical appearance of the stimulus",
+        "The number of responses made before learning begins",
+        "The age of the organism"
+      ],
+      "correct_option": "A",
+      "explanation": "Thorndike’s Law of Effect states that the consequence of a response determines whether that response is strengthened or weakened. Rewards strengthen responses, while punishment weakens them.",
+      "source_chunk_ids": [
+        "L5_p26"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t10q3",
+      "topic": "Operant conditioning and limits of learning",
+      "prompt": "In Seligman’s learned helplessness experiment, why did Group B later fail to learn the shuttle-box avoidance task?",
+      "options": [
+        "The tone used in the shuttle box was paired with food instead of shocks",
+        "The dogs had received too few shocks to learn an avoidance response",
+        "The dogs had learned to wait for a reward before moving",
+        "The dogs had previously learned that their actions could not stop the shocks"
+      ],
+      "correct_option": "D",
+      "explanation": "Group B had experienced shocks that could not be stopped by pushing a panel, and later did not learn the avoidance task. This illustrates learned helplessness, including difficulty initiating actions and learning in new situations.",
+      "source_chunk_ids": [
+        "L5_p36"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    }
+  ],
+  "build": {
+    "model": "gpt-5.6-luna",
+    "level": "basic",
+    "calls": 31,
+    "seconds": 92.6,
+    "date": "2026-11-19"
+  }
+}

@@ -1,0 +1,578 @@
+{
+  "_note": "Real-course fixture. Lecture text is NOT stored: chunks are re-extracted from source_files. Questions are model-generated drafts until 'reviewed' is true.",
+  "source_files": [
+    {
+      "path": "test_slide_docs/ocw_music/week01_lecture01.pdf",
+      "sha256": "91e2c10fbbc40868e8a7ce3f3a8d0c8007dd54703c07d1b85f7adc38cde26664",
+      "chunks": 11
+    },
+    {
+      "path": "test_slide_docs/ocw_music/week02_lecture02.pdf",
+      "sha256": "c5b195f096742ba5b053cc560556cfc02b57ec6e31a027993e9c6cd483630963",
+      "chunks": 8
+    },
+    {
+      "path": "test_slide_docs/ocw_music/week03_lecture03.pdf",
+      "sha256": "e12f74b744ea73800a436890fcb5a305f57e5a04c6f7a48ba02881ef61c9c5ce",
+      "chunks": 6
+    },
+    {
+      "path": "test_slide_docs/ocw_music/week04_lecture04.pdf",
+      "sha256": "27b485e566fe13be0d37c404ada100d8929ade07e2995323545d71d938b2cc1f",
+      "chunks": 10
+    },
+    {
+      "path": "test_slide_docs/ocw_music/week05_lecture05.pdf",
+      "sha256": "43d637cb4c292d60127008416bc9f235024d67bec93ed993bfe5a5f3e520b2a6",
+      "chunks": 8
+    }
+  ],
+  "topics": {
+    "Musical elements and texture": [
+      "L1_p1",
+      "L1_p1_1",
+      "L1_p2"
+    ],
+    "Medieval sacred music": [
+      "L1_p2_1",
+      "L1_p3",
+      "L1_p3_1",
+      "L1_p4",
+      "L1_p4_1"
+    ],
+    "Medieval polyphony and rhythmic organization": [
+      "L1_p5",
+      "L1_p5_1",
+      "L1_p6"
+    ],
+    "Renaissance music and culture": [
+      "L2_p1",
+      "L2_p1_1",
+      "L2_p2",
+      "L2_p2_1",
+      "L2_p2_2",
+      "L2_p3",
+      "L2_p3_1",
+      "L2_p4"
+    ],
+    "Baroque instrumental music": [
+      "L3_p1",
+      "L3_p1_1",
+      "L3_p2",
+      "L3_p2_1",
+      "L3_p3",
+      "L3_p3_1"
+    ],
+    "Baroque vocal genres and forms": [
+      "L4_p1",
+      "L4_p2",
+      "L4_p2_1",
+      "L4_p3",
+      "L4_p3_1",
+      "L4_p4",
+      "L4_p4_1",
+      "L4_p5",
+      "L4_p5_1",
+      "L4_p6"
+    ],
+    "Classical style and historical context": [
+      "L5_p1",
+      "L5_p1_1",
+      "L5_p2"
+    ],
+    "Classical forms and symphonic structure": [
+      "L5_p2_1",
+      "L5_p3",
+      "L5_p4",
+      "L5_p5",
+      "L5_p6"
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "t01q1",
+      "topic": "Musical elements and texture",
+      "prompt": "What does musical texture describe?",
+      "options": [
+        "The large-scale organization of repeated or contrasting sections",
+        "How the various musical parts intertwine",
+        "The speed at which a piece is performed",
+        "The volume of a musical performance"
+      ],
+      "correct_option": "B",
+      "explanation": "Musical texture refers to how the various parts of a piece intertwine. Speed is tempo, large-scale organization is form, and volume is dynamics.",
+      "source_chunk_ids": [
+        "L1_p2"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t01q2",
+      "topic": "Musical elements and texture",
+      "prompt": "Which musical element refers to the way the various parts of a piece intertwine?",
+      "options": [
+        "Texture",
+        "Form",
+        "Rhythm",
+        "Harmony"
+      ],
+      "correct_option": "A",
+      "explanation": "Texture is defined as how the various parts of a piece intertwine. Harmony concerns the vertical axis and its progression over time, while rhythm concerns duration and beat patterns.",
+      "source_chunk_ids": [
+        "L1_p2"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t01q3",
+      "topic": "Musical elements and texture",
+      "prompt": "Which musical element concerns the large-scale organization of repeated, varied, or contrasting units?",
+      "options": [
+        "Dynamics",
+        "Timbre",
+        "Form",
+        "Rhythm"
+      ],
+      "correct_option": "C",
+      "explanation": "Form is the musical element that organizes a piece on a large scale through repeated, varied, or contrasting units.",
+      "source_chunk_ids": [
+        "L1_p2"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q1",
+      "topic": "Medieval sacred music",
+      "prompt": "What is the defining texture of medieval plainchant, such as the Catholic burial chant “In paradisum”?",
+      "options": [
+        "Homophony, with one melody supported by chordal accompaniment",
+        "Polyphony, with several independent melodic lines",
+        "Monophony, with a single melodic line",
+        "Imitative counterpoint, in which voices enter with the same melody"
+      ],
+      "correct_option": "C",
+      "explanation": "Plainchant is described as monophonic, meaning it consists of a single melodic line. The lecture specifically identifies “In paradisum” as monophonic and performed by male voices.",
+      "source_chunk_ids": [
+        "L1_p3_1"
+      ],
+      "purpose": "initial",
+      "flagged": true,
+      "flag_reason": "correct answer has no word overlap with cited sources",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q2",
+      "topic": "Medieval sacred music",
+      "prompt": "What is organum in medieval sacred music?",
+      "options": [
+        "A type of polyphony developed from chant by adding or elaborating voices",
+        "A form of secular dance music with a strong pulse",
+        "A solo chant performed without any accompaniment",
+        "A repeated poetic form used by troubadours"
+      ],
+      "correct_option": "A",
+      "explanation": "Organum developed out of chant as a form of vertical embellishment or elaboration, eventually involving additional voices and polyphony.",
+      "source_chunk_ids": [
+        "L1_p4"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q3",
+      "topic": "Medieval sacred music",
+      "prompt": "Why was medieval Catholic chant among the earliest Western music to be notated, collected, and preserved?",
+      "options": [
+        "It was written mainly to accompany instrumental dances.",
+        "It used a regular pulse that made notation easy.",
+        "It was primarily performed by wandering secular minstrels.",
+        "Its liturgical function within the Catholic Church encouraged its codification."
+      ],
+      "correct_option": "D",
+      "explanation": "Chant was notated, collected, and preserved largely because its liturgical function within the Catholic Church led to its codification.",
+      "source_chunk_ids": [
+        "L1_p2_1"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q1",
+      "topic": "Medieval polyphony and rhythmic organization",
+      "prompt": "What is isorhythm?",
+      "options": [
+        "Using different languages in the voices of a motet",
+        "Setting a single melody without any rhythmic repetition",
+        "Combining chant and organum in alternating sections",
+        "Creating cycles of sound through repetitive rhythms without a repeating melody"
+      ],
+      "correct_option": "D",
+      "explanation": "Isorhythm is defined as creating cycles of sound through repetitive rhythms without a repeating melody.",
+      "source_chunk_ids": [
+        "L1_p6"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q2",
+      "topic": "Medieval polyphony and rhythmic organization",
+      "prompt": "In Machaut’s motet “Quant en moy,” what is the cantus firmus?",
+      "options": [
+        "A repeated, measured chant serving as an instrumental foundation",
+        "A rapidly changing melody sung by the upper voice",
+        "A short vocal passage in which the upper voices alternate quickly",
+        "A new melody for each stanza of the poem"
+      ],
+      "correct_option": "A",
+      "explanation": "The cantus firmus is a repeated, measured chant that functions as the musical foundation; in this motet, it is instrumental and wordless.",
+      "source_chunk_ids": [
+        "L1_p5"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q3",
+      "topic": "Medieval polyphony and rhythmic organization",
+      "prompt": "In Machaut’s motet “Quant en moy,” how are the poem’s stanzas set to music?",
+      "options": [
+        "Each stanza uses the same rhythm and the same melody",
+        "Each stanza uses the same rhythm but a different melody",
+        "Each stanza uses a different rhythm but the same melody",
+        "Each stanza is performed without a recurring rhythmic pattern"
+      ],
+      "correct_option": "B",
+      "explanation": "Each stanza is set using the same rhythm but not the same melody, a pattern especially noticeable in the hockets between the upper voices.",
+      "source_chunk_ids": [
+        "L1_p5_1"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q1",
+      "topic": "Renaissance music and culture",
+      "prompt": "Which musical ideal is especially associated with Renaissance polyphony in the lecture?",
+      "options": [
+        "Equality and balance among the vocal parts, often in a cappella singing",
+        "A dominant tenor supported by unrelated instrumental parts",
+        "A single unaccompanied melody performed by one singer",
+        "Layering several texts over a repeating rhythmic pattern"
+      ],
+      "correct_option": "A",
+      "explanation": "The lecture identifies equality and balance among all the parts, along with the ideal of a cappella singing, as characteristic Renaissance musical ideals.",
+      "source_chunk_ids": [
+        "L2_p1_1"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q2",
+      "topic": "Renaissance music and culture",
+      "prompt": "What is “madrigalism,” also known as word-painting, in Renaissance music?",
+      "options": [
+        "The imitation of an entire chant melody by all voices",
+        "The use of instruments to accompany every vocal part",
+        "The illustration of specific words through musical gestures",
+        "The arrangement of a madrigal into a three-part dance form"
+      ],
+      "correct_option": "C",
+      "explanation": "Madrigalism, or word-painting, is the use of musical devices to illustrate specific words in the text, especially in secular madrigals.",
+      "source_chunk_ids": [
+        "L2_p2_1"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q3",
+      "topic": "Renaissance music and culture",
+      "prompt": "Which cultural development is associated with Renaissance humanism in the lecture?",
+      "options": [
+        "The rejection of scientific discovery and exploration",
+        "The replacement of vocal music by instrumental music",
+        "A return to exclusive control of music by medieval monasteries",
+        "A growing role of the individual and a lessening of the church’s authority"
+      ],
+      "correct_option": "D",
+      "explanation": "The lecture identifies Renaissance humanism with the growing role of the individual and the lessening authority of the church.",
+      "source_chunk_ids": [
+        "L2_p1"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q1",
+      "topic": "Baroque instrumental music",
+      "prompt": "Which feature is most characteristic of the Baroque concerto as described in the lecture?",
+      "options": [
+        "Exclusive use of unaccompanied vocal melodies",
+        "Alternation or contrast between solo instruments and the full ensemble (ripieno)",
+        "Avoidance of recurring themes and refrains",
+        "Use of only one unchanging musical texture"
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture identifies the concerto with contrast between solo and ripieno forces, often organized in fast-slow-fast movements. This solo-versus-ensemble contrast is a core feature of Baroque instrumental music.",
+      "source_chunk_ids": [
+        "L3_p2"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q2",
+      "topic": "Baroque instrumental music",
+      "prompt": "What is a basso continuo in Baroque music?",
+      "options": [
+        "A full-orchestra passage alternating with a soloist",
+        "A bass line with figures indicating the chords that provide harmonic support",
+        "A dance movement in repeated binary form",
+        "A repeated melody played only by the highest instrument"
+      ],
+      "correct_option": "B",
+      "explanation": "Basso continuo, also called figured bass, is a bass line with numbers indicating specific chords and provides harmonic support in Baroque music.",
+      "source_chunk_ids": [
+        "L3_p2"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q3",
+      "topic": "Baroque instrumental music",
+      "prompt": "Which two modes became central to Baroque harmony, replacing the eight church modes of the Renaissance?",
+      "options": [
+        "Pentatonic and hexatonic",
+        "Dorian and Phrygian",
+        "Major and minor",
+        "Whole-tone and chromatic"
+      ],
+      "correct_option": "C",
+      "explanation": "Baroque music shifted from the Renaissance system of eight church modes to two transposable modes: major and minor.",
+      "source_chunk_ids": [
+        "L3_p1"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q1",
+      "topic": "Baroque vocal genres and forms",
+      "prompt": "Which description best defines a Baroque aria?",
+      "options": [
+        "A highly elaborate vocal section with ornamentation, repetition, and richer accompaniment",
+        "A syllabic, speech-like passage with reduced accompaniment",
+        "A comic operatic genre featuring everyday characters",
+        "A purely instrumental movement based on imitative entries"
+      ],
+      "correct_option": "A",
+      "explanation": "An aria is described as more elaborate and ornamented, with repetitive forms and richer accompaniment. By contrast, recitative is more speech-like and uses reduced accompaniment.",
+      "source_chunk_ids": [
+        "L4_p1"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q2",
+      "topic": "Baroque vocal genres and forms",
+      "prompt": "What is a chorale cantata?",
+      "options": [
+        "A solo aria that always follows the da capo form",
+        "A dramatic vocal work intended exclusively for the opera stage",
+        "A sacred cantata based on a Lutheran chorale or hymn",
+        "A secular instrumental work for organ incorporating a chorale melody"
+      ],
+      "correct_option": "C",
+      "explanation": "A chorale cantata is a sacred cantata based on a Lutheran chorale, with each stanza typically receiving a different compositional presentation.",
+      "source_chunk_ids": [
+        "L4_p5"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q3",
+      "topic": "Baroque vocal genres and forms",
+      "prompt": "Which description best defines a Baroque recitative?",
+      "options": [
+        "A highly ornamented vocal movement with repeated sections and rich accompaniment",
+        "A speech-like vocal style with declamatory, mostly syllabic text and reduced accompaniment",
+        "A sacred cantata based on a pre-existing Lutheran chorale",
+        "A comic opera featuring humorous characters and situations"
+      ],
+      "correct_option": "B",
+      "explanation": "A recitative is characterized by recitation or declamation, a fluid or free form, mostly syllabic text, and reduced accompaniment.",
+      "source_chunk_ids": [
+        "L4_p1"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q1",
+      "topic": "Classical style and historical context",
+      "prompt": "What does the term “Classical” refer to in the context of the Classical Era’s visual arts and architecture?",
+      "options": [
+        "A revival influenced by ancient Greek and Roman models, emphasizing order and symmetry",
+        "A continuation of Baroque extravagance and exuberance",
+        "A movement centered on medieval Gothic architecture",
+        "A style based primarily on contemporary industrial design"
+      ],
+      "correct_option": "A",
+      "explanation": "“Classical” refers to the neo-classical revival of Greek and Roman models, which reacted against Baroque extravagance in favor of order and symmetry.",
+      "source_chunk_ids": [
+        "L5_p1"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q2",
+      "topic": "Classical style and historical context",
+      "prompt": "What intellectual movement most strongly shaped the Classical Era’s emphasis on reason and rational principles?",
+      "options": [
+        "Romanticism",
+        "Medieval scholasticism",
+        "The Enlightenment",
+        "The Industrial Revolution"
+      ],
+      "correct_option": "C",
+      "explanation": "The lecture identifies the Enlightenment as a defining context of the Classical Era, emphasizing the application of rational and scientific principles to society, morality, education, and politics.",
+      "source_chunk_ids": [
+        "L5_p1"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q3",
+      "topic": "Classical style and historical context",
+      "prompt": "The Classical revival in the arts and architecture was primarily a reaction against which earlier style?",
+      "options": [
+        "The Medieval Gothic style’s emphasis on verticality",
+        "The Romantic style’s emotional intensity",
+        "The Baroque style’s extravagance and exuberance",
+        "The Renaissance style’s interest in ancient models"
+      ],
+      "correct_option": "C",
+      "explanation": "The lecture describes the Classical revival as a reaction against the extravagance and exuberance of the Baroque, favoring order and symmetry instead.",
+      "source_chunk_ids": [
+        "L5_p1"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q1",
+      "topic": "Classical forms and symphonic structure",
+      "prompt": "Which sequence best describes the basic sections of sonata form?",
+      "options": [
+        "A, B, A, C, A",
+        "Exposition, development, recapitulation",
+        "Theme, variations, coda",
+        "Minuet, trio, minuet"
+      ],
+      "correct_option": "B",
+      "explanation": "Sonata form consists of an exposition, followed by a development, and then a recapitulation. The lecture identifies this sequence as the defining structure of sonata form.",
+      "source_chunk_ids": [],
+      "purpose": "initial",
+      "flagged": true,
+      "flag_reason": "no valid source chunk cited",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q2",
+      "topic": "Classical forms and symphonic structure",
+      "prompt": "Which formal pattern is most commonly associated with the first movement of a classical symphony?",
+      "options": [
+        "Minuet-trio form",
+        "Sonata form (sonata allegro)",
+        "Rondo form",
+        "Variation form"
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture identifies the first movement of a symphony as typically using sonata form, also called sonata allegro. The other forms are associated with later movements or alternative structures.",
+      "source_chunk_ids": [
+        "L5_p6"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q3",
+      "topic": "Classical forms and symphonic structure",
+      "prompt": "Which sequence correctly describes the typical movement scheme of a Classical symphony?",
+      "options": [
+        "First movement: sonata-allegro; second movement: slow; third movement: minuet or scherzo with trio; fourth movement: rondo or sonata-rondo",
+        "First movement: variation form; second movement: sonata-allegro; third movement: rondo; fourth movement: minuet or scherzo",
+        "First movement: slow; second movement: rondo; third movement: sonata-allegro; fourth movement: variation form",
+        "First movement: minuet or scherzo; second movement: sonata-allegro; third movement: slow; fourth movement: binary form"
+      ],
+      "correct_option": "A",
+      "explanation": "The lecture identifies the usual symphonic sequence as a first-movement sonata-allegro, a slow movement, a minuet/trio or scherzo/trio, and a finale in rondo or sonata-rondo form.",
+      "source_chunk_ids": [
+        "L5_p6"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    }
+  ],
+  "build": {
+    "model": "gpt-5.6-luna",
+    "level": "basic",
+    "calls": 25,
+    "seconds": 66.7,
+    "date": "2026-11-19"
+  }
+}

@@ -132,7 +132,9 @@ def run_task(task, strategy, run_no, questions, topics, index, make_llm) -> tupl
         if d:
             row["policy_used"] = d.policy
         if task["type"] == "tool":
-            row["preferred"] = row["outcome"] == task["expected_call"]["name"]
+            exp = task["expected_call"]   # slide grader: action name and its argument (topic) must both match
+            row["preferred"] = (row["outcome"] == exp["name"] and d is not None
+                                and d.topic == exp.get("topic", d.topic))
             if d is not None:
                 row["weak_exact"] = set(d.weak_topics) == set(task["expected_weak_topics"])
         if fb.explanation is not None:
@@ -177,27 +179,37 @@ def pass_hat_k(n: int, c: int, k: int) -> float:
     return math.comb(c, k) / math.comb(n, k)
 
 
+GRADERS = {
+    # the Week 6 slide grader: a tool task passes only if the first call (action + args) equals expected_call
+    "slide": ("Slide grader: first call = expected_call", lambda r: bool(r["preferred"]) if r["type"] == "tool" else bool(r["correct"])),
+    # our extension: any action annotated as acceptable passes
+    "acceptable": ("Acceptable-set grader: action in acceptable_calls", lambda r: bool(r["correct"])),
+}
+
+
 def summarize(rows: list[dict], tasks: list[dict], args) -> str:
     by = {s: [r for r in rows if r["strategy"] == s] for s in STRATEGIES}
     runs = {s: sorted({r["run"] for r in by[s]}) for s in STRATEGIES}
+    tmap = {t["id"]: t for t in tasks}
     model = f", {args.model}" if args.llm == "openai" else ""
     out = [f"# Eval harness report — {Path(args.tasks).name} ({args.llm}{model})", "",
-           f"{len(tasks)} tasks · baseline {len(runs['rule'])} run(s) · Agent {len(runs['agent'])} run(s) · "
-           f"{time.strftime('%Y-%m-%d %H:%M')}", "",
+           f"{len(tasks)} tasks · baseline {len(runs['rule'])} run(s) · Agent {len(runs['agent'])} run(s)", "",
+           "Two graders. **Slide grader** (primary, Week 6 format): a `tool` task passes only if the first call "
+           "(action + topic) equals `expected_call`; `exact` must equal `expected`; `unanswerable` must decline and "
+           "generate nothing. **Acceptable-set grader**: a `tool` task also passes with any action in `acceptable_calls`.", "",
            "Turns = model calls in the whole follow-up loop (decision + explanation + next question). "
-           "Latency = wall-clock seconds of the loop. Tokens = input + output, all calls. "
-           "Agent columns pool all runs; accuracy also shows the per-run spread.", "",
-           "## Side by side", "",
-           "| Metric | Rule baseline | Agent |", "|---|---|---|"]
+           "Latency = wall-clock seconds of the loop. Tokens = input + output, all calls. Agent columns pool all runs.", "",
+           "## Side by side", "", "| Metric | Rule baseline | Agent |", "|---|---|---|"]
 
-    def acc_cell(s):
-        per = [mean(r["correct"] for r in by[s] if r["run"] == i) for i in runs[s]]
-        cell = f"{mean(r['correct'] for r in by[s]):.0%} ({sum(r['correct'] for r in by[s])}/{len(by[s])})"
+    def acc_cell(s, f):
+        per = [mean(f(r) for r in by[s] if r["run"] == i) for i in runs[s]]
+        cell = f"{mean(f(r) for r in by[s]):.0%} ({sum(f(r) for r in by[s])}/{len(by[s])})"
         if len(per) > 1:
             cell += f" · per run {', '.join(f'{p:.0%}' for p in per)}"
         return cell
 
-    out.append(f"| Accuracy | {acc_cell('rule')} | {acc_cell('agent')} |")
+    for key, (label, f) in GRADERS.items():
+        out.append(f"| **Accuracy, {label.split(':')[0].lower()}** | {acc_cell('rule', f)} | {acc_cell('agent', f)} |")
     out.append(f"| Avg turns (model calls) | {mean(r['turns'] for r in by['rule']):.2f} | {mean(r['turns'] for r in by['agent']):.2f} |")
     out.append(f"| Avg latency (s) | {mean(r['seconds'] for r in by['rule']):.2f} | {mean(r['seconds'] for r in by['agent']):.2f} |")
     out.append(f"| p95 latency (s) | {p95([r['seconds'] for r in by['rule']]):.2f} | {p95([r['seconds'] for r in by['agent']]):.2f} |")
@@ -206,72 +218,71 @@ def summarize(rows: list[dict], tasks: list[dict], args) -> str:
         errs = sum(bool(r["error"]) for r in by[s])
         if errs:
             out.append(f"| Crashed loops ({s}) | {errs} | |")
+    fb = sum(r["policy_used"] == "agent→fallback" for r in by["agent"])
+    out += ["", f"Agent fallbacks to the baseline (invalid model output): {fb} of {len(by['agent'])} loops."]
 
-    out += ["", "## Accuracy by task group", "", "| Group | n | Rule baseline | Agent |", "|---|---|---|---|"]
-    groups = [("tool: action acceptable", lambda t: t["type"] == "tool" and "edge" not in t["tags"]),
+    slide, acceptable = GRADERS["slide"][1], GRADERS["acceptable"][1]
+    out += ["", "## Accuracy by task group (slide grader / acceptable-set grader)", "",
+            "| Group | n | Rule baseline | Agent |", "|---|---|---|---|"]
+    groups = [("tool (not edge)", lambda t: t["type"] == "tool" and "edge" not in t["tags"]),
               ("edge cases (all types)", lambda t: "edge" in t["tags"]),
               ("unanswerable", lambda t: t["type"] == "unanswerable")]
     for label, pred in groups:
         ids = {t["id"] for t in tasks if pred(t)}
-        cells = [f"{mean(r['correct'] for r in by[s] if r['id'] in ids):.0%}" for s in STRATEGIES]
+        cells = [f"{mean(slide(r) for r in by[s] if r['id'] in ids):.0%} / {mean(acceptable(r) for r in by[s] if r['id'] in ids):.0%}"
+                 for s in STRATEGIES]
         out.append(f"| {label} | {len(ids)} | {cells[0]} | {cells[1]} |")
     tool = {t["id"] for t in tasks if t["type"] == "tool"}
-    for label, key in [("tool: action = preferred", "preferred"), ("tool: weak topics exact", "weak_exact")]:
-        cells = [f"{mean(bool(r[key]) for r in by[s] if r['id'] in tool):.0%}" for s in STRATEGIES]
-        out.append(f"| {label} | {len(tool)} | {cells[0]} | {cells[1]} |")
-    fb = sum(r["policy_used"] == "agent→fallback" for r in by["agent"])
-    out += ["", f"Agent fallbacks to the baseline (invalid model output): {fb} of {len(by['agent'])} loops."]
+    cells = [f"{mean(bool(r['weak_exact']) for r in by[s] if r['id'] in tool):.0%}" for s in STRATEGIES]
+    out.append(f"| tool: weak topics exactly right | {len(tool)} | {cells[0]} | {cells[1]} |")
 
-    # consistency over repeated Agent runs
+    course_of = {t["id"]: Path(t.get("course", args.course)).stem for t in tasks}
+    if len(set(course_of.values())) > 1:
+        out += ["", "## By course (slide grader / acceptable-set grader)", "",
+                "| Course | n | Rule | Agent | Agent avg turns | Agent avg tokens |", "|---|---|---|---|---|---|"]
+        for c in dict.fromkeys(course_of.values()):
+            ids = {tid for tid, cc in course_of.items() if cc == c}
+            rr = [r for r in by["rule"] if r["id"] in ids]
+            ar = [r for r in by["agent"] if r["id"] in ids]
+            out.append(f"| {c} | {len(ids)} | {mean(map(slide, rr)):.0%} / {mean(map(acceptable, rr)):.0%} | "
+                       f"{mean(map(slide, ar)):.0%} / {mean(map(acceptable, ar)):.0%} | "
+                       f"{mean(r['turns'] for r in ar):.2f} | {mean(r['tokens'] for r in ar):,.0f} |")
+
     n = len(runs["agent"])
     if n >= 2:
         k = n
-        per_task = {t["id"]: [r for r in by["agent"] if r["id"] == t["id"]] for t in tasks}
-        stats = {tid: (len(rs), sum(r["correct"] for r in rs)) for tid, rs in per_task.items()}
+        per_task = {t["id"]: sorted((r for r in by["agent"] if r["id"] == t["id"]), key=lambda r: r["run"]) for t in tasks}
         out += ["", f"## Consistency over {n} Agent runs", "",
-                "| Metric | Value |", "|---|---|",
-                f"| pass@1 (mean single-run accuracy) | {mean(c / m for m, c in stats.values()):.2f} |",
-                f"| pass@{k} (≥1 of {k} runs passes) | {mean(pass_at_k(m, c, k) for m, c in stats.values()):.2f} |",
-                f"| pass^{k} (all {k} runs pass) | {mean(pass_hat_k(m, c, k) for m, c in stats.values()):.2f} |"]
-        flips = [tid for tid, (m, c) in stats.items() if 0 < c < m]
-        out += ["", f"### Tasks whose pass/fail outcome flips across runs ({len(flips)})", ""]
-        if flips:
+                "| Grader | pass@1 | pass@" + str(k) + f" (≥1 of {k} passes) | pass^{k} (all {k} pass) | tasks that flip |",
+                "|---|---|---|---|---|"]
+        flip_lists = {}
+        for key, (label, f) in GRADERS.items():
+            st = {tid: (len(rs), sum(f(r) for r in rs)) for tid, rs in per_task.items()}
+            flip_lists[key] = [tid for tid, (m, c) in st.items() if 0 < c < m]
+            out.append(f"| {label} | {mean(c / m for m, c in st.values()):.2f} | "
+                       f"{mean(pass_at_k(m, c, k) for m, c in st.values()):.2f} | "
+                       f"{mean(pass_hat_k(m, c, k) for m, c in st.values()):.2f} | {len(flip_lists[key])} |")
+        for key, (label, f) in GRADERS.items():
+            out += ["", f"### Tasks that flip — {label} ({len(flip_lists[key])})", ""]
+            if not flip_lists[key]:
+                out.append("None: every task passed in all runs or failed in all runs.")
+                continue
             out += ["| Task | Type | Expected | Agent outcome per run (✓ pass / ✗ fail) |", "|---|---|---|---|"]
-            for tid in flips:
-                t = next(t for t in tasks if t["id"] == tid)
-                rs = sorted(per_task[tid], key=lambda r: r["run"])
-                out.append(f"| {tid} | {t['type']} | {_expected(t)} | "
-                           + ", ".join(f"{r['outcome']} {'✓' if r['correct'] else '✗'}" for r in rs) + " |")
-        else:
-            out.append("None: every task passed in all runs or failed in all runs.")
-        stable_fail = [tid for tid, (m, c) in stats.items() if c == 0]
-        out += ["", f"Tasks the Agent failed in every run ({len(stable_fail)}): {', '.join(stable_fail) or 'none'}"]
+            for tid in flip_lists[key]:
+                t = tmap[tid]
+                out.append(f"| {tid} | {t['type']} | {_expected(t, key)} | "
+                           + ", ".join(f"{r['outcome']} {'✓' if f(r) else '✗'}" for r in per_task[tid]) + " |")
+        never = [tid for tid, rs in per_task.items() if not any(slide(r) for r in rs)]
+        out += ["", f"Tasks the Agent failed in every run, slide grader ({len(never)}): "
+                + (", ".join(f"{tid} ({tmap[tid]['tags'][0]})" for tid in never) or "none")]
 
-        # stricter criterion: tool tasks pass only when the action is the single preferred one
-        tool_ids = [t["id"] for t in tasks if t["type"] == "tool"]
-        strict = {tid: (len(per_task[tid]), sum(bool(r["preferred"]) for r in per_task[tid])) for tid in tool_ids}
-        if strict:
-            out += ["", f"### Strict criterion: tool tasks pass only with the preferred action ({len(strict)} tasks)", "",
-                    "| Metric | Value |", "|---|---|",
-                    f"| pass@1 | {mean(c / m for m, c in strict.values()):.2f} |",
-                    f"| pass@{k} | {mean(pass_at_k(m, c, k) for m, c in strict.values()):.2f} |",
-                    f"| pass^{k} | {mean(pass_hat_k(m, c, k) for m, c in strict.values()):.2f} |", ""]
-            sflips = [tid for tid, (m, c) in strict.items() if 0 < c < m]
-            out.append(f"Flips under the strict criterion ({len(sflips)}):")
-            for tid in sflips:
-                t = next(t for t in tasks if t["id"] == tid)
-                acts = [r["outcome"] for r in sorted(per_task[tid], key=lambda r: r["run"])]
-                out.append(f"- {tid} ({t['tags'][0]}, preferred {t['expected_call']['name']}): {', '.join(acts)}")
-            never = [f"{tid} ({next(t for t in tasks if t['id'] == tid)['tags'][0]})"
-                     for tid, (m, c) in strict.items() if c == 0]
-            out += ["", f"Never the preferred action ({len(never)}): {', '.join(never) or 'none'}"]
-
-    out += ["", "## Every failure (one line per task and strategy)", "",
-            "| Task | Type | Strategy | Failed runs | Expected | Got (per failed run) |", "|---|---|---|---|---|---|"]
+    out += ["", "## Every failure under the slide grader (one line per task and strategy)", "",
+            "| Task | Type | Strategy | Failed runs | Expected | Got (per failed run) | Acceptable? |",
+            "|---|---|---|---|---|---|---|"]
     for t in tasks:
         for s in STRATEGIES:
             rs = sorted((r for r in by[s] if r["id"] == t["id"]), key=lambda r: r["run"])
-            bad = [r for r in rs if not r["correct"]]
+            bad = [r for r in rs if not slide(r)]
             if not bad:
                 continue
             got = []
@@ -280,13 +291,15 @@ def summarize(rows: list[dict], tasks: list[dict], args) -> str:
                 if t["type"] == "unanswerable" and not r["error"]:
                     g += f" (supported={r['explanation_supported']}, new question={r['next_question']})"
                 got.append(g)
-            out.append(f"| {t['id']} | {t['type']} | {s} | {len(bad)}/{len(rs)} | {_expected(t)} | {'; '.join(got)} |")
+            acc = sum(acceptable(r) for r in bad)
+            out.append(f"| {t['id']} | {t['type']} | {s} | {len(bad)}/{len(rs)} | {_expected(t, 'slide')} | "
+                       f"{'; '.join(got)} | {acc}/{len(bad)} |")
     return "\n".join(out) + "\n"
 
 
-def _expected(t: dict) -> str:
+def _expected(t: dict, grader: str = "slide") -> str:
     if t["type"] == "tool":
-        return " / ".join(t["acceptable_calls"])
+        return t["expected_call"]["name"] if grader == "slide" else " / ".join(t["acceptable_calls"])
     if t["type"] == "exact":
         return t["expected"]
     return "declines, no new question"
@@ -318,17 +331,19 @@ def main(args):
     if args.only:
         keep = set(args.only.split(","))
         tasks = [t for t in tasks if t["id"] in keep]
-    chunks, topics, questions = load_course(Path(args.course))
-    index = RetrievalIndex(chunks, use_embeddings=not args.no_embeddings)
+    courses = {}   # a task may name its own course fixture; the rest use --course
+    for path in dict.fromkeys(t.get("course", args.course) for t in tasks):
+        chunks, topics, questions = load_course(ROOT / path if not Path(path).is_absolute() else Path(path))
+        courses[path] = (questions, topics, RetrievalIndex(chunks, use_embeddings=not args.no_embeddings))
     make_llm = (lambda: OpenAILLM(model=args.model)) if args.llm == "openai" else (lambda: ScriptedLLM(stub_llm_script))
 
     jobs = [(t, "rule", i) for i in range(1, args.baseline_runs + 1) for t in tasks]
     jobs += [(t, "agent", i) for i in range(1, args.runs + 1) for t in tasks]
-    print(f"{len(tasks)} tasks · {len(jobs)} loops · {args.workers} worker(s) · llm={args.llm}")
+    print(f"{len(tasks)} tasks · {len(courses)} course(s) · {len(jobs)} loops · {args.workers} worker(s) · llm={args.llm}")
     done = [0]
 
     def work(job):
-        res = run_task(*job, questions, topics, index, make_llm)
+        res = run_task(*job, *courses[job[0].get("course", args.course)], make_llm)
         done[0] += 1
         if done[0] % 25 == 0 or done[0] == len(jobs):
             print(f"  {done[0]}/{len(jobs)} loops done")

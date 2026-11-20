@@ -1,0 +1,827 @@
+{
+  "_note": "Real-course fixture. Lecture text is NOT stored: chunks are re-extracted from source_files. Questions are model-generated drafts until 'reviewed' is true.",
+  "source_files": [
+    {
+      "path": "test_slide_docs/ocw_ling/mit24_900s22_lec1.pdf",
+      "sha256": "a0df45c0186fac73ab0f420775673724f14a5b26a78f61be1f80d62037334a9c",
+      "chunks": 30
+    },
+    {
+      "path": "test_slide_docs/ocw_ling/mit24_900s22_lec2.pdf",
+      "sha256": "aaefe150828ddb17669975e851e561d65e12134769c81662e06d4fb0cf35137e",
+      "chunks": 49
+    },
+    {
+      "path": "test_slide_docs/ocw_ling/mit24_900s22_lec3.pdf",
+      "sha256": "18b7f3d5016da49ba4f0469031fcbbc4c5d8164708d29d1e562440a4398da155",
+      "chunks": 25
+    },
+    {
+      "path": "test_slide_docs/ocw_ling/mit24_900s22_lec4.pdf",
+      "sha256": "e4a1ea761b5c6b8275579a3d9d7a5fd8b58535858bb5b14de41c4bc9bb9f324f",
+      "chunks": 36
+    },
+    {
+      "path": "test_slide_docs/ocw_ling/mit24_900s22_lec5.pdf",
+      "sha256": "19f42ff14a0e55db5a70b58e2c680b6102cae45ffa932575c62240c0e7a6bade",
+      "chunks": 37
+    }
+  ],
+  "topics": {
+    "Core Linguistic Domains and Themes": [
+      "L1_p2",
+      "L1_p14",
+      "L1_p23",
+      "L1_p28",
+      "L1_p29",
+      "L1_p30"
+    ],
+    "Syntactic Constituency and Structure": [
+      "L1_p4",
+      "L1_p5",
+      "L1_p6",
+      "L1_p7",
+      "L1_p8",
+      "L1_p9",
+      "L1_p10",
+      "L1_p11",
+      "L1_p12",
+      "L1_p13"
+    ],
+    "Semantics and Pronoun Interpretation": [
+      "L1_p14",
+      "L1_p15",
+      "L1_p16",
+      "L1_p17",
+      "L1_p18",
+      "L1_p19",
+      "L1_p20",
+      "L1_p21",
+      "L1_p22"
+    ],
+    "Phonological Alternations and Rules": [
+      "L1_p23",
+      "L1_p24",
+      "L1_p25",
+      "L1_p26",
+      "L1_p27"
+    ],
+    "Lexicon, Morphemes, and Word Structure": [
+      "L2_p15",
+      "L2_p18",
+      "L2_p19",
+      "L2_p20",
+      "L2_p21",
+      "L2_p22",
+      "L2_p23",
+      "L2_p24",
+      "L2_p25",
+      "L2_p26",
+      "L2_p27",
+      "L2_p28",
+      "L2_p29",
+      "L2_p30",
+      "L2_p31",
+      "L2_p32",
+      "L2_p33",
+      "L2_p34",
+      "L2_p35",
+      "L2_p51",
+      "L2_p52",
+      "L4_p16",
+      "L4_p17",
+      "L4_p18"
+    ],
+    "Morphological Analysis Across Languages": [
+      "L2_p36",
+      "L2_p37",
+      "L2_p38",
+      "L2_p39",
+      "L2_p40",
+      "L2_p41",
+      "L2_p42",
+      "L2_p43",
+      "L2_p44",
+      "L2_p45",
+      "L2_p46",
+      "L2_p47",
+      "L2_p48",
+      "L2_p49",
+      "L2_p50",
+      "L3_p3",
+      "L3_p4",
+      "L3_p5",
+      "L3_p6",
+      "L3_p7",
+      "L3_p10",
+      "L3_p11",
+      "L3_p12",
+      "L3_p13",
+      "L3_p14",
+      "L3_p15",
+      "L3_p16",
+      "L3_p17",
+      "L3_p18"
+    ],
+    "Allomorphy, Underlying Forms, and Rule Ordering": [
+      "L3_p8",
+      "L3_p9",
+      "L3_p19",
+      "L3_p20",
+      "L3_p21",
+      "L3_p22",
+      "L3_p23",
+      "L3_p24",
+      "L3_p25",
+      "L4_p3",
+      "L4_p4",
+      "L4_p19",
+      "L4_p20",
+      "L4_p21",
+      "L4_p22",
+      "L4_p23",
+      "L4_p24",
+      "L4_p25",
+      "L4_p26",
+      "L4_p27",
+      "L4_p28",
+      "L4_p29",
+      "L4_p30",
+      "L4_p31",
+      "L4_p32",
+      "L4_p33",
+      "L4_p34",
+      "L4_p35",
+      "L4_p36",
+      "L4_p37",
+      "L5_p13",
+      "L5_p14",
+      "L5_p15"
+    ],
+    "Word Classes, Morphological Typology, and Universals": [
+      "L4_p5",
+      "L4_p6",
+      "L4_p7",
+      "L4_p8",
+      "L4_p9",
+      "L4_p10",
+      "L4_p11",
+      "L4_p12",
+      "L4_p13",
+      "L4_p14",
+      "L4_p15"
+    ],
+    "Phonetic Articulation and Consonant Classification": [
+      "L5_p2",
+      "L5_p3",
+      "L5_p4",
+      "L5_p5",
+      "L5_p6",
+      "L5_p7",
+      "L5_p8",
+      "L5_p9",
+      "L5_p10",
+      "L5_p11",
+      "L5_p12",
+      "L5_p16",
+      "L5_p17",
+      "L5_p18",
+      "L5_p19",
+      "L5_p20",
+      "L5_p21",
+      "L5_p22",
+      "L5_p23",
+      "L5_p24",
+      "L5_p25",
+      "L5_p26",
+      "L5_p27",
+      "L5_p28"
+    ],
+    "Vowel Space and English Vowels": [
+      "L5_p29",
+      "L5_p30",
+      "L5_p31",
+      "L5_p32",
+      "L5_p33",
+      "L5_p34",
+      "L5_p35",
+      "L5_p36",
+      "L5_p37"
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "t01q1",
+      "topic": "Core Linguistic Domains and Themes",
+      "prompt": "Which linguistic domain studies how words are put together?",
+      "options": [
+        "Morphology",
+        "Phonology",
+        "Semantics",
+        "Syntax"
+      ],
+      "correct_option": "A",
+      "explanation": "Morphology is the study of how words are put together, while syntax concerns sentences, semantics concerns meaning, and phonology concerns speech sounds.",
+      "source_chunk_ids": [
+        "L1_p28"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t01q2",
+      "topic": "Core Linguistic Domains and Themes",
+      "prompt": "What does phonology study?",
+      "options": [
+        "How sentences are put together",
+        "Speech sounds",
+        "How words are put together",
+        "How meanings are put together"
+      ],
+      "correct_option": "B",
+      "explanation": "Phonology is defined as the study of speech sounds.",
+      "source_chunk_ids": [
+        "L1_p23"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t01q3",
+      "topic": "Core Linguistic Domains and Themes",
+      "prompt": "Which linguistic domain studies how the meaning of a sentence is computed from the meanings of its parts?",
+      "options": [
+        "Syntax",
+        "Semantics",
+        "Morphology",
+        "Phonology"
+      ],
+      "correct_option": "B",
+      "explanation": "Semantics studies how sentence meaning is computed from the meanings of the sentence’s parts. Syntax concerns sentence structure, phonology concerns speech sounds, and morphology concerns word structure.",
+      "source_chunk_ids": [
+        "L1_p14",
+        "L1_p28"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q1",
+      "topic": "Syntactic Constituency and Structure",
+      "prompt": "What is a constituent in syntactic structure?",
+      "options": [
+        "Any single word that is a noun",
+        "A sentence containing two verbs",
+        "A sequence of words that forms a unit in a sentence",
+        "A word that must appear at the beginning of a sentence"
+      ],
+      "correct_option": "C",
+      "explanation": "A constituent is a sequence of words that forms a unit, as illustrated by bracketed phrases such as “up the stairs.”",
+      "source_chunk_ids": [
+        "L1_p7"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q2",
+      "topic": "Syntactic Constituency and Structure",
+      "prompt": "Which phrase can be moved to the beginning of the sentence as a unit in the lecture examples?",
+      "options": [
+        "looked up in “Mary looked up the reference”",
+        "the reference in “Mary looked up the reference”",
+        "up the stairs in “John walked up the stairs”",
+        "up the reference in “Mary looked up the reference”"
+      ],
+      "correct_option": "C",
+      "explanation": "“Up the stairs” behaves as a constituent because it can be moved together, as in “Up the stairs did John walk?” The lecture contrasts this with “up the reference,” which cannot be moved as a unit in the same way.",
+      "source_chunk_ids": [
+        "L1_p8",
+        "L1_p10"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q3",
+      "topic": "Syntactic Constituency and Structure",
+      "prompt": "What does the sentence “John walked up the stairs and up the hill” illustrate about the phrases “up the stairs” and “up the hill”?",
+      "options": [
+        "They can function as coordinated constituents",
+        "They are both subjects of the sentence",
+        "They cannot appear in the same sentence",
+        "They must always function as separate words"
+      ],
+      "correct_option": "A",
+      "explanation": "The example coordinates “up the stairs” and “up the hill,” showing that each phrase can function as a constituent. The lecture presents these phrases as parallel units in the sentence.",
+      "source_chunk_ids": [
+        "L1_p12"
+      ],
+      "purpose": "initial",
+      "flagged": true,
+      "flag_reason": "correct answer has no word overlap with cited sources",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q1",
+      "topic": "Semantics and Pronoun Interpretation",
+      "prompt": "What is semantics?",
+      "options": [
+        "The study of how words are arranged into grammatical sentences",
+        "The study of how sentence meaning is computed from the meanings of its parts",
+        "The study of how languages change over time",
+        "The study of how speech sounds are physically produced"
+      ],
+      "correct_option": "B",
+      "explanation": "Semantics is the study of how the meaning of a sentence is computed from the meanings of its parts.",
+      "source_chunk_ids": [
+        "L1_p14"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q2",
+      "topic": "Semantics and Pronoun Interpretation",
+      "prompt": "Which sentence places the pronoun before the named individual it may refer to?",
+      "options": [
+        "After she came to MIT, Susan was happy.",
+        "She thinks that Susan is smart.",
+        "Susan thinks that she is smart.",
+        "After Susan came to MIT, she was happy."
+      ],
+      "correct_option": "A",
+      "explanation": "In “After she came to MIT, Susan was happy,” the pronoun “she” appears before the name “Susan,” illustrating that pronoun interpretation can depend on sentence structure.",
+      "source_chunk_ids": [
+        "L1_p21"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q3",
+      "topic": "Semantics and Pronoun Interpretation",
+      "prompt": "Which sentence places the pronoun after the named individual it may refer to?",
+      "options": [
+        "Who did Biden ask to see him?",
+        "She thinks that Susan is smart.",
+        "After Susan came to MIT, she was happy.",
+        "After she came to MIT, Susan was happy."
+      ],
+      "correct_option": "C",
+      "explanation": "In “After Susan came to MIT, she was happy,” the named individual “Susan” appears before the pronoun “she.”",
+      "source_chunk_ids": [
+        "L1_p20",
+        "L1_p22"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q1",
+      "topic": "Phonological Alternations and Rules",
+      "prompt": "What is phonology the study of?",
+      "options": [
+        "Word meanings",
+        "Speech sounds",
+        "Historical language change",
+        "Sentence structure"
+      ],
+      "correct_option": "B",
+      "explanation": "Phonology is defined as the study of speech sounds.",
+      "source_chunk_ids": [
+        "L1_p23"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q2",
+      "topic": "Phonological Alternations and Rules",
+      "prompt": "What issue do the examples such as “cat/cats,” “dog/dogs,” “dove/doves,” and “reef/reefs” introduce in the lecture?",
+      "options": [
+        "Whether nouns can have plural meanings",
+        "Whether phonology studies written spelling",
+        "Whether cats and dogs are different kinds of animals",
+        "Whether the plural forms follow a pronunciation rule"
+      ],
+      "correct_option": "D",
+      "explanation": "The lecture presents these singular–plural pairs and asks, “so what’s the rule?”, introducing the question of how their pronunciations are determined.",
+      "source_chunk_ids": [
+        "L1_p24",
+        "L1_p25",
+        "L1_p26",
+        "L1_p27"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q3",
+      "topic": "Phonological Alternations and Rules",
+      "prompt": "Which word pairs are introduced as additional examples after “cat/cats” and “dog/dogs”?",
+      "options": [
+        "“house/houses” and “mouse/mouses”",
+        "“dove/doves” and “reef/reefs”",
+        "“fish/fishes” and “dish/dishes”",
+        "“walk/walks” and “talk/talks”"
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture explicitly introduces “dove/doves” and “reef/reefs” as additional examples to consider after “cat/cats” and “dog/dogs.”",
+      "source_chunk_ids": [
+        "L1_p26"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q1",
+      "topic": "Lexicon, Morphemes, and Word Structure",
+      "prompt": "What is the lexicon in linguistic knowledge?",
+      "options": [
+        "A list of all sounds that humans can produce",
+        "The written record of a language’s history",
+        "A set of rules for arranging words into sentences",
+        "The mental dictionary containing information about words, including their meanings"
+      ],
+      "correct_option": "D",
+      "explanation": "The lexicon is the mental dictionary, which contains information such as what a word means. The lecture gives the example that the lexicon must contain that “cat” means cat.",
+      "source_chunk_ids": [
+        "L2_p21"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q2",
+      "topic": "Lexicon, Morphemes, and Word Structure",
+      "prompt": "In the word “cats,” how is “-s” classified?",
+      "options": [
+        "C. A free affix",
+        "B. A bound affix",
+        "A. A free root",
+        "D. A bound root"
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture identifies “-s” as an affix and as bound, meaning it cannot stand alone as a word.",
+      "source_chunk_ids": [
+        "L2_p26"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q3",
+      "topic": "Lexicon, Morphemes, and Word Structure",
+      "prompt": "What is morphology primarily the study of?",
+      "options": [
+        "The sounds and meanings stored for individual words in the lexicon",
+        "The historical changes in pronunciation across languages",
+        "The classification of words as nouns, verbs, or adjectives",
+        "The rules governing variability in affixes and how they combine with other parts"
+      ],
+      "correct_option": "D",
+      "explanation": "Morphology is the study of the rules governing variability in affixes, including their forms, positions, and meanings.",
+      "source_chunk_ids": [
+        "L2_p35"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q1",
+      "topic": "Morphological Analysis Across Languages",
+      "prompt": "In the Egyptian Arabic examples, how is the imperative meaning expressed in the verb pattern?",
+      "options": [
+        "By the pattern u - - u -",
+        "By the pattern -aa-i-",
+        "By the prefix ba-",
+        "By the pattern a-a-a-"
+      ],
+      "correct_option": "A",
+      "explanation": "The lecture identifies u - - u - as the Egyptian Arabic imperative pattern, as in uskun ‘live in!’ and udxul ‘enter!’.",
+      "source_chunk_ids": [
+        "L2_p45"
+      ],
+      "purpose": "initial",
+      "flagged": true,
+      "flag_reason": "correct answer has no word overlap with cited sources",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q2",
+      "topic": "Morphological Analysis Across Languages",
+      "prompt": "In the Swahili examples, which morpheme marks past tense?",
+      "options": [
+        "ki-",
+        "li-",
+        "ta-",
+        "ni-"
+      ],
+      "correct_option": "B",
+      "explanation": "The morpheme li- marks past tense, as shown in forms such as nilipata ‘I got’ and walipata ‘they got.’",
+      "source_chunk_ids": [
+        "L2_p41"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q3",
+      "topic": "Morphological Analysis Across Languages",
+      "prompt": "In the Tagalog examples, what grammatical meaning is expressed by reduplication, such as lalangoy ‘will swim’ compared with langoy ‘swim’?",
+      "options": [
+        "Negation",
+        "Past tense",
+        "Future tense",
+        "Plurality"
+      ],
+      "correct_option": "C",
+      "explanation": "The Tagalog examples show reduplicated forms such as lalangoy and kakain translated as ‘will swim’ and ‘will eat,’ indicating future tense.",
+      "source_chunk_ids": [
+        "L2_p47"
+      ],
+      "purpose": "initial",
+      "flagged": true,
+      "flag_reason": "correct answer has no word overlap with cited sources",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q1",
+      "topic": "Allomorphy, Underlying Forms, and Rule Ordering",
+      "prompt": "What is an allomorph?",
+      "options": [
+        "A morpheme that always has exactly the same pronunciation",
+        "A word made up of two unrelated morphemes",
+        "A rule that determines the order of words in a sentence",
+        "A different form that a single morpheme takes when combined with other morphemes"
+      ],
+      "correct_option": "D",
+      "explanation": "An allomorph is a different form that a single morpheme takes when it combines with other morphemes, as illustrated by forms such as -ik and -is.",
+      "source_chunk_ids": [
+        "L3_p8"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q2",
+      "topic": "Allomorphy, Underlying Forms, and Rule Ordering",
+      "prompt": "If a new verb is invented with the form “fleap,” which past-tense form would a speaker most likely assume, according to the lecture?",
+      "options": [
+        "fleaped",
+        "fleaping",
+        "flew",
+        "flept"
+      ],
+      "correct_option": "A",
+      "explanation": "The lecture states that speakers generally assume a default allomorph when no special information is provided; for a verb like “fleap,” the expected past tense is “fleaped,” not “flept.”",
+      "source_chunk_ids": [
+        "L3_p9"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q3",
+      "topic": "Allomorphy, Underlying Forms, and Rule Ordering",
+      "prompt": "Why does the Lardil form for “story” surface as ngalu rather than ngala?",
+      "options": [
+        "The underlying form of “story” is ngala.",
+        "Final u never changes to a in Lardil.",
+        "The rule deleting final k applies before the rule changing final u to a.",
+        "The rule changing final u to a applies before the rule deleting final k."
+      ],
+      "correct_option": "C",
+      "explanation": "The underlying form ngaluk first loses its final k, becoming ngalu; therefore the final-u-to-a rule no longer applies to the original form in the relevant ordering.",
+      "source_chunk_ids": [
+        "L4_p32"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q1",
+      "topic": "Word Classes, Morphological Typology, and Universals",
+      "prompt": "According to the lecture, how can a noun be identified in a sentence?",
+      "options": [
+        "It is a word that must contain more than one morpheme.",
+        "It is a word that must always describe an action.",
+        "It is a word that can grammatically complete “We are talking about the ___.”",
+        "It is a word that can only appear at the beginning of a sentence."
+      ],
+      "correct_option": "C",
+      "explanation": "The lecture defines a noun as a word that goes where nouns go in sentences and gives “We are talking about the ___” as a diagnostic test.",
+      "source_chunk_ids": [
+        "L4_p8"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q2",
+      "topic": "Word Classes, Morphological Typology, and Universals",
+      "prompt": "How are isolating languages characterized in terms of their morphemes?",
+      "options": [
+        "They require all morphemes to be suffixes",
+        "They have few bound morphemes",
+        "They contain only derivational morphemes",
+        "They combine many morphemes into single words"
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture describes isolating languages as having “not many bound morphemes.” Polysynthetic languages are presented as the opposite type.",
+      "source_chunk_ids": [
+        "L4_p11"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q3",
+      "topic": "Word Classes, Morphological Typology, and Universals",
+      "prompt": "What is a characteristic of agglutinative languages?",
+      "options": [
+        "Words cannot contain more than one morpheme",
+        "Several grammatical meanings are fused into one inseparable morpheme",
+        "Morphemes are easily separable from one another",
+        "Morphemes always occur as independent words"
+      ],
+      "correct_option": "C",
+      "explanation": "Agglutinative languages are characterized by morphemes that are easily separable from each other, as illustrated by the Turkish example.",
+      "source_chunk_ids": [
+        "L4_p12"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t09q1",
+      "topic": "Phonetic Articulation and Consonant Classification",
+      "prompt": "What is the place of articulation for the sounds [k], [g], and [ŋ]?",
+      "options": [
+        "Alveolar",
+        "Interdental",
+        "Velar",
+        "Bilabial"
+      ],
+      "correct_option": "C",
+      "explanation": "These sounds are velar because they are produced with the tongue body against the velum, the soft tissue at the back of the mouth.",
+      "source_chunk_ids": [
+        "L5_p10"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t09q2",
+      "topic": "Phonetic Articulation and Consonant Classification",
+      "prompt": "What does “alveolar” mean as a place of articulation?",
+      "options": [
+        "The tongue tip contacts the alveolar ridge just behind the top teeth",
+        "The glottis, or vocal cords, creates the obstruction",
+        "The two lips come together",
+        "The back of the tongue contacts the soft palate"
+      ],
+      "correct_option": "A",
+      "explanation": "Alveolar sounds are produced with the tongue tip against the alveolar ridge, located just behind the top teeth.",
+      "source_chunk_ids": [
+        "L5_p7"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t09q3",
+      "topic": "Phonetic Articulation and Consonant Classification",
+      "prompt": "What does voicing refer to in consonant classification?",
+      "options": [
+        "Where in the mouth the sound is produced",
+        "Whether air passes through the nose",
+        "Whether airflow is completely stopped",
+        "Whether the vocal cords vibrate"
+      ],
+      "correct_option": "D",
+      "explanation": "Voicing refers to whether the vocal cords vibrate. For example, [s] is voiceless while [z] is voiced, even though both are alveolar sounds.",
+      "source_chunk_ids": [
+        "L5_p12"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t10q1",
+      "topic": "Vowel Space and English Vowels",
+      "prompt": "In the English vowel space presented in the lecture, how is [i] in “he’d” classified?",
+      "options": [
+        "High back vowel",
+        "Mid back vowel",
+        "Low front vowel",
+        "High front vowel"
+      ],
+      "correct_option": "D",
+      "explanation": "The lecture places [i] in the high, front part of the vowel space, as in “he’d.”",
+      "source_chunk_ids": [
+        "L5_p32"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t10q2",
+      "topic": "Vowel Space and English Vowels",
+      "prompt": "In the lecture’s English vowel space, which vowel is classified as a high back rounded vowel?",
+      "options": [
+        "[e]",
+        "[æ]",
+        "[u]",
+        "[i]"
+      ],
+      "correct_option": "C",
+      "explanation": "The lecture places [u], as in “who’d,” in the high, back, rounded part of the vowel space. The other options are front or low/mid vowels.",
+      "source_chunk_ids": [
+        "L5_p33"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t10q3",
+      "topic": "Vowel Space and English Vowels",
+      "prompt": "How is the vowel [ɛ] in “head” classified in the English vowel space?",
+      "options": [
+        "Mid front lax vowel",
+        "High front lax vowel",
+        "Mid back rounded vowel",
+        "Low back vowel"
+      ],
+      "correct_option": "A",
+      "explanation": "The lecture places [ɛ] in the mid front position and identifies it as lax, as in “head.”",
+      "source_chunk_ids": [
+        "L5_p35"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    }
+  ],
+  "build": {
+    "model": "gpt-5.6-luna",
+    "level": "basic",
+    "calls": 31,
+    "seconds": 93.1,
+    "date": "2026-11-19"
+  }
+}

@@ -1,0 +1,770 @@
+{
+  "_note": "Real-course fixture. Lecture text is NOT stored: chunks are re-extracted from source_files. Questions are model-generated drafts until 'reviewed' is true.",
+  "source_files": [
+    {
+      "path": "test_slide_docs/ee380_microelectronics/Advanced MOS Topics & Memory Fall 2024.pptx",
+      "sha256": "d91910048747fc162d0d62cf2a5cce167db3b98f6b2a109e956a0d154cc62964",
+      "chunks": 56
+    },
+    {
+      "path": "test_slide_docs/ee380_microelectronics/Amplifiers Fall 2024.pptx",
+      "sha256": "bab90a24579c2d8bcb2c27b57e401d6d45e9286ec1fb5faa76c7940fd653a8aa",
+      "chunks": 73
+    }
+  ],
+  "topics": {
+    "Pseudo-NMOS logic circuits": [
+      "L1_s4",
+      "L1_s5",
+      "L1_s6"
+    ],
+    "Dynamic MOS logic circuits": [
+      "L1_s7",
+      "L1_s8",
+      "L1_s10",
+      "L1_s11",
+      "L1_s12"
+    ],
+    "Pass-transistor logic circuits": [
+      "L1_s16",
+      "L1_s17",
+      "L1_s19",
+      "L1_s20",
+      "L1_s21",
+      "L1_s22",
+      "L1_s23",
+      "L1_s24",
+      "L1_s25",
+      "L1_s26",
+      "L1_s27",
+      "L1_s28",
+      "L1_s30",
+      "L1_s31",
+      "L1_s32",
+      "L1_s33",
+      "L1_s34",
+      "L1_s35",
+      "L1_s36",
+      "L1_s37",
+      "L1_s38",
+      "L1_s39",
+      "L1_s40",
+      "L1_s41",
+      "L1_s42"
+    ],
+    "BJT amplifier configurations": [
+      "L2_s4",
+      "L2_s5",
+      "L2_s6",
+      "L2_s7",
+      "L2_s8",
+      "L2_s10",
+      "L2_s11",
+      "L2_s12",
+      "L2_s13",
+      "L2_s15",
+      "L2_s16",
+      "L2_s17",
+      "L2_s18",
+      "L2_s19",
+      "L2_s20",
+      "L2_s21"
+    ],
+    "BJT amplifier biasing": [
+      "L2_s22",
+      "L2_s23",
+      "L2_s24",
+      "L2_s25",
+      "L2_s26",
+      "L2_s27",
+      "L2_s28",
+      "L2_s29",
+      "L2_s30",
+      "L2_s31"
+    ],
+    "Discrete BJT amplifiers": [
+      "L2_s32",
+      "L2_s33",
+      "L2_s34",
+      "L2_s35",
+      "L2_s36",
+      "L2_s37",
+      "L2_s38",
+      "L2_s39",
+      "L2_s40",
+      "L2_s44",
+      "L2_s45",
+      "L2_s46",
+      "L2_s47",
+      "L2_s48",
+      "L2_s49",
+      "L2_s50",
+      "L2_s51"
+    ],
+    "MOS amplifier configurations": [
+      "L2_s53",
+      "L2_s54",
+      "L2_s55",
+      "L2_s56",
+      "L2_s57",
+      "L2_s60",
+      "L2_s61",
+      "L2_s62",
+      "L2_s63",
+      "L2_s64",
+      "L2_s65"
+    ],
+    "MOS amplifier biasing": [
+      "L2_s66",
+      "L2_s69",
+      "L2_s73",
+      "L2_s74"
+    ],
+    "Discrete MOS amplifiers": [
+      "L2_s75",
+      "L2_s77",
+      "L2_s78",
+      "L2_s80",
+      "L2_s81",
+      "L2_s82",
+      "L2_s83",
+      "L2_s84",
+      "L2_s85",
+      "L2_s87"
+    ],
+    "Latches and flip-flops": [
+      "L1_s44",
+      "L1_s45",
+      "L1_s46",
+      "L1_s47",
+      "L1_s48",
+      "L1_s49",
+      "L1_s50",
+      "L1_s51",
+      "L1_s52",
+      "L1_s53",
+      "L1_s54",
+      "L1_s55",
+      "L1_s56",
+      "L1_s57",
+      "L1_s58",
+      "L1_s59",
+      "L1_s60",
+      "L1_s61",
+      "L1_s62"
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "t01q1",
+      "topic": "Pseudo-NMOS logic circuits",
+      "prompt": "Why is pseudo-NMOS logic particularly suitable for applications in which the output remains high most of the time?",
+      "options": [
+        "It uses a series PMOS network to speed up high-to-low transitions",
+        "It requires more transistors than standard CMOS, improving noise margins",
+        "It dissipates static power only when the output is low",
+        "It eliminates all dynamic power dissipation during switching"
+      ],
+      "correct_option": "C",
+      "explanation": "Pseudo-NMOS uses a permanently-on PMOS pull-up and dissipates static power only in the low-output state, so applications with mostly high outputs can have reasonably low static power dissipation.",
+      "source_chunk_ids": [
+        "L1_s4"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t01q2",
+      "topic": "Pseudo-NMOS logic circuits",
+      "prompt": "Why do pseudo-NMOS NOR gates generally require fewer transistors than their standard CMOS counterparts?",
+      "options": [
+        "They eliminate the NMOS pull-down network entirely.",
+        "They replace the CMOS pull-up network with a single permanently-on PMOS transistor.",
+        "They use only PMOS transistors in the logic gate.",
+        "They require two permanently-on PMOS transistors instead of one."
+      ],
+      "correct_option": "B",
+      "explanation": "Pseudo-NMOS replaces the CMOS pull-up network with a single permanently-on PMOS transistor, reducing the transistor count; the lecture notes that these gates use five transistors versus eight in standard CMOS.",
+      "source_chunk_ids": [
+        "L1_s4",
+        "L1_s6"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t01q3",
+      "topic": "Pseudo-NMOS logic circuits",
+      "prompt": "In a pseudo-NMOS logic gate, when does the gate dissipate static power?",
+      "options": [
+        "Never, because the PMOS pull-up is permanently off",
+        "Only when the output is high",
+        "Only when the output is low",
+        "During every input transition"
+      ],
+      "correct_option": "C",
+      "explanation": "The permanently-on PMOS and conducting NMOS path create a static current path when the output is low, so static power is dissipated in the low-output state.",
+      "source_chunk_ids": [
+        "L1_s4"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q1",
+      "topic": "Dynamic MOS logic circuits",
+      "prompt": "Which statement best describes the fundamental operating principle of dynamic MOS logic circuits?",
+      "options": [
+        "They use only resistors to store logic values and therefore do not require charge refresh.",
+        "They generate logic values exclusively through static current paths and do not depend on node capacitance.",
+        "They rely on stored signal voltages on parasitic capacitances and require a clock with a specified minimum frequency to refresh the charge.",
+        "They operate without clocks by continuously maintaining output levels with a complementary pull-up network."
+      ],
+      "correct_option": "C",
+      "explanation": "Dynamic logic stores signal voltages on parasitic capacitances and requires a clock of sufficient minimum frequency to refresh the charge. These characteristics distinguish it from static logic.",
+      "source_chunk_ids": [
+        "L1_s8"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q2",
+      "topic": "Dynamic MOS logic circuits",
+      "prompt": "Why must a dynamic MOS logic circuit be operated with a clock at or above a specified minimum frequency?",
+      "options": [
+        "To eliminate the need for any capacitance in the circuit",
+        "To ensure that the circuit operates without periodic timing signals",
+        "To refresh the charge stored on parasitic capacitances at circuit nodes",
+        "To provide a permanent pull-up network during both clock phases"
+      ],
+      "correct_option": "C",
+      "explanation": "Dynamic logic stores signal voltages on parasitic capacitances, so the clock must operate frequently enough to refresh the stored charge. This distinguishes it from static logic, which does not require a clock for operation.",
+      "source_chunk_ids": [
+        "L1_s8"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q3",
+      "topic": "Dynamic MOS logic circuits",
+      "prompt": "In a dynamic MOS logic circuit, where are signal voltages primarily stored during operation?",
+      "options": [
+        "On parasitic capacitances at selected circuit nodes",
+        "In a permanent charge-trap memory cell",
+        "In a dedicated inductive storage element",
+        "In the threshold-voltage shifts of the transistors"
+      ],
+      "correct_option": "A",
+      "explanation": "Dynamic logic relies on storing signal voltages on parasitic capacitances at certain circuit nodes, rather than in dedicated memory components.",
+      "source_chunk_ids": [
+        "L1_s8"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q1",
+      "topic": "Pass-transistor logic circuits",
+      "prompt": "When used as a pass-transistor switch, which logic level does an NMOS transistor transmit to the output perfectly?",
+      "options": [
+        "B. The 0-V level, producing a good 0",
+        "A. The VDD level, producing a good 1",
+        "D. Both logic levels equally well",
+        "C. Neither logic level; it always produces an intermediate voltage"
+      ],
+      "correct_option": "A",
+      "explanation": "An NMOS transistor transmits the 0-V level perfectly, producing a “good 0.” It is less effective at passing the VDD level because of threshold-voltage loss.",
+      "source_chunk_ids": [
+        "L1_s30"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q2",
+      "topic": "Pass-transistor logic circuits",
+      "prompt": "Which transistor configurations can be used to implement the switches in pass-transistor logic circuits?",
+      "options": [
+        "A single PMOS transistor only",
+        "A single NMOS transistor or a complementary CMOS transmission gate",
+        "A bipolar junction transistor paired with a diode",
+        "Two NMOS transistors connected in parallel only"
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture states that each switch can be implemented either with a single NMOS transistor or with complementary MOS transistors in a CMOS transmission-gate configuration.",
+      "source_chunk_ids": [
+        "L1_s17"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q3",
+      "topic": "Pass-transistor logic circuits",
+      "prompt": "Which type of switch is specifically discussed for use in pass-transistor logic circuits in the lecture?",
+      "options": [
+        "CMOS transmission gate",
+        "Dynamic latch",
+        "Schmitt-trigger inverter",
+        "Open-drain inverter"
+      ],
+      "correct_option": "A",
+      "explanation": "The lecture section titled “The Use of CMOS Transmission Gates as Switches” identifies CMOS transmission gates as switches used in this context.",
+      "source_chunk_ids": [
+        "L1_s32"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q1",
+      "topic": "BJT amplifier configurations",
+      "prompt": "Which BJT amplifier configuration is also known as the emitter-follower amplifier?",
+      "options": [
+        "Common-gate (CG)",
+        "Common-base (CB)",
+        "Common-emitter (CE)",
+        "Common-collector (CC)"
+      ],
+      "correct_option": "D",
+      "explanation": "The common-collector (CC) configuration is also called the emitter-follower amplifier, as stated in the lecture material.",
+      "source_chunk_ids": [
+        "L2_s13"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q2",
+      "topic": "BJT amplifier configurations",
+      "prompt": "Which combination of characteristics best describes a common-emitter (CE) BJT amplifier?",
+      "options": [
+        "High input resistance, high gain, and moderate to high output resistance",
+        "Low input resistance, unity gain, and near-zero output resistance",
+        "Moderate to low input resistance, high gain, and moderate to high output resistance",
+        "High input resistance, low gain, and low output resistance"
+      ],
+      "correct_option": "C",
+      "explanation": "The lecture states that a common-emitter amplifier has moderate to low input resistance, high gain, and moderate to high output resistance.",
+      "source_chunk_ids": [
+        "L2_s7"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q3",
+      "topic": "BJT amplifier configurations",
+      "prompt": "In a common-collector (CC) BJT amplifier, how does the emitter signal voltage relate to the input signal voltage at the base?",
+      "options": [
+        "It is inverted relative to the base voltage with large gain",
+        "It remains constant regardless of the base voltage",
+        "It is zero because the collector is common",
+        "It follows the base voltage with approximately unity gain"
+      ],
+      "correct_option": "D",
+      "explanation": "The lecture states that in a common-collector amplifier, the signal voltage at the emitter follows the input voltage at the base and that the gain is unity.",
+      "source_chunk_ids": [
+        "L2_s12"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q1",
+      "topic": "BJT amplifier biasing",
+      "prompt": "Which biasing method is identified in the lecture as the “Classical Discrete-Circuit Bias Arrangement”?",
+      "options": [
+        "Constant-current-source biasing",
+        "Two-power-supply biasing",
+        "Voltage-divider, or four-resistor, biasing",
+        "Collector-to-base feedback-resistor biasing"
+      ],
+      "correct_option": "C",
+      "explanation": "The lecture identifies the classical discrete-circuit bias arrangement as voltage-divider, or four-resistor, biasing (L2_s25).",
+      "source_chunk_ids": [
+        "L2_s25"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q2",
+      "topic": "BJT amplifier biasing",
+      "prompt": "Which biasing approach is explicitly identified in the lecture as using a constant-current source?",
+      "options": [
+        "A two-power-supply version",
+        "Large-range biasing",
+        "Biasing using a constant-current source",
+        "Voltage-divider, or 4-resistor biasing"
+      ],
+      "correct_option": "C",
+      "explanation": "The lecture includes a section titled “Biasing Using a Constant-Current Source,” directly identifying this approach.",
+      "source_chunk_ids": [
+        "L2_s31"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q3",
+      "topic": "BJT amplifier biasing",
+      "prompt": "Which BJT amplifier biasing method uses a resistor connected from the collector to the base to provide feedback?",
+      "options": [
+        "Two-power-supply version of the classical bias arrangement",
+        "Collector-to-base feedback-resistor biasing",
+        "Constant-current-source biasing",
+        "Voltage-divider (four-resistor) biasing"
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture identifies “Biasing Using a Collector-to-Base Feedback Resistor” as a distinct BJT amplifier biasing method.",
+      "source_chunk_ids": [
+        "L2_s22",
+        "L2_s30"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q1",
+      "topic": "Discrete BJT amplifiers",
+      "prompt": "Which BJT amplifier configuration is also called the emitter follower?",
+      "options": [
+        "Voltage-divider amplifier",
+        "Common-collector (CC) amplifier",
+        "Common-emitter (CE) amplifier",
+        "Common-base (CB) amplifier"
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture identifies the emitter follower as the common-collector (CC) amplifier configuration.",
+      "source_chunk_ids": [
+        "L2_s32",
+        "L2_s49"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q2",
+      "topic": "Discrete BJT amplifiers",
+      "prompt": "Which BJT amplifier configuration is explicitly designated as the common-base (CB) amplifier?",
+      "options": [
+        "Constant-current-source amplifier",
+        "Common-base amplifier",
+        "Common-emitter amplifier",
+        "Emitter follower"
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture identifies the common-base configuration as the “Common-Base (CB) Amplifier.”",
+      "source_chunk_ids": [
+        "L2_s44"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q3",
+      "topic": "Discrete BJT amplifiers",
+      "prompt": "Which aspect of discrete BJT amplifier behavior is specifically addressed in Section 6.8.6?",
+      "options": [
+        "The amplifier frequency response",
+        "The common-base amplifier",
+        "The emitter follower",
+        "The common-emitter amplifier"
+      ],
+      "correct_option": "A",
+      "explanation": "Section 6.8.6 is titled “The Amplifier Frequency Response,” so it specifically addresses how amplifier response varies with frequency.",
+      "source_chunk_ids": [
+        "L2_s51"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q1",
+      "topic": "MOS amplifier configurations",
+      "prompt": "Which MOS amplifier configuration is also known as the source follower because the source voltage follows the gate input voltage?",
+      "options": [
+        "Common-source (CS)",
+        "Common-base (CB)",
+        "Common-gate (CG)",
+        "Common-drain (CD)"
+      ],
+      "correct_option": "D",
+      "explanation": "The common-drain (CD) amplifier is called a source follower because the voltage at its source terminal follows the gate input voltage.",
+      "source_chunk_ids": [
+        "L2_s62"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q2",
+      "topic": "MOS amplifier configurations",
+      "prompt": "In a common-gate (CG) MOS amplifier, where is the signal input applied?",
+      "options": [
+        "Between the source and gate",
+        "Between the gate and source",
+        "Between the gate and drain",
+        "Between the drain and source"
+      ],
+      "correct_option": "A",
+      "explanation": "The common-gate configuration is identified by signal input at the source while the gate is the common terminal. The lecture lists the CG amplifier and its source-and-gate signal-input arrangement.",
+      "source_chunk_ids": [
+        "L2_s54",
+        "L2_s61"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q3",
+      "topic": "MOS amplifier configurations",
+      "prompt": "Which combination of characteristics best describes a discrete common-source (CS) MOS amplifier?",
+      "options": [
+        "High input resistance, negative gain, and zero output resistance",
+        "Low input resistance, high gain, and moderate-to-high output resistance",
+        "Low input resistance, unity gain, and zero output resistance",
+        "High input resistance, high gain, and moderate-to-high output resistance"
+      ],
+      "correct_option": "D",
+      "explanation": "The lecture states that a discrete CS amplifier has infinite (high) input resistance, high gain, and moderate-to-high output resistance.",
+      "source_chunk_ids": [
+        "L2_s56"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q1",
+      "topic": "MOS amplifier biasing",
+      "prompt": "According to the lecture, which biasing scheme is identified as the most effective for a MOSFET amplifier?",
+      "options": [
+        "Constant-current-source biasing",
+        "Voltage-divider biasing",
+        "Four-resistor biasing without feedback",
+        "Drain-to-gate feedback resistor biasing"
+      ],
+      "correct_option": "A",
+      "explanation": "The lecture states that the most effective scheme for biasing a MOSFET amplifier is the one using a constant-current source.",
+      "source_chunk_ids": [
+        "L2_s74"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q2",
+      "topic": "MOS amplifier biasing",
+      "prompt": "Which MOS amplifier biasing method is specifically described as using a feedback resistor connected from the drain to the gate?",
+      "options": [
+        "Voltage-divider biasing",
+        "Drain-to-gate feedback-resistor biasing",
+        "Constant-current-source biasing",
+        "Source-follower biasing"
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture identifies a MOS amplifier biasing method called “Biasing Using a Drain-to-Gate Feedback Resistor.”",
+      "source_chunk_ids": [
+        "L2_s73"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q3",
+      "topic": "MOS amplifier biasing",
+      "prompt": "According to the lecture, which biasing approach is described as the most effective for a MOSFET amplifier?",
+      "options": [
+        "Constant-current-source biasing",
+        "Zero-bias configuration",
+        "Drain-to-gate feedback-resistor biasing",
+        "Voltage-divider (four-resistor) biasing"
+      ],
+      "correct_option": "A",
+      "explanation": "The lecture explicitly states that the most effective scheme for biasing a MOSFET amplifier uses a constant-current source.",
+      "source_chunk_ids": [
+        "L2_s74"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t09q1",
+      "topic": "Discrete MOS amplifiers",
+      "prompt": "Which set of characteristics best describes a MOS source-follower (common-drain) amplifier?",
+      "options": [
+        "Approximately unity voltage gain, low input resistance, and high output resistance",
+        "Approximately unity voltage gain, high input resistance, and low output resistance",
+        "High voltage gain, low input resistance, and high output resistance",
+        "Approximately zero voltage gain, high input resistance, and high output resistance"
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture states that common-drain amplifiers provide a voltage gain of approximately 1, high input resistance, and low output resistance.",
+      "source_chunk_ids": [
+        "L2_s82"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t09q2",
+      "topic": "Discrete MOS amplifiers",
+      "prompt": "Which MOS amplifier topology is also known as the common-drain (CD) amplifier?",
+      "options": [
+        "Common-source amplifier",
+        "Common-collector amplifier",
+        "Source follower",
+        "Common-gate amplifier"
+      ],
+      "correct_option": "C",
+      "explanation": "The lecture identifies the source follower as the CD (common-drain) amplifier. The common-source and common-gate amplifiers are separate MOS amplifier topologies.",
+      "source_chunk_ids": [
+        "L2_s83",
+        "L2_s84"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t09q3",
+      "topic": "Discrete MOS amplifiers",
+      "prompt": "In a discrete MOS source-follower amplifier, which terminal serves as the common terminal between the input and output when the drain is bypassed to ground by a capacitor?",
+      "options": [
+        "The body",
+        "The gate",
+        "The drain",
+        "The source"
+      ],
+      "correct_option": "C",
+      "explanation": "The drain is bypassed directly to ground by capacitor C2, making it the common terminal between the input and output.",
+      "source_chunk_ids": [
+        "L2_s82"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t10q1",
+      "topic": "Latches and flip-flops",
+      "prompt": "Which statement correctly describes the operating points of a bistable latch?",
+      "options": [
+        "The latch has two stable operating points, while a small disturbance at the unstable point drives it toward one of them.",
+        "Both operating points are unstable, so the latch cannot retain data.",
+        "A disturbance at the unstable point leaves the latch there indefinitely.",
+        "The latch has one stable operating point and one unstable operating point, corresponding to stored 0 and 1."
+      ],
+      "correct_option": "A",
+      "explanation": "A bistable latch can remain indefinitely at either of two stable operating points. A small disturbance at the unstable point initiates regeneration that drives the circuit toward one of the stable points.",
+      "source_chunk_ids": [
+        "L1_s47"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t10q2",
+      "topic": "Latches and flip-flops",
+      "prompt": "What happens in a rising-edge-triggered D flip-flop when the clock goes high?",
+      "options": [
+        "It acquires the logic level that was on the D input just before the rising edge.",
+        "It continuously follows the D input for the entire time the clock is high.",
+        "It changes state only when both set and reset inputs are high.",
+        "It ignores the D input and retains its previous state whenever the clock rises."
+      ],
+      "correct_option": "A",
+      "explanation": "A rising-edge-triggered D flip-flop acquires the logic level present on the D line just before the clock’s rising edge, rather than continuously tracking D.",
+      "source_chunk_ids": [
+        "L1_s57"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t10q3",
+      "topic": "Latches and flip-flops",
+      "prompt": "What is the state of a D flip-flop while the clock is low?",
+      "options": [
+        "It continuously follows changes on the D input",
+        "It is in the memory or rest state, so changes on D have no effect",
+        "It is forced to logic 0",
+        "It is forced to logic 1"
+      ],
+      "correct_option": "B",
+      "explanation": "When the clock is low, the D flip-flop is in its memory or rest state, and signal changes on the D input do not affect its state.",
+      "source_chunk_ids": [
+        "L1_s58"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    }
+  ],
+  "build": {
+    "model": "gpt-5.6-luna",
+    "calls": 31,
+    "seconds": 85.9,
+    "date": "2026-11-19"
+  }
+}

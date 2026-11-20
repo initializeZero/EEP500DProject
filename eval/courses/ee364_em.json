@@ -1,0 +1,1198 @@
+{
+  "_note": "Real-course fixture. Lecture text is NOT stored: chunks are re-extracted from source_files. Questions are model-generated drafts until 'reviewed' is true.",
+  "source_files": [
+    {
+      "path": "test_slide_docs/ee364_em/Ch 1 Introduction Waves and Phasors Class notes Sp2025 (1).pdf",
+      "sha256": "41b517fe07b964df299caef5c97b9ff9ad4fa3610e248f7b7c5cec3040253765",
+      "chunks": 43
+    },
+    {
+      "path": "test_slide_docs/ee364_em/Ch 2 Transmission Lines Class Notes PPT Sp2024.pdf",
+      "sha256": "37bbf66f72453f24c2db5d04004f7ed878c24c58c0c21b35564bdc3d24998849",
+      "chunks": 77
+    },
+    {
+      "path": "test_slide_docs/ee364_em/Ch 4 Electrostatics Class notes PPT Sp2025.pdf",
+      "sha256": "378263cad104c578425993d0ed79b4511925ea00f0762de0c9b8c7100b5c991a",
+      "chunks": 71
+    },
+    {
+      "path": "test_slide_docs/ee364_em/Ch 5 Magnetostatics Class notes PPT Spring2024.pdf",
+      "sha256": "300056fd0a272ed40da3cc05f58a3da37d8a471b46673d6dfbc23533a69979a9",
+      "chunks": 69
+    },
+    {
+      "path": "test_slide_docs/ee364_em/Ch 7 Plane Wave Propagation Class Notes PPT Spring2025.pdf",
+      "sha256": "431f9067e3662c38529fd91264596b8973f76ed1609458e6391342db79b886e7",
+      "chunks": 73
+    }
+  ],
+  "topics": {
+    "Electromagnetics foundations and units": [
+      "L1_p2",
+      "L1_p3",
+      "L1_p4",
+      "L1_p5",
+      "L1_p6",
+      "L1_p7",
+      "L1_p8",
+      "L1_p9",
+      "L1_p10",
+      "L1_p11",
+      "L1_p12",
+      "L1_p14",
+      "L1_p15",
+      "L1_p16",
+      "L1_p17",
+      "L1_p18"
+    ],
+    "Traveling waves": [
+      "L1_p19",
+      "L1_p22",
+      "L1_p24",
+      "L1_p25",
+      "L1_p26",
+      "L1_p27",
+      "L1_p28",
+      "L1_p29",
+      "L1_p30",
+      "L1_p31",
+      "L1_p32",
+      "L1_p33",
+      "L1_p34",
+      "L1_p35",
+      "L1_p37",
+      "L1_p38",
+      "L1_p40"
+    ],
+    "Complex numbers and phasors": [
+      "L1_p41",
+      "L1_p43",
+      "L1_p44",
+      "L1_p45",
+      "L1_p46",
+      "L1_p47",
+      "L1_p48"
+    ],
+    "Transmission-line fundamentals": [
+      "L2_p2",
+      "L2_p3",
+      "L2_p4",
+      "L2_p5",
+      "L2_p6",
+      "L2_p7",
+      "L2_p8",
+      "L2_p9",
+      "L2_p12",
+      "L2_p13",
+      "L2_p14",
+      "L2_p16",
+      "L2_p17",
+      "L2_p18",
+      "L2_p19",
+      "L2_p20",
+      "L2_p21",
+      "L2_p22",
+      "L2_p23",
+      "L2_p24"
+    ],
+    "Microstrip and lossless lines": [
+      "L2_p25",
+      "L2_p26",
+      "L2_p27",
+      "L2_p28",
+      "L2_p29",
+      "L2_p30",
+      "L2_p31",
+      "L2_p32",
+      "L2_p34",
+      "L2_p35"
+    ],
+    "Reflection and standing waves": [
+      "L2_p36",
+      "L2_p37",
+      "L2_p38",
+      "L2_p39",
+      "L2_p40",
+      "L2_p41",
+      "L2_p42",
+      "L2_p43",
+      "L2_p44",
+      "L2_p45",
+      "L2_p46",
+      "L2_p47",
+      "L2_p48",
+      "L2_p49",
+      "L2_p50",
+      "L2_p51"
+    ],
+    "Transmission-line impedance and power": [
+      "L2_p53",
+      "L2_p54",
+      "L2_p55",
+      "L2_p56",
+      "L2_p57",
+      "L2_p58",
+      "L2_p59",
+      "L2_p60",
+      "L2_p61",
+      "L2_p62",
+      "L2_p63",
+      "L2_p64",
+      "L2_p65",
+      "L2_p66",
+      "L2_p67",
+      "L2_p68",
+      "L2_p69",
+      "L2_p71",
+      "L2_p72",
+      "L2_p73",
+      "L2_p74",
+      "L2_p76",
+      "L2_p77",
+      "L2_p78",
+      "L2_p79",
+      "L2_p80"
+    ],
+    "Electrostatic charge and fields": [
+      "L3_p4",
+      "L3_p5",
+      "L3_p6",
+      "L3_p7",
+      "L3_p8",
+      "L3_p9",
+      "L3_p11",
+      "L3_p12",
+      "L3_p13",
+      "L3_p14",
+      "L3_p15",
+      "L3_p16",
+      "L3_p17",
+      "L3_p18"
+    ],
+    "Gauss law and electric potential": [
+      "L3_p19",
+      "L3_p20",
+      "L3_p21",
+      "L3_p22",
+      "L3_p23",
+      "L3_p24",
+      "L3_p25",
+      "L3_p26",
+      "L3_p27",
+      "L3_p29",
+      "L3_p30",
+      "L3_p31",
+      "L3_p32",
+      "L3_p33",
+      "L3_p34",
+      "L3_p35",
+      "L3_p36",
+      "L3_p37"
+    ],
+    "Conductors, dielectrics, and capacitance": [
+      "L3_p39",
+      "L3_p40",
+      "L3_p41",
+      "L3_p42",
+      "L3_p43",
+      "L3_p44",
+      "L3_p45",
+      "L3_p46",
+      "L3_p48",
+      "L3_p49",
+      "L3_p50",
+      "L3_p51",
+      "L3_p52",
+      "L3_p53",
+      "L3_p54",
+      "L3_p55",
+      "L3_p57",
+      "L3_p58",
+      "L3_p59",
+      "L3_p60",
+      "L3_p61",
+      "L3_p62"
+    ],
+    "Electric boundary conditions": [
+      "L3_p63",
+      "L3_p64",
+      "L3_p65",
+      "L3_p67",
+      "L3_p68",
+      "L3_p69",
+      "L3_p70",
+      "L3_p71",
+      "L3_p72"
+    ],
+    "Magnetostatics and magnetic materials": [
+      "L4_p2",
+      "L4_p3",
+      "L4_p5",
+      "L4_p6",
+      "L4_p7",
+      "L4_p8",
+      "L4_p9",
+      "L4_p10",
+      "L4_p11",
+      "L4_p12",
+      "L4_p13",
+      "L4_p15",
+      "L4_p16",
+      "L4_p17",
+      "L4_p18",
+      "L4_p20",
+      "L4_p21",
+      "L4_p22",
+      "L4_p23",
+      "L4_p24",
+      "L4_p25",
+      "L4_p26",
+      "L4_p27",
+      "L4_p28",
+      "L4_p29",
+      "L4_p30",
+      "L4_p31",
+      "L4_p32",
+      "L4_p34",
+      "L4_p35",
+      "L4_p36",
+      "L4_p37",
+      "L4_p38",
+      "L4_p39",
+      "L4_p40",
+      "L4_p41",
+      "L4_p42",
+      "L4_p43",
+      "L4_p44",
+      "L4_p45",
+      "L4_p46",
+      "L4_p47",
+      "L4_p48",
+      "L4_p49",
+      "L4_p50",
+      "L4_p51",
+      "L4_p53",
+      "L4_p54",
+      "L4_p55",
+      "L4_p56",
+      "L4_p57",
+      "L4_p58",
+      "L4_p59"
+    ],
+    "Inductance and magnetic energy": [
+      "L4_p60",
+      "L4_p61",
+      "L4_p62",
+      "L4_p63",
+      "L4_p65",
+      "L4_p66",
+      "L4_p67",
+      "L4_p68",
+      "L4_p69",
+      "L4_p70",
+      "L4_p72"
+    ],
+    "Plane-wave propagation and polarization": [
+      "L5_p2",
+      "L5_p3",
+      "L5_p4",
+      "L5_p5",
+      "L5_p6",
+      "L5_p7",
+      "L5_p8",
+      "L5_p9",
+      "L5_p10",
+      "L5_p11",
+      "L5_p12",
+      "L5_p13",
+      "L5_p14",
+      "L5_p15",
+      "L5_p16",
+      "L5_p17",
+      "L5_p19",
+      "L5_p20",
+      "L5_p21",
+      "L5_p22",
+      "L5_p23",
+      "L5_p24",
+      "L5_p25",
+      "L5_p26",
+      "L5_p27",
+      "L5_p28",
+      "L5_p29",
+      "L5_p30",
+      "L5_p31",
+      "L5_p32",
+      "L5_p33",
+      "L5_p34",
+      "L5_p35",
+      "L5_p37",
+      "L5_p38",
+      "L5_p39",
+      "L5_p40",
+      "L5_p41",
+      "L5_p42",
+      "L5_p43",
+      "L5_p44",
+      "L5_p47",
+      "L5_p48",
+      "L5_p49",
+      "L5_p50",
+      "L5_p51",
+      "L5_p52",
+      "L5_p53",
+      "L5_p54",
+      "L5_p55",
+      "L5_p56",
+      "L5_p58",
+      "L5_p59",
+      "L5_p60",
+      "L5_p61",
+      "L5_p62",
+      "L5_p63",
+      "L5_p64",
+      "L5_p65",
+      "L5_p66",
+      "L5_p67",
+      "L5_p68",
+      "L5_p69",
+      "L5_p70",
+      "L5_p71",
+      "L5_p72",
+      "L5_p74",
+      "L5_p75"
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "t01q1",
+      "topic": "Electromagnetics foundations and units",
+      "prompt": "What is the SI unit of the electrical permittivity of free space, ε₀?",
+      "options": [
+        "C",
+        "N/C",
+        "Wb/m²",
+        "F/m"
+      ],
+      "correct_option": "D",
+      "explanation": "The lecture identifies ε₀ as the electrical permittivity of free space and gives its unit as farads per meter (F/m).",
+      "source_chunk_ids": [
+        "L1_p7"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t01q2",
+      "topic": "Electromagnetics foundations and units",
+      "prompt": "According to the principle of linear superposition, how is the total electric field at a point due to multiple charges determined?",
+      "options": [
+        "By adding the magnitudes of the individual fields without regard to direction",
+        "By using only the field produced by the nearest charge",
+        "By taking the scalar average of the fields from all charges",
+        "By taking the vector sum of the fields due to the individual charges"
+      ],
+      "correct_option": "D",
+      "explanation": "The lecture states that the total electric field due to many charges equals the vector sum of the electric fields produced by the individual charges.",
+      "source_chunk_ids": [
+        "L1_p11"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t01q3",
+      "topic": "Electromagnetics foundations and units",
+      "prompt": "Under what condition does a charged particle experience a magnetic force in a magnetic flux density field?",
+      "options": [
+        "When the charge is moving with a velocity that is not parallel or antiparallel to the magnetic field",
+        "Only when the charge is stationary",
+        "Only when the charge is moving parallel to the magnetic field",
+        "Whenever the charge is present, regardless of its motion"
+      ],
+      "correct_option": "A",
+      "explanation": "The lecture states that a charge experiences magnetic force only if it is in motion and its velocity is not parallel or antiparallel to the magnetic flux density B. This follows from the force relation Fₘ = q′v × B.",
+      "source_chunk_ids": [
+        "L1_p15"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q1",
+      "topic": "Traveling waves",
+      "prompt": "In which direction does the sinusoidal wave y(x,t) = A cos(ωt − βx + ψ) propagate?",
+      "options": [
+        "It does not propagate; it is a standing wave",
+        "The positive x direction",
+        "The direction cannot be determined without knowing A",
+        "The negative x direction"
+      ],
+      "correct_option": "B",
+      "explanation": "The time term is positive and the x term is negative, so the wave travels in the positive x direction according to the sign rule for traveling waves.",
+      "source_chunk_ids": [
+        "L1_p30",
+        "L1_p33"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q2",
+      "topic": "Traveling waves",
+      "prompt": "For a sinusoidal traveling wave with wavelength λ, how is the phase propagation constant β related to λ?",
+      "options": [
+        "β = λ/(2π)",
+        "β = 2πλ",
+        "β = 1/(2πλ)",
+        "β = 2π/λ"
+      ],
+      "correct_option": "D",
+      "explanation": "The lecture defines the spatial frequency or wavenumber as β = 2π/λ, where λ is the spatial wavelength.",
+      "source_chunk_ids": [
+        "L1_p25"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q3",
+      "topic": "Traveling waves",
+      "prompt": "A traveling wave has a frequency of 50 Hz and a wavelength of 2 m. What is its phase velocity?",
+      "options": [
+        "52 m/s",
+        "200 m/s",
+        "100 m/s",
+        "25 m/s"
+      ],
+      "correct_option": "C",
+      "explanation": "The phase velocity is given by v_p = λf. Thus, v_p = (2 m)(50 Hz) = 100 m/s.",
+      "source_chunk_ids": [
+        "L1_p26"
+      ],
+      "purpose": "initial",
+      "flagged": true,
+      "flag_reason": "correct answer has no word overlap with cited sources",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q1",
+      "topic": "Complex numbers and phasors",
+      "prompt": "Given the time-domain current i(t) = 2 cos(ωt + π/6) A, what is its phasor representation using polar form?",
+      "options": [
+        "2∠−30° A",
+        "2∠30° A",
+        "2∠60° A",
+        "2∠150° A"
+      ],
+      "correct_option": "B",
+      "explanation": "For a cosine waveform, the phasor magnitude is the amplitude and its phase is the cosine phase angle. Since π/6 = 30°, the phasor is 2∠30° A.",
+      "source_chunk_ids": [
+        "L1_p44"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q2",
+      "topic": "Complex numbers and phasors",
+      "prompt": "Given the phasor current \\(\\tilde{I} = -3 + j2\\) A, which is the corresponding time-domain current?",
+      "options": [
+        "A. \\(i(t)=3.61\\cos(\\omega t+146.31^\\circ)\\) A",
+        "C. \\(i(t)=5\\cos(\\omega t+146.31^\\circ)\\) A",
+        "D. \\(i(t)=3.61\\sin(\\omega t+146.31^\\circ)\\) A",
+        "B. \\(i(t)=3.61\\cos(\\omega t-146.31^\\circ)\\) A"
+      ],
+      "correct_option": "A",
+      "explanation": "The phasor \\(-3+j2\\) has magnitude \\(3.61\\) and phase angle \\(146.31^\\circ\\), so its time-domain form is \\(3.61\\cos(\\omega t+146.31^\\circ)\\) A.",
+      "source_chunk_ids": [
+        "L1_p44"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q3",
+      "topic": "Complex numbers and phasors",
+      "prompt": "For the scalar wave E(z,t) = 2cos(ωt + 7.4z + π/6), which expression is its phasor Ẽ(z)?",
+      "options": [
+        "C. 2e^{-j(7.4z + 30°)}",
+        "B. 2e^{j(ωt + 7.4z + 30°)}",
+        "D. 2cos(7.4z + 30°)",
+        "A. 2e^{j(7.4z + 30°)}"
+      ],
+      "correct_option": "D",
+      "explanation": "The phasor is time-independent, so it excludes the factor involving ωt. The lecture gives Ẽ(z) = 2e^{j(7.4z + 30°)} for this wave.",
+      "source_chunk_ids": [
+        "L1_p46"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q1",
+      "topic": "Transmission-line fundamentals",
+      "prompt": "When can transmission-line effects generally be ignored?",
+      "options": [
+        "When the line length is very small compared with the wavelength",
+        "When the line length is much greater than the wavelength",
+        "When the source frequency is greater than 1 GHz",
+        "When the line has a characteristic impedance of 50 Ω"
+      ],
+      "correct_option": "A",
+      "explanation": "Transmission-line effects may be ignored when the ratio of line length to wavelength is very small; they should not be ignored when l/λ ≥ 0.01. (L2_p5)",
+      "source_chunk_ids": [
+        "L2_p5"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q2",
+      "topic": "Transmission-line fundamentals",
+      "prompt": "For a fixed source frequency, how does the wavelength of an electromagnetic wave in a semiconductor compare with its wavelength in air, according to the lecture material?",
+      "options": [
+        "It is unchanged because wavelength depends only on frequency",
+        "It is shorter because the wave velocity is lower in the semiconductor",
+        "It becomes zero because the wave cannot propagate in a semiconductor",
+        "It is longer because the semiconductor increases wave velocity"
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture states that wavelength is proportional to propagation velocity for a given frequency and that velocity is lower in materials than in air or vacuum. Therefore, the wavelength is shorter in a semiconductor; for example, it decreases from 3 cm in air to 1 cm in the cited semiconductor example.",
+      "source_chunk_ids": [
+        "L2_p6"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q3",
+      "topic": "Transmission-line fundamentals",
+      "prompt": "According to the lecture material, what conditions define a lossless transmission line?",
+      "options": [
+        "Equal resistance and conductance per unit length, so R′ = G′",
+        "Finite conductor conductivity and a dielectric with zero conductance, so R′ > 0 and G′ = 0",
+        "Perfect conductors and a lossless dielectric medium, so R′ = 0 and G′ = 0",
+        "Perfect conductors and a dielectric with finite conductivity, so R′ = 0 and G′ > 0"
+      ],
+      "correct_option": "C",
+      "explanation": "A lossless line has perfect conductors (σc = ∞) and a lossless dielectric (σ = 0), which implies R′ = 0 and G′ = 0.",
+      "source_chunk_ids": [
+        "L2_p20"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q1",
+      "topic": "Microstrip and lossless lines",
+      "prompt": "Which condition defines a lossless transmission line, and what is the resulting nature of its characteristic impedance?",
+      "options": [
+        "Perfect conductors and a lossless dielectric, giving R′ = G′ = 0 and a real characteristic impedance",
+        "Finite-conductivity conductors and a lossy dielectric, giving a complex characteristic impedance",
+        "Finite-conductivity conductors and a lossless dielectric, giving R′ > 0 but G′ = 0 and a complex characteristic impedance",
+        "Perfect conductors and a lossy dielectric, giving R′ = 0 but G′ > 0 and a purely imaginary characteristic impedance"
+      ],
+      "correct_option": "A",
+      "explanation": "A lossless line has perfect conductors and a lossless dielectric, so R′ = G′ = 0. Its characteristic impedance is therefore real rather than complex.",
+      "source_chunk_ids": [
+        "L2_p34"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q2",
+      "topic": "Microstrip and lossless lines",
+      "prompt": "For a lossless transmission line with relative permittivity εr, how is the wavelength λ related to the free-space wavelength λ0?",
+      "options": [
+        "λ = εrλ0",
+        "λ = λ0/√εr",
+        "λ = λ0/εr",
+        "λ = √εr λ0"
+      ],
+      "correct_option": "B",
+      "explanation": "For a lossless transmission line, the lecture gives λ = λ0/√εr, where λ0 = c/f is the wavelength in air.",
+      "source_chunk_ids": [
+        "L2_p35"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q3",
+      "topic": "Microstrip and lossless lines",
+      "prompt": "For a microstrip line, which set of quantities is used to calculate the characteristic impedance and other propagation parameters?",
+      "options": [
+        "Conductor conductivity σc, dielectric conductivity σ, and frequency only",
+        "Strip width w, propagation constant β, and phase velocity vp",
+        "Relative permittivity εr, substrate thickness h, and strip width w",
+        "Characteristic impedance Z0, wavelength λ, and attenuation constant α"
+      ],
+      "correct_option": "C",
+      "explanation": "The lecture states that Z0 and other propagation parameters are computed when εr, h, and w are given.",
+      "source_chunk_ids": [
+        "L2_p28"
+      ],
+      "purpose": "initial",
+      "flagged": true,
+      "flag_reason": "correct answer has no word overlap with cited sources",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q1",
+      "topic": "Reflection and standing waves",
+      "prompt": "On a transmission line with standing waves, what is the relationship between the locations of voltage and current extrema?",
+      "options": [
+        "Voltage maxima and current minima occur only at the load.",
+        "Voltage maxima occur at the same locations as current maxima.",
+        "Voltage maxima occur at locations of current minima, and voltage minima occur at locations of current maxima.",
+        "Voltage and current extrema are unrelated."
+      ],
+      "correct_option": "C",
+      "explanation": "The lecture states that voltage maxima correspond to current minima, and voltage minima correspond to current maxima on the line.",
+      "source_chunk_ids": [
+        "L2_p46"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q2",
+      "topic": "Reflection and standing waves",
+      "prompt": "For a transmission line with a matched load, where ZL = Z0, what is the voltage standing-wave ratio (VSWR)?",
+      "options": [
+        "A. 0",
+        "D. It depends on the phase of the reflection coefficient",
+        "B. 1",
+        "C. Infinity"
+      ],
+      "correct_option": "C",
+      "explanation": "For a matched load, the reflection coefficient is Γ = 0, which gives a VSWR of S = 1. This indicates no mismatch between the load and the transmission line.",
+      "source_chunk_ids": [
+        "L2_p47"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q3",
+      "topic": "Reflection and standing waves",
+      "prompt": "For a transmission line terminated in a matched load, where ZL = Z0, what is the voltage reflection coefficient Γ?",
+      "options": [
+        "Γ = 0",
+        "Γ = 1",
+        "Γ = j",
+        "Γ = -1"
+      ],
+      "correct_option": "A",
+      "explanation": "A matched line has ZL = Z0, which means the voltage reflection coefficient is Γ = 0. Thus, no voltage wave is reflected from the load.",
+      "source_chunk_ids": [
+        "L2_p40"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q1",
+      "topic": "Transmission-line impedance and power",
+      "prompt": "A lossless transmission line has characteristic impedance Z0 = 50 Ω and is terminated with a load ZL = 100 Ω. What is the input impedance when the line length is λ/4?",
+      "options": [
+        "200 Ω",
+        "25 Ω",
+        "12.5 Ω",
+        "50 Ω"
+      ],
+      "correct_option": "B",
+      "explanation": "For a quarter-wavelength line, the input impedance is Zin = Z0²/ZL. Thus, Zin = 50²/100 = 25 Ω.",
+      "source_chunk_ids": [
+        "L2_p71"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q2",
+      "topic": "Transmission-line impedance and power",
+      "prompt": "For an open-circuited lossless transmission line, what is the voltage reflection coefficient at the load?",
+      "options": [
+        "D. Infinite",
+        "A. -1",
+        "B. 0",
+        "C. +1"
+      ],
+      "correct_option": "D",
+      "explanation": "An open-circuited line has a voltage reflection coefficient Γ = +1, as stated in the lecture material. The associated standing-wave ratio is infinite.",
+      "source_chunk_ids": [
+        "L2_p67"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q3",
+      "topic": "Transmission-line impedance and power",
+      "prompt": "For a lossless transmission line with an incident average power of 100 mW and a load reflection coefficient magnitude |Γ| = 0.4, what is the average reflected power?",
+      "options": [
+        "40 mW",
+        "60 mW",
+        "16 mW",
+        "4 mW"
+      ],
+      "correct_option": "C",
+      "explanation": "The average reflected power equals the average incident power multiplied by |Γ|². Thus, P_reflected = 100 mW × (0.4)² = 16 mW.",
+      "source_chunk_ids": [
+        "L2_p78"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q1",
+      "topic": "Electrostatic charge and fields",
+      "prompt": "Under static conditions, how are electric flux density D and electric field intensity E related in a material with permittivity ε?",
+      "options": [
+        "D = εE",
+        "D = ε/E",
+        "D = E + ε",
+        "D = E/ε"
+      ],
+      "correct_option": "A",
+      "explanation": "The lecture states that under static conditions, electric flux density and electric field intensity are related by D = εE, where ε is the electrical permittivity.",
+      "source_chunk_ids": [
+        "L3_p4"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q2",
+      "topic": "Electrostatic charge and fields",
+      "prompt": "What is the electric field produced by an infinite line of charge with line charge density ρₗ in a material of permittivity ε, at radial distance r from the line?",
+      "options": [
+        "E = ẑ ρₗ/(2πεr)",
+        "E = r̂ ρₗ/(2πεr)",
+        "E = r̂ ρₗ/(4πεr²)",
+        "E = ẑ ρₗ/(4πεr²)"
+      ],
+      "correct_option": "B",
+      "explanation": "For an infinite line of charge, the electric field is radially directed and has magnitude ρₗ/(2πεr), as given in the lecture material.",
+      "source_chunk_ids": [
+        "L3_p17"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q3",
+      "topic": "Electrostatic charge and fields",
+      "prompt": "For a volume charge density ρᵥ, which expression gives the total charge contained in a volume?",
+      "options": [
+        "Q = ∫ ρᵥ dv",
+        "Q = ∫ ρᵥ ds",
+        "Q = ∫ ρᵥ dl",
+        "Q = ρᵥ/v"
+      ],
+      "correct_option": "A",
+      "explanation": "The total charge for a volume charge distribution is obtained by integrating the volume charge density over the volume: Q = ∫ ρᵥ dv. The lecture distinguishes this from surface and line charge integrals.",
+      "source_chunk_ids": [
+        "L3_p6"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t09q1",
+      "topic": "Gauss law and electric potential",
+      "prompt": "Which statement correctly describes electric potential difference between two points?",
+      "options": [
+        "It is a vector quantity whose value depends on the path taken between the points.",
+        "It is a scalar quantity determined by a line integral of the electric field and is independent of the path taken.",
+        "It is always zero when the two points are separated by a finite distance.",
+        "It can be determined only from the electric flux through a closed surface."
+      ],
+      "correct_option": "B",
+      "explanation": "Electric potential is a scalar, and the potential difference is given by a line integral that is independent of the path between the two points. The potential at infinity is often chosen as the zero reference.",
+      "source_chunk_ids": [
+        "L3_p29"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t09q2",
+      "topic": "Gauss law and electric potential",
+      "prompt": "According to Gauss’s law, what does the total electric flux through a closed surface equal?",
+      "options": [
+        "The electric potential at the center of the surface",
+        "The charge enclosed by the surface",
+        "The volume charge density at every point on the surface",
+        "The total charge outside the surface"
+      ],
+      "correct_option": "B",
+      "explanation": "Gauss’s law states that the total electric flux through any closed surface equals the charge enclosed by that surface. Thus, the correct choice is the enclosed charge.",
+      "source_chunk_ids": [
+        "L3_p20"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t09q3",
+      "topic": "Gauss law and electric potential",
+      "prompt": "What is the relationship between the electrostatic field intensity E and the electric potential V?",
+      "options": [
+        "E is independent of V",
+        "E is the negative gradient of V",
+        "E is equal to the Laplacian of V",
+        "E is the positive gradient of V"
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture states that the electric field intensity is the negative gradient of the electric potential: E = −∇V. This follows from the conservative nature of the electrostatic field.",
+      "source_chunk_ids": [
+        "L3_p34"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t10q1",
+      "topic": "Conductors, dielectrics, and capacitance",
+      "prompt": "For a perfect dielectric with conductivity σ = 0, what is the current density J when an electric field is applied?",
+      "options": [
+        "J = 0 regardless of the electric field",
+        "J becomes infinite",
+        "J is always equal to the electric field E",
+        "J depends only on the charge density, not on the electric field"
+      ],
+      "correct_option": "A",
+      "explanation": "Using J = σE, a perfect dielectric has σ = 0, so its current density is J = 0 regardless of the applied electric field.",
+      "source_chunk_ids": [
+        "L3_p42"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t10q2",
+      "topic": "Conductors, dielectrics, and capacitance",
+      "prompt": "What determines the capacitance of a two-conductor configuration?",
+      "options": [
+        "Only the electric field intensity between the conductors",
+        "The conductivity of the conducting materials",
+        "Only the amount of charge stored on the conductors",
+        "The capacitor’s geometry and the permittivity of its insulating material"
+      ],
+      "correct_option": "D",
+      "explanation": "Capacitance depends on the geometry of the conductors and the permittivity of the insulating material, rather than on the electric field alone or conductor conductivity.",
+      "source_chunk_ids": [
+        "L3_p55"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t10q3",
+      "topic": "Conductors, dielectrics, and capacitance",
+      "prompt": "What does the dielectric strength of a material represent?",
+      "options": [
+        "The capacitance per unit area of the material",
+        "The largest electric-field magnitude the material can sustain without breakdown",
+        "The electric-field magnitude produced by free space",
+        "The ratio of polarization to electric field in every material"
+      ],
+      "correct_option": "B",
+      "explanation": "Dielectric strength, denoted by E_ds, is defined as the largest magnitude of electric field a material can sustain without breakdown.",
+      "source_chunk_ids": [
+        "L3_p53"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t11q1",
+      "topic": "Electric boundary conditions",
+      "prompt": "At a charge-free boundary separating two dielectric media, which pair of boundary conditions applies to the electric field and electric flux density?",
+      "options": [
+        "Both the normal and tangential components of E are discontinuous.",
+        "The normal component of E and the tangential component of D are continuous.",
+        "The tangential component of E and the normal component of D are continuous.",
+        "Both the normal and tangential components of D are always continuous."
+      ],
+      "correct_option": "C",
+      "explanation": "At a charge-free dielectric boundary, the tangential components of E are continuous, and the normal components of D are continuous.",
+      "source_chunk_ids": [
+        "L3_p70",
+        "L3_p71"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t11q2",
+      "topic": "Electric boundary conditions",
+      "prompt": "At the interface between two dielectric media, which component of the electric field is always continuous?",
+      "options": [
+        "The tangential component of electric field",
+        "The normal component of electric flux density",
+        "The magnitude of electric field",
+        "The normal component of electric field"
+      ],
+      "correct_option": "A",
+      "explanation": "The tangential components of the electric field are always unchanged, or continuous, across the boundary. The normal electric-field component can be discontinuous when the permittivities differ or surface charge is present.",
+      "source_chunk_ids": [
+        "L3_p65",
+        "L3_p68"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t11q3",
+      "topic": "Electric boundary conditions",
+      "prompt": "At a boundary between two dielectric media with a nonzero surface charge density, which component of the electric flux density is generally discontinuous?",
+      "options": [
+        "Both tangential and normal components of electric flux density",
+        "The tangential component of electric flux density, D_t",
+        "The normal component of electric flux density, D_n",
+        "Neither component of electric flux density"
+      ],
+      "correct_option": "C",
+      "explanation": "The normal components of D differ by the surface charge density, so D_n is generally discontinuous when surface charge is present. D_n is continuous only when the surface charge density is zero.",
+      "source_chunk_ids": [
+        "L3_p65"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t12q1",
+      "topic": "Magnetostatics and magnetic materials",
+      "prompt": "A current-carrying loop is placed in a uniform magnetic field. When is the magnetic torque on the loop maximum?",
+      "options": [
+        "When the current in the loop is zero",
+        "When the magnetic field is parallel to the plane of the loop",
+        "When the loop’s area is zero",
+        "When the magnetic field is perpendicular to the plane of the loop"
+      ],
+      "correct_option": "B",
+      "explanation": "The torque is given by T = IAB₀ sin θ, where θ is the angle between the magnetic field and the loop’s surface normal. It is maximum when θ = 90°, meaning the field is parallel to the plane of the loop.",
+      "source_chunk_ids": [
+        "L4_p41"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t12q2",
+      "topic": "Magnetostatics and magnetic materials",
+      "prompt": "What is a magnetic domain in a ferromagnetic material?",
+      "options": [
+        "A region where magnetic fields are completely absent",
+        "A microscopic region in which the magnetic moments of atoms are permanently aligned",
+        "A group of current loops rotating around a common axis",
+        "A macroscopic region in which electric charges are uniformly distributed"
+      ],
+      "correct_option": "B",
+      "explanation": "A magnetic domain is a microscopic region within a ferromagnetic material where the magnetic moments of its atoms are permanently aligned with one another.",
+      "source_chunk_ids": [
+        "L4_p51"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t12q3",
+      "topic": "Magnetostatics and magnetic materials",
+      "prompt": "On the hysteresis curve of a ferromagnetic material, what does the residual flux density B_r represent?",
+      "options": [
+        "The field intensity required to reverse the magnetization",
+        "The maximum flux density reached at saturation",
+        "The flux density produced when the external field is increased indefinitely",
+        "The flux density remaining when the external field H is reduced to zero after magnetization"
+      ],
+      "correct_option": "D",
+      "explanation": "Residual flux density B_r is the nonzero flux density that remains when the external field H is reduced to zero after the material has been magnetized. This remanent magnetization allows the material to function as a permanent magnet.",
+      "source_chunk_ids": [
+        "L4_p53"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t13q1",
+      "topic": "Inductance and magnetic energy",
+      "prompt": "What is the definition of the self-inductance of a conducting structure?",
+      "options": [
+        "The ratio of current to magnetic flux linkage in another circuit",
+        "The magnetic field strength divided by the cross-sectional area of the solenoid",
+        "The total magnetic flux divided by the number of turns in a coil",
+        "The ratio of magnetic flux linkage to the current flowing through the structure"
+      ],
+      "correct_option": "D",
+      "explanation": "Self-inductance is defined as the ratio of a circuit’s magnetic flux linkage to the current flowing through that same structure.",
+      "source_chunk_ids": [
+        "L4_p63"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t13q2",
+      "topic": "Inductance and magnetic energy",
+      "prompt": "For the very long solenoid described in the lecture, what two quantities are requested in the energy problem?",
+      "options": [
+        "Resistance per meter and power dissipated per meter",
+        "Self-inductance per meter and magnetic energy stored per meter",
+        "Capacitance per meter and electric energy stored per meter",
+        "Magnetic field strength and mutual inductance"
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture’s solenoid problem specifically asks for its self-inductance per meter and the energy per meter stored in its magnetic field. (Source: L4_p72)",
+      "source_chunk_ids": [
+        "L4_p72"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t14q1",
+      "topic": "Plane-wave propagation and polarization",
+      "prompt": "For the plane-wave electric-field phasor \\(\\tilde{\\mathbf{E}}(z)=(\\hat{\\mathbf{x}}a_x+\\hat{\\mathbf{y}}a_y e^{j\\delta})e^{-jkz}\\), what does \\(\\delta\\) represent?",
+      "options": [
+        "The phase difference between the y- and x-directed electric-field components",
+        "The inclination angle measured from the x-axis",
+        "The wavenumber of the wave",
+        "The attenuation constant of the medium"
+      ],
+      "correct_option": "A",
+      "explanation": "The lecture defines \\(\\delta\\) as the phase difference between the y- and x-components of the electric field. The wavenumber is \\(k\\), while the inclination angle is \\(\\psi\\).",
+      "source_chunk_ids": [
+        "L5_p51"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t14q2",
+      "topic": "Plane-wave propagation and polarization",
+      "prompt": "For a fixed position z, which condition ensures that the electric field of a plane wave is linearly polarized?",
+      "options": [
+        "The x- and y-directed components are in phase or differ in phase by nπ",
+        "The x- and y-directed components always differ in phase by π/2",
+        "The electric-field amplitude must be zero in both transverse directions",
+        "The wave must propagate in the x direction"
+      ],
+      "correct_option": "A",
+      "explanation": "A wave is linearly polarized when the tip of its electric-field vector traces a straight-line segment. This occurs when the x and y components are in phase or out of phase by nπ.",
+      "source_chunk_ids": [
+        "L5_p52"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t14q3",
+      "topic": "Plane-wave propagation and polarization",
+      "prompt": "Which condition produces circular polarization for a plane-wave electric field?",
+      "options": [
+        "The x- and y-components have equal magnitudes and a phase difference of ±90°",
+        "Only the x-component is nonzero",
+        "The x- and y-components have unequal magnitudes and zero phase difference",
+        "The electric field oscillates in the direction of propagation"
+      ],
+      "correct_option": "A",
+      "explanation": "Circular polarization occurs when the x- and y-components have equal magnitudes and their phase difference is δ = ±π/2, or ±90°.",
+      "source_chunk_ids": [
+        "L5_p53"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    }
+  ],
+  "build": {
+    "model": "gpt-5.6-luna",
+    "calls": 43,
+    "seconds": 125.3,
+    "date": "2026-11-19"
+  }
+}

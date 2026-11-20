@@ -1,0 +1,440 @@
+{
+  "_note": "Real-course fixture. Lecture text is NOT stored: chunks are re-extracted from source_files. Questions are model-generated drafts until 'reviewed' is true.",
+  "source_files": [
+    {
+      "path": "test_slide_docs/ocw_chem/MIT5_111F14_Lec1.pdf",
+      "sha256": "d6a21244c5e0a3a2470c857cd0e0b0751c49bb20ba3c5140ea376cd2a831e323",
+      "chunks": 3
+    },
+    {
+      "path": "test_slide_docs/ocw_chem/MIT5_111F14_Lec2.pdf",
+      "sha256": "77e6f8a5ce2abcec29f187fa9298356a88a01d259b93510aac68eec3e314f7a7",
+      "chunks": 9
+    },
+    {
+      "path": "test_slide_docs/ocw_chem/MIT5_111F14_Lec3.pdf",
+      "sha256": "6f56282fe5cc3cc7033451af5929e4ba14a2afe693a06259f1bc99b7fa16b2d5",
+      "chunks": 9
+    },
+    {
+      "path": "test_slide_docs/ocw_chem/MIT5_111F14_Lec4.pdf",
+      "sha256": "bdafb49b962e76d2d33c99cd8a96e379fe30ea8a9d47b574d6830f878caa51e9",
+      "chunks": 10
+    },
+    {
+      "path": "test_slide_docs/ocw_chem/MIT5_111F14_Lec5.pdf",
+      "sha256": "3da1a67c3273d1dd556cd546bcbe0f828486fe022e0c5961264cab86d48756a7",
+      "chunks": 7
+    }
+  ],
+  "topics": {
+    "Nuclear atom and atomic structure": [
+      "L1_p1",
+      "L1_p1_1",
+      "L2_p2",
+      "L2_p3",
+      "L2_p4",
+      "L2_p4_1",
+      "L2_p5",
+      "L2_p6",
+      "L2_p6_1"
+    ],
+    "Electromagnetic waves and interference": [
+      "L3_p1",
+      "L3_p1_1",
+      "L3_p2",
+      "L3_p2_1",
+      "L3_p3"
+    ],
+    "Photoelectric effect and photon energy": [
+      "L3_p4",
+      "L3_p5",
+      "L3_p6",
+      "L4_p2",
+      "L4_p2_1",
+      "L4_p3"
+    ],
+    "Wave-particle duality": [
+      "L4_p3_1",
+      "L4_p4"
+    ],
+    "Schrödinger equation and quantum states": [
+      "L4_p5",
+      "L4_p6"
+    ],
+    "Hydrogen energy levels and spectra": [
+      "L5_p2",
+      "L5_p3",
+      "L5_p4",
+      "L5_p5",
+      "L5_p6"
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "t01q1",
+      "topic": "Nuclear atom and atomic structure",
+      "prompt": "What did Rutherford’s alpha-particle scattering experiment indicate about the structure of the atom?",
+      "options": [
+        "Most of the atom’s mass is concentrated in a very small, positively charged nucleus.",
+        "Most alpha particles bounce back because atoms are completely solid.",
+        "The atom’s mass is spread uniformly throughout its entire volume.",
+        "Electrons are concentrated in a small, positively charged nucleus."
+      ],
+      "correct_option": "A",
+      "explanation": "Most alpha particles passed through the foil, but a tiny fraction backscattered after hitting something massive. This showed that most atomic mass is concentrated in a very small, positively charged nucleus.",
+      "source_chunk_ids": [
+        "L2_p4"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t01q2",
+      "topic": "Nuclear atom and atomic structure",
+      "prompt": "What name was given to the negatively charged particle discovered in cathode-ray tube experiments?",
+      "options": [
+        "Neutron",
+        "Proton",
+        "Electron",
+        "Nucleus"
+      ],
+      "correct_option": "C",
+      "explanation": "The lecture states that the negative particle from cathode-ray tubes was later named the electron.",
+      "source_chunk_ids": [
+        "L2_p2"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t01q3",
+      "topic": "Nuclear atom and atomic structure",
+      "prompt": "According to Coulomb’s force law, what happens between two particles with opposite charges?",
+      "options": [
+        "They exert no force on each other",
+        "They attract each other",
+        "They become electrically neutral",
+        "They repel each other"
+      ],
+      "correct_option": "B",
+      "explanation": "Particles with opposite charges attract one another according to Coulomb’s force law. The lecture contrasts this with the repulsion between charges of the same sign.",
+      "source_chunk_ids": [
+        "L2_p5"
+      ],
+      "purpose": "initial",
+      "flagged": true,
+      "flag_reason": "correct answer has no word overlap with cited sources",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q1",
+      "topic": "Electromagnetic waves and interference",
+      "prompt": "What occurs when two light waves are in phase and overlap?",
+      "options": [
+        "Constructive interference, producing an increased intensity",
+        "Constructive interference, producing zero intensity",
+        "Destructive interference, producing an increased intensity",
+        "No interference occurs because light waves cannot overlap"
+      ],
+      "correct_option": "A",
+      "explanation": "When waves are in phase, their amplitudes add through constructive interference, which increases the resulting intensity.",
+      "source_chunk_ids": [
+        "L3_p2_1"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q2",
+      "topic": "Electromagnetic waves and interference",
+      "prompt": "For electromagnetic radiation, which relationship between wavelength (λ), frequency (ν), and speed of light (c) is correct?",
+      "options": [
+        "c = λ/ν",
+        "c = λν",
+        "c = ν/λ",
+        "c = λ + ν"
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture states that electromagnetic radiation travels at speed c and that c = λν. Thus, wavelength and frequency have a product equal to the speed of light.",
+      "source_chunk_ids": [
+        "L3_p2"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q3",
+      "topic": "Electromagnetic waves and interference",
+      "prompt": "What does the frequency of an electromagnetic wave represent?",
+      "options": [
+        "The maximum deviation from the average level",
+        "The distance between successive maxima or minima",
+        "The number of cycles completed per unit time",
+        "The speed at which the wave travels through space"
+      ],
+      "correct_option": "C",
+      "explanation": "Frequency is the number of wave cycles that occur per unit time. The lecture identifies frequency as cycles per second, measured in hertz.",
+      "source_chunk_ids": [
+        "L3_p1",
+        "L3_p2"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q1",
+      "topic": "Photoelectric effect and photon energy",
+      "prompt": "According to Einstein’s explanation of the photoelectric effect, what is the energy of a photon?",
+      "options": [
+        "E = hν",
+        "E = h + ν",
+        "E = h/ν",
+        "E = ν/h"
+      ],
+      "correct_option": "A",
+      "explanation": "Einstein postulated that photon energy is proportional to frequency, expressed as E = hν, where h is Planck’s constant and ν is the light frequency.",
+      "source_chunk_ids": [
+        "L3_p5"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q2",
+      "topic": "Photoelectric effect and photon energy",
+      "prompt": "What condition must be met for a photon to eject an electron from a metal surface?",
+      "options": [
+        "The photon’s energy must be less than the metal’s work function",
+        "The photon must have zero kinetic energy",
+        "The photon’s energy must be equal to or greater than the metal’s work function",
+        "The light must have a high intensity regardless of photon energy"
+      ],
+      "correct_option": "C",
+      "explanation": "A photon can eject an electron only when its energy is equal to or greater than the metal’s work function. Any energy beyond the work function becomes the electron’s kinetic energy.",
+      "source_chunk_ids": [
+        "L3_p6"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q3",
+      "topic": "Photoelectric effect and photon energy",
+      "prompt": "For light shining on a metal above its threshold frequency, what effect does increasing the light’s intensity have?",
+      "options": [
+        "It increases the kinetic energy of each emitted electron.",
+        "It decreases the threshold frequency of the metal.",
+        "It increases the energy of each photon.",
+        "It increases the number of photons arriving per second and therefore the number of electrons emitted per second."
+      ],
+      "correct_option": "D",
+      "explanation": "At a fixed frequency, greater intensity means more photons are absorbed per second, leading to more electrons emitted per second. The energy of each photon depends on frequency, not intensity.",
+      "source_chunk_ids": [
+        "L3_p4",
+        "L3_p6"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q1",
+      "topic": "Wave-particle duality",
+      "prompt": "What does wave-particle duality mean for electrons?",
+      "options": [
+        "Electrons change permanently from particles into waves.",
+        "Electrons have both wave-like and particle-like properties.",
+        "Electrons are only waves when moving through a crystal.",
+        "Electrons are particles that cannot produce interference patterns."
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture states that electron diffraction and interference experiments verify wave behavior, while electrons also have particle properties; therefore, electrons have both wave-like and particle-like properties.",
+      "source_chunk_ids": [],
+      "purpose": "initial",
+      "flagged": true,
+      "flag_reason": "no valid source chunk cited",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q2",
+      "topic": "Wave-particle duality",
+      "prompt": "Which observation provided experimental evidence that electrons have wave-like properties?",
+      "options": [
+        "Electrons being attracted to positively charged nuclei",
+        "Electrons producing diffraction and interference patterns",
+        "Electrons having a negative electric charge",
+        "Electrons traveling in straight lines through empty space"
+      ],
+      "correct_option": "B",
+      "explanation": "Davisson and Germer observed diffraction and interference patterns when electrons interacted with a nickel crystal, verifying their wave behavior.",
+      "source_chunk_ids": [],
+      "purpose": "initial",
+      "flagged": true,
+      "flag_reason": "no valid source chunk cited",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q3",
+      "topic": "Wave-particle duality",
+      "prompt": "What is the de Broglie wavelength of an electron used to describe?",
+      "options": [
+        "Its temperature",
+        "Its rest mass only",
+        "Its electric charge",
+        "Its wave-like behavior associated with its motion"
+      ],
+      "correct_option": "D",
+      "explanation": "The de Broglie wavelength relates a moving electron to wave-like behavior, consistent with electron diffraction and interference patterns.",
+      "source_chunk_ids": [],
+      "purpose": "initial",
+      "flagged": true,
+      "flag_reason": "no valid source chunk cited",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q1",
+      "topic": "Schrödinger equation and quantum states",
+      "prompt": "What does the wavefunction (Ψ) describe in the Schrödinger equation?",
+      "options": [
+        "The temperature of the system",
+        "The binding energy only",
+        "The particle’s behavior or state",
+        "The particle’s mass"
+      ],
+      "correct_option": "C",
+      "explanation": "The lecture identifies Ψ as the wavefunction, which describes the particle. The Schrödinger equation uses this wavefunction to represent quantum-mechanical behavior.",
+      "source_chunk_ids": [
+        "L4_p5"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q2",
+      "topic": "Schrödinger equation and quantum states",
+      "prompt": "What key feature does the Schrödinger equation predict for the binding energies of an electron in a hydrogen atom?",
+      "options": [
+        "They can have only specific, quantized values",
+        "They depend only on the electron’s speed",
+        "They vary continuously with no restrictions",
+        "They are always equal to zero"
+      ],
+      "correct_option": "A",
+      "explanation": "The lecture states that solving the Schrödinger equation gives the electron’s binding energies and that these energies are quantized, meaning they have specific allowed values.",
+      "source_chunk_ids": [
+        "L4_p6"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q3",
+      "topic": "Schrödinger equation and quantum states",
+      "prompt": "What does solving the Schrödinger equation allow scientists to determine for an electron in an atom?",
+      "options": [
+        "The number of protons in the nucleus",
+        "Its wavefunction or orbital and its binding energy",
+        "Only the temperature of the atom",
+        "Its exact classical trajectory and velocity at every moment"
+      ],
+      "correct_option": "B",
+      "explanation": "Solving the Schrödinger equation yields the electron’s binding energies and wavefunctions, which are associated with orbitals.",
+      "source_chunk_ids": [
+        "L4_p6"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q1",
+      "topic": "Hydrogen energy levels and spectra",
+      "prompt": "Which transition produces a visible spectral line in the hydrogen atom’s Balmer series?",
+      "options": [
+        "An electron transition ending at n = 3",
+        "An electron transition ending at n = 4",
+        "An electron transition ending at n = 2",
+        "An electron transition ending at n = 1"
+      ],
+      "correct_option": "C",
+      "explanation": "The Balmer series consists of hydrogen electron transitions from higher energy levels to the final level n = 2, producing visible spectral lines.",
+      "source_chunk_ids": [
+        "L5_p4",
+        "L5_p5"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q2",
+      "topic": "Hydrogen energy levels and spectra",
+      "prompt": "What happens when an electron in a hydrogen atom transitions from a higher energy level to a lower energy level?",
+      "options": [
+        "The electron is removed from the atom",
+        "A photon is emitted",
+        "A photon is absorbed",
+        "The nucleus changes into a different element"
+      ],
+      "correct_option": "B",
+      "explanation": "Photon emission occurs when an excited hydrogen atom relaxes to a lower energy state; the photon’s energy equals the difference between the two energy levels.",
+      "source_chunk_ids": [
+        "L5_p3"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q3",
+      "topic": "Hydrogen energy levels and spectra",
+      "prompt": "Which hydrogen spectral series consists of electron transitions that end at the n = 2 energy level?",
+      "options": [
+        "B. Balmer series",
+        "A. Lyman series",
+        "D. Brackett series",
+        "C. Paschen series"
+      ],
+      "correct_option": "A",
+      "explanation": "The Balmer series consists of hydrogen electron transitions with a final energy level of n = 2. These transitions produce the visible lines in atomic hydrogen.",
+      "source_chunk_ids": [
+        "L5_p4",
+        "L5_p5"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    }
+  ],
+  "build": {
+    "model": "gpt-5.6-luna",
+    "level": "basic",
+    "calls": 19,
+    "seconds": 45.5,
+    "date": "2026-11-19"
+  }
+}

@@ -1,0 +1,635 @@
+{
+  "_note": "Real-course fixture. Lecture text is NOT stored: chunks are re-extracted from source_files. Questions are model-generated drafts until 'reviewed' is true.",
+  "source_files": [
+    {
+      "path": "test_slide_docs/ocw_geo/MIT12_001F13_Lec1Notes.pdf",
+      "sha256": "e8e8856f4295486968bae536f221e6c51701154640cae6da2337001d27cd999c",
+      "chunks": 3
+    },
+    {
+      "path": "test_slide_docs/ocw_geo/MIT12_001F13_Lec2Notes.pdf",
+      "sha256": "62bab773cd0aaf3b67a45b17d0f9198daf115e64ae4fa70ef4d887fd890c2acb",
+      "chunks": 13
+    },
+    {
+      "path": "test_slide_docs/ocw_geo/MIT12_001F13_Lec3Notes.pdf",
+      "sha256": "d9ba58365678dc2a34d0ef4fb10d819cc8002d7a6810037c43c223dcb4ea6b4d",
+      "chunks": 7
+    },
+    {
+      "path": "test_slide_docs/ocw_geo/MIT12_001F13_Lec4Notes.pdf",
+      "sha256": "890c54e63c35387bbc94461cc84b12ea430f2c509bba3ee4895fbb4e937d3e50",
+      "chunks": 7
+    },
+    {
+      "path": "test_slide_docs/ocw_geo/MIT12_001F13_Lec5Notes.pdf",
+      "sha256": "610f15baeda6efe9c00ddb5bf259027af9d7335b601869b0b892d186f9cca3f6",
+      "chunks": 9
+    }
+  ],
+  "topics": {
+    "Geology foundations and earthquakes": [
+      "L1_p1",
+      "L1_p1_1"
+    ],
+    "Earth formation and planetary habitability": [
+      "L2_p1",
+      "L2_p1_1",
+      "L2_p2",
+      "L2_p2_1",
+      "L2_p3",
+      "L2_p3_1",
+      "L2_p6"
+    ],
+    "Earth’s interior and seismic structure": [
+      "L2_p3_2",
+      "L2_p4",
+      "L2_p4_1",
+      "L2_p5",
+      "L2_p5_1"
+    ],
+    "Mineral chemistry and classification": [
+      "L3_p1",
+      "L3_p1_1",
+      "L3_p2",
+      "L3_p2_1"
+    ],
+    "Mineral identification and physical properties": [
+      "L3_p3",
+      "L3_p3_1"
+    ],
+    "Mantle melting and magma generation": [
+      "L4_p1",
+      "L4_p2",
+      "L4_p2_1",
+      "L4_p3"
+    ],
+    "Magma evolution and magmatic rock textures": [
+      "L4_p3",
+      "L4_p4",
+      "L4_p5"
+    ],
+    "Metamorphic processes and Earth’s heat": [
+      "L5_p1",
+      "L5_p1_1",
+      "L5_p2",
+      "L5_p2_1",
+      "L5_p3"
+    ],
+    "Metamorphic facies, zones, and index minerals": [
+      "L5_p3_1",
+      "L5_p4",
+      "L5_p4_1"
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "t01q1",
+      "topic": "Geology foundations and earthquakes",
+      "prompt": "What is the primary cause of most earthquakes?",
+      "options": [
+        "Gradual erosion of mountain ranges",
+        "The daily heating of Earth's surface",
+        "Changes in ocean tides",
+        "Frictional slip on faults"
+      ],
+      "correct_option": "D",
+      "explanation": "Most earthquakes are caused by brittle deformation and frictional slip on faults, especially in the shallow crust.",
+      "source_chunk_ids": [
+        "L1_p1"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t01q2",
+      "topic": "Geology foundations and earthquakes",
+      "prompt": "What does each one-unit increase on the Richter scale represent in terms of ground motion?",
+      "options": [
+        "A 10-fold increase",
+        "A 100-fold increase",
+        "A 32-fold increase",
+        "A 2-fold increase"
+      ],
+      "correct_option": "A",
+      "explanation": "The lecture states that the Richter scale is logarithmic and that each Richter unit corresponds to 10 times more ground motion.",
+      "source_chunk_ids": [
+        "L1_p1"
+      ],
+      "purpose": "initial",
+      "flagged": true,
+      "flag_reason": "correct answer has no word overlap with cited sources",
+      "reviewed": false
+    },
+    {
+      "question_id": "t01q3",
+      "topic": "Geology foundations and earthquakes",
+      "prompt": "What does the moment magnitude (Mw) scale primarily relate to?",
+      "options": [
+        "The distance from an earthquake to the nearest volcano",
+        "The amount of work done when a fault slips over a finite area",
+        "The temperature of Earth’s crust at the earthquake’s depth",
+        "The age of the rocks surrounding an earthquake"
+      ],
+      "correct_option": "B",
+      "explanation": "Moment magnitude is related to the amount of work done when a fault slips over a finite area. It is used in modern seismology and is scaled to correspond to the older Richter units.",
+      "source_chunk_ids": [
+        "L1_p1"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q1",
+      "topic": "Earth formation and planetary habitability",
+      "prompt": "Which condition is part of the lecture’s basic recipe for a habitable planet?",
+      "options": [
+        "A planet too small to retain internal heat",
+        "A rapidly changing stellar luminosity",
+        "A stable habitable zone where liquid water can exist",
+        "A complete absence of radioactive elements"
+      ],
+      "correct_option": "C",
+      "explanation": "The lecture identifies a stable habitable zone, defined by the presence of liquid water, as a key ingredient of a habitable planet.",
+      "source_chunk_ids": [
+        "L2_p1"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q2",
+      "topic": "Earth formation and planetary habitability",
+      "prompt": "What is the current estimated age of Earth and the Solar System according to the lecture?",
+      "options": [
+        "454.3 million years",
+        "45.43 billion years",
+        "4.543 billion years",
+        "4.543 million years"
+      ],
+      "correct_option": "C",
+      "explanation": "The lecture gives the current estimated age of Earth and the Solar System as 4.543 billion years, based on dating meteorites that never accreted into planets.",
+      "source_chunk_ids": [
+        "L2_p3_1"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q3",
+      "topic": "Earth formation and planetary habitability",
+      "prompt": "Which description best characterizes the terrestrial planets in our Solar System?",
+      "options": [
+        "They formed only from volatile materials in the outer disk.",
+        "They are composed almost entirely of hydrogen and helium.",
+        "They have metallic cores and rocky exteriors.",
+        "They have rocky cores and massive gaseous exteriors."
+      ],
+      "correct_option": "C",
+      "explanation": "The lecture states that terrestrial planets, including Earth, have metallic cores and rocky exteriors. Gas giants, in contrast, have massive gaseous exteriors.",
+      "source_chunk_ids": [
+        "L2_p3"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q1",
+      "topic": "Earth’s interior and seismic structure",
+      "prompt": "Which layer of Earth’s interior is liquid and composed almost entirely of iron and nickel?",
+      "options": [
+        "B. The mantle",
+        "C. The outer core",
+        "A. The crust",
+        "D. The inner core"
+      ],
+      "correct_option": "B",
+      "explanation": "The outer core is composed almost entirely of iron and nickel and is liquid. In contrast, the mantle and inner core are solid, while the crust is rocky and relatively light.",
+      "source_chunk_ids": [
+        "L2_p5"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q2",
+      "topic": "Earth’s interior and seismic structure",
+      "prompt": "Why do S-waves provide evidence that part of Earth’s interior is liquid?",
+      "options": [
+        "S-waves cannot propagate through liquids because liquids cannot sustain shear",
+        "S-waves originate exclusively within Earth’s liquid layers",
+        "S-waves are absorbed only by the solid inner core",
+        "S-waves travel faster through liquids than through solids"
+      ],
+      "correct_option": "A",
+      "explanation": "S-waves cannot propagate through liquids because liquids cannot sustain shear, so the S-wave shadow zone indicates that part of Earth’s interior is liquid.",
+      "source_chunk_ids": [
+        "L2_p4_1"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q3",
+      "topic": "Earth’s interior and seismic structure",
+      "prompt": "Which type of seismic wave travels faster and arrives first after an earthquake?",
+      "options": [
+        "P-waves, or compressional waves",
+        "Tidal waves",
+        "Surface waves",
+        "S-waves, or shear waves"
+      ],
+      "correct_option": "A",
+      "explanation": "P-waves are compressional waves and are faster than S-waves, which is why P stands for primary arrival. The lecture identifies P-waves as the faster of the two main seismic wave types.",
+      "source_chunk_ids": [
+        "L2_p4_1"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q1",
+      "topic": "Mineral chemistry and classification",
+      "prompt": "Which statement best defines a mineral?",
+      "options": [
+        "A solid whose atoms are arranged randomly and whose composition always varies without limits",
+        "Any rock composed primarily of silicate minerals",
+        "A solid with a highly ordered atomic arrangement and a definite, though not necessarily fixed, homogeneous chemical composition",
+        "Any naturally occurring liquid with a fixed chemical composition"
+      ],
+      "correct_option": "C",
+      "explanation": "A mineral is defined as a solid with a highly ordered atomic arrangement and a definite, but not necessarily fixed, homogeneous chemical composition.",
+      "source_chunk_ids": [
+        "L3_p1"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q2",
+      "topic": "Mineral chemistry and classification",
+      "prompt": "What are the principal building blocks of silicate minerals?",
+      "options": [
+        "O²⁻ ions alone",
+        "CO₃²⁻ triangles",
+        "SiO₄⁴⁻ tetrahedra",
+        "SO₄²⁻ tetrahedra"
+      ],
+      "correct_option": "C",
+      "explanation": "Silicate minerals are built primarily from SiO₄⁴⁻ tetrahedra, which can be arranged in different ways to form various silicate structures.",
+      "source_chunk_ids": [
+        "L3_p2"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q3",
+      "topic": "Mineral chemistry and classification",
+      "prompt": "Minerals are commonly classified into groups based on their dominant:",
+      "options": [
+        "Crystal size",
+        "Color in hand specimen",
+        "Melting temperature",
+        "Anionic groups"
+      ],
+      "correct_option": "D",
+      "explanation": "A common classification system groups minerals according to their anionic groups, such as oxides, sulfides, sulfates, silicates, halides, and carbonates.",
+      "source_chunk_ids": [
+        "L3_p2"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q1",
+      "topic": "Mineral identification and physical properties",
+      "prompt": "What is cleavage in a mineral?",
+      "options": [
+        "The general appearance of a mineral in reflected light",
+        "The resistance of a mineral to being abraded",
+        "The tendency to break along regular, parallel planes",
+        "The color of a mineral in powdered form"
+      ],
+      "correct_option": "C",
+      "explanation": "Cleavage is the tendency of a mineral to break along regular, parallel planes because of weaker bonds in particular directions.",
+      "source_chunk_ids": [
+        "L3_p3"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q2",
+      "topic": "Mineral identification and physical properties",
+      "prompt": "What does a mineral’s streak describe?",
+      "options": [
+        "Its general appearance in reflected light",
+        "Its color in finely powdered form",
+        "Its tendency to break along parallel planes",
+        "Its resistance to being scratched"
+      ],
+      "correct_option": "B",
+      "explanation": "Streak is the color of a mineral in a finely powdered form. It is especially useful for identifying oxides.",
+      "source_chunk_ids": [
+        "L3_p3_1"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q3",
+      "topic": "Mineral identification and physical properties",
+      "prompt": "What does a mineral’s hardness measure?",
+      "options": [
+        "Its color in finely powdered form",
+        "Its resistance to being abraded and forming microfractures",
+        "Its general appearance in reflected light",
+        "Its tendency to break along regular parallel planes"
+      ],
+      "correct_option": "B",
+      "explanation": "Hardness is the resistance of a mineral to forming microfractures, or being abraded. The other choices describe cleavage, streak, and luster, respectively.",
+      "source_chunk_ids": [
+        "L3_p3",
+        "L3_p3_1"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q1",
+      "topic": "Mantle melting and magma generation",
+      "prompt": "Which mechanism of mantle melting occurs when pressure decreases as hot mantle rises, without requiring an increase in temperature?",
+      "options": [
+        "Complete mantle melting",
+        "Decompression melting",
+        "Heating melting",
+        "Flux melting"
+      ],
+      "correct_option": "B",
+      "explanation": "Decompression melting occurs when rising mantle experiences a decrease in pressure, allowing it to cross the solidus and partially melt. The lecture identifies decompression, heating, and flux melting as mechanisms for melting the mantle.",
+      "source_chunk_ids": [
+        "L4_p2"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q2",
+      "topic": "Mantle melting and magma generation",
+      "prompt": "Which set lists the three mechanisms of mantle melting discussed in the lecture?",
+      "options": [
+        "Decompression, heating, and flux melting",
+        "Weathering, compaction, and burial",
+        "Cooling, crystallization, and erosion",
+        "Convection, sedimentation, and oxidation"
+      ],
+      "correct_option": "A",
+      "explanation": "The lecture identifies decompression, heating, and flux melting as the different mechanisms by which the mantle can melt.",
+      "source_chunk_ids": [
+        "L4_p2"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q3",
+      "topic": "Mantle melting and magma generation",
+      "prompt": "What does the hydrous solidus represent in the context of mantle melting?",
+      "options": [
+        "The temperature at which magma erupts at Earth’s surface",
+        "The pressure at which completely molten mantle crystallizes",
+        "The temperature at which water-saturated mantle begins to melt",
+        "The temperature at which dry mantle becomes completely liquid"
+      ],
+      "correct_option": "C",
+      "explanation": "The lecture defines the hydrous solidus as the temperature at which mantle saturated with H₂O melts. It distinguishes this from the general solidus and liquidus on the mantle phase diagram.",
+      "source_chunk_ids": [
+        "L4_p2"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q1",
+      "topic": "Magma evolution and magmatic rock textures",
+      "prompt": "What is the primary textural difference between magma that cools and crystallizes underground and magma that erupts at the surface?",
+      "options": [
+        "Underground magma always forms glass, whereas erupted magma forms large crystals",
+        "Erupted magma generally forms larger crystals than underground magma",
+        "Underground magma generally forms larger crystals than erupted magma",
+        "There is no difference in crystal size between them"
+      ],
+      "correct_option": "C",
+      "explanation": "Magma trapped in the crust cools more slowly, allowing larger crystals to form, whereas erupted magma cools more rapidly and generally has smaller crystals. This contrast is identified in the lecture as a profound difference in the resulting rock texture.",
+      "source_chunk_ids": [
+        "L4_p3"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q2",
+      "topic": "Magma evolution and magmatic rock textures",
+      "prompt": "What is the basic effect of crystal fractionation on a magma?",
+      "options": [
+        "The magma immediately erupts without undergoing cooling",
+        "Early-formed crystals separate from the liquid, causing the remaining magma to change composition",
+        "The entire magma remains chemically uniform as it cools",
+        "Water is added to the magma, preventing any crystals from forming"
+      ],
+      "correct_option": "B",
+      "explanation": "Crystal fractionation involves the separation of crystals from the liquid magma. This separation produces chemical differentiation between the cumulates and the remaining liquid.",
+      "source_chunk_ids": [
+        "L4_p4"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q3",
+      "topic": "Magma evolution and magmatic rock textures",
+      "prompt": "What happens to a melt that becomes trapped in the crust rather than erupting at the surface?",
+      "options": [
+        "It remains permanently molten",
+        "It immediately vaporizes",
+        "It can only form sedimentary rock",
+        "It cools and crystallizes underground"
+      ],
+      "correct_option": "D",
+      "explanation": "A melt may become trapped in the crust, where it cools and crystallizes underground. The lecture contrasts this setting with eruption at the surface in discussing differences in crystal size.",
+      "source_chunk_ids": [
+        "L4_p3"
+      ],
+      "purpose": "initial",
+      "flagged": true,
+      "flag_reason": "correct answer has no word overlap with cited sources",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q1",
+      "topic": "Metamorphic processes and Earth’s heat",
+      "prompt": "What is the geotherm?",
+      "options": [
+        "The total amount of radioactive heat produced in the Earth",
+        "The rate at which rocks undergo metamorphism",
+        "The pressure change caused by plate tectonics",
+        "The change in temperature with depth in the Earth"
+      ],
+      "correct_option": "D",
+      "explanation": "The geotherm is defined as the change in temperature with depth in the Earth. Its value varies among different regions.",
+      "source_chunk_ids": [
+        "L5_p2"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q2",
+      "topic": "Metamorphic processes and Earth’s heat",
+      "prompt": "What is the most important source of heat produced by Earth?",
+      "options": [
+        "Leftover heat from accretion of hot gases and dust",
+        "Heat released by radioactive elements, mostly potassium, uranium, and thorium",
+        "Heat released by gravitational density sorting during core formation",
+        "Latent heat from crystallization of the inner core"
+      ],
+      "correct_option": "B",
+      "explanation": "Radioactive decay, primarily involving potassium, uranium, and thorium, accounts for approximately 50–90% of Earth’s heat production and is identified as the most important heat source.",
+      "source_chunk_ids": [
+        "L5_p2"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q3",
+      "topic": "Metamorphic processes and Earth’s heat",
+      "prompt": "What does metamorphism describe?",
+      "options": [
+        "The changes a rock undergoes with changing pressure, temperature, and composition",
+        "The emission of heat from Earth’s interior into space",
+        "The formation of Earth’s core through density sorting",
+        "The breakdown of rocks exclusively through surface weathering"
+      ],
+      "correct_option": "A",
+      "explanation": "Metamorphism is defined as the changes a rock undergoes as its pressure, temperature, and composition change. The lecture notes emphasize that introductory discussions often focus mainly on pressure and temperature.",
+      "source_chunk_ids": [
+        "L5_p1"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t09q1",
+      "topic": "Metamorphic facies, zones, and index minerals",
+      "prompt": "What is an index mineral in the context of Barrow’s metamorphic zones?",
+      "options": [
+        "A mineral that forms exclusively at the lowest metamorphic grade",
+        "A mineral whose first appearance defines the boundary of a metamorphic zone",
+        "A mineral that determines the original composition of a sediment",
+        "A mineral found only in basaltic rocks"
+      ],
+      "correct_option": "B",
+      "explanation": "An index mineral is a characteristic mineral whose first appearance defines the boundary of a metamorphic zone, also called an isograd.",
+      "source_chunk_ids": [
+        "L5_p4"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t09q2",
+      "topic": "Metamorphic facies, zones, and index minerals",
+      "prompt": "What defines the boundaries between Barrow’s metamorphic zones?",
+      "options": [
+        "Changes in the rock’s original bulk chemistry",
+        "The color of the metamorphic rock",
+        "The size of the rock’s crystals",
+        "The first appearance of a characteristic index mineral"
+      ],
+      "correct_option": "D",
+      "explanation": "Barrow’s zone boundaries are defined by the first appearance of a particular mineral characteristic of each zone; these boundaries are called isograds.",
+      "source_chunk_ids": [
+        "L5_p4"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t09q3",
+      "topic": "Metamorphic facies, zones, and index minerals",
+      "prompt": "What is a metamorphic facies used to describe?",
+      "options": [
+        "A map showing the location of regional metamorphic rocks",
+        "A single index mineral that marks the boundary of a metamorphic zone",
+        "The texture change from slate to gneiss during metamorphism",
+        "A group of rocks characterized by mineral assemblages formed under particular pressure–temperature conditions"
+      ],
+      "correct_option": "D",
+      "explanation": "A metamorphic facies describes rocks using their characteristic mineral assemblages formed under particular pressure–temperature conditions. The lecture notes introduce facies in relation to differing mineral assemblages in metabasic rocks, such as greenschist and amphibolite facies.",
+      "source_chunk_ids": [
+        "L5_p4"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    }
+  ],
+  "build": {
+    "model": "gpt-5.6-luna",
+    "level": "basic",
+    "calls": 28,
+    "seconds": 67.5,
+    "date": "2026-11-19"
+  }
+}
