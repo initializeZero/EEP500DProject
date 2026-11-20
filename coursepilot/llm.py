@@ -77,6 +77,7 @@ def parse_json(text: str) -> dict:
 class BaseLLM:
     def __init__(self):
         self.meter = Meter()
+        self.trace: list[dict] | None = None   # set to [] to record every call (prompt, raw output, tokens)
 
     def _raw(self, system: str, user: str) -> tuple[str, int, int]:
         raise NotImplementedError
@@ -85,6 +86,9 @@ class BaseLLM:
         t0 = time.time()
         text, tin, tout = self._raw(system, user)
         self.meter.record(purpose, time.time() - t0, tin, tout)
+        if self.trace is not None:   # eval harness: keep every call for failure tracing
+            self.trace.append({"purpose": purpose, "user": user, "raw": text, "tokens_in": tin, "tokens_out": tout,
+                               "seconds": round(time.time() - t0, 3)})
         return parse_json(text)
 
 
