@@ -106,7 +106,8 @@ def test_summary_lists_flips(course):
     rows.append({**rows[0], "strategy": "rule", "run": 1})
     args = harness.parse_args(["--llm", "stub"])
     report = harness.summarize(rows, [TASKS[0]], args)
-    assert "pass@3 (≥1 of 3 runs passes) | 1.00" in report and "pass^3 (all 3 runs pass) | 0.00" in report
+    # pass@1 0.67, pass@3 1.00, pass^3 0.00 and one flip, under both graders
+    assert report.count("| 0.67 | 1.00 | 0.00 | 1 |") == 2
     assert "| a | tool |" in report
 
 

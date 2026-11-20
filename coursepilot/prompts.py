@@ -38,8 +38,12 @@ Rules:
 - If the material does not support a good question, return {{"questions": []}} instead of guessing."""
 
 
+BASIC_LEVEL = ("Level: introductory. Test one core definition, fact or basic idea that a first-year student "
+               "should know after reading these pages; avoid multi-step calculations and fine details.")
+
+
 def question_user(topic: str, chunks: list[MaterialChunk], purpose: str, n: int, avoid: list[str],
-                  anchor=None) -> str:
+                  anchor=None, guidance: str = "") -> str:
     avoid_txt = "\n".join(f"- {p}" for p in avoid) or "(none)"
     focus = ""
     if anchor is not None:
@@ -47,7 +51,8 @@ def question_user(topic: str, chunks: list[MaterialChunk], purpose: str, n: int,
         focus = (f"The student just answered this question incorrectly:\n  Q: {anchor.prompt}\n  Correct answer: {right}\n"
                  f"Target the SAME concept (or, for a diagnostic, the concept it directly depends on). "
                  f"Do not drift to other parts of the topic.\n")
-    return (f"Topic: {topic}\n{focus}Write {n} question(s). Each should be {PURPOSE_GUIDE[purpose]}.\n"
+    level = f"{guidance}\n" if guidance else ""
+    return (f"Topic: {topic}\n{focus}Write {n} question(s). Each should be {PURPOSE_GUIDE[purpose]}.\n{level}"
             f"Do not repeat these existing questions:\n{avoid_txt}\n\n{format_chunks(chunks)}")
 
 

@@ -1,0 +1,949 @@
+{
+  "_note": "Real-course fixture. Lecture text is NOT stored: chunks are re-extracted from source_files. Questions are model-generated drafts until 'reviewed' is true.",
+  "source_files": [
+    {
+      "path": "test_slide_docs/java_programming/Java程序设计精编教程（第3版） 第03章_标识符与简单数据类型.pptx",
+      "sha256": "70d780f8bd97b98fe80045263694fb1759546d6020a5065c413248f729175422",
+      "chunks": 12
+    },
+    {
+      "path": "test_slide_docs/java_programming/Java程序设计精编教程（第3版） 第04章_运算符、表达式与语句.pptx",
+      "sha256": "f2d7f9e00f84415ee5014be217f036a3ec7941dd8dceae2de4cd0547135de893",
+      "chunks": 36
+    },
+    {
+      "path": "test_slide_docs/java_programming/Java程序设计精编教程（第3版） 第05章_类与对象.pptx",
+      "sha256": "2c2e9dd781752b1caf8b04802f50bbfa04105a3d0bc64a53b3db27ae29d28ae5",
+      "chunks": 62
+    },
+    {
+      "path": "test_slide_docs/java_programming/Java程序设计精编教程（第3版） 第06章_子类与继承.pptx",
+      "sha256": "86ccbab58f76b608664bc5b2dd5004315ea54076035326861fbe5ef681d222c3",
+      "chunks": 38
+    },
+    {
+      "path": "test_slide_docs/java_programming/Java程序设计精编教程（第3版） 第07章_接口与实现.pptx",
+      "sha256": "ff1db7c689657baf02d9663f604929b1c782b3131a21f5dda1ddc42b7da4a01d",
+      "chunks": 16
+    }
+  ],
+  "topics": {
+    "标识符与基本数据类型": [
+      "L1_s3",
+      "L1_s4",
+      "L1_s5",
+      "L1_s6",
+      "L1_s7",
+      "L1_s8",
+      "L1_s9"
+    ],
+    "类型转换与命令行输入输出": [
+      "L1_s10",
+      "L1_s11",
+      "L1_s12"
+    ],
+    "运算符与表达式": [
+      "L2_s3",
+      "L2_s4",
+      "L2_s5",
+      "L2_s6",
+      "L2_s7",
+      "L2_s8",
+      "L2_s9",
+      "L2_s10",
+      "L2_s11",
+      "L2_s12"
+    ],
+    "条件分支与循环控制": [
+      "L2_s13",
+      "L2_s14",
+      "L2_s15",
+      "L2_s16",
+      "L2_s17",
+      "L2_s18",
+      "L2_s19",
+      "L2_s20",
+      "L2_s21",
+      "L2_s22",
+      "L2_s23",
+      "L2_s24",
+      "L2_s25",
+      "L2_s26"
+    ],
+    "数组": [
+      "L2_s27",
+      "L2_s28",
+      "L2_s29",
+      "L2_s30",
+      "L2_s31",
+      "L2_s32",
+      "L2_s33",
+      "L2_s34",
+      "L2_s35",
+      "L2_s36"
+    ],
+    "面向对象与类的定义": [
+      "L3_s3",
+      "L3_s4",
+      "L3_s5",
+      "L3_s6",
+      "L3_s7",
+      "L3_s8",
+      "L3_s9",
+      "L3_s10"
+    ],
+    "构造方法、对象与参数传值": [
+      "L3_s11",
+      "L3_s12",
+      "L3_s13",
+      "L3_s14",
+      "L3_s15",
+      "L3_s16",
+      "L3_s17",
+      "L3_s18",
+      "L3_s19",
+      "L3_s20",
+      "L3_s21",
+      "L3_s22",
+      "L3_s23",
+      "L3_s24",
+      "L3_s25"
+    ],
+    "类成员、重载与对象引用": [
+      "L3_s26",
+      "L3_s27",
+      "L3_s28",
+      "L3_s29",
+      "L3_s30",
+      "L3_s31",
+      "L3_s32",
+      "L3_s33",
+      "L3_s34",
+      "L3_s35",
+      "L3_s36",
+      "L3_s37"
+    ],
+    "包、导入与访问控制": [
+      "L3_s38",
+      "L3_s39",
+      "L3_s40",
+      "L3_s41",
+      "L3_s42",
+      "L3_s43",
+      "L3_s44",
+      "L3_s45",
+      "L3_s46",
+      "L3_s47",
+      "L3_s48",
+      "L3_s49",
+      "L3_s50",
+      "L3_s51",
+      "L3_s52",
+      "L3_s53",
+      "L3_s54",
+      "L3_s55",
+      "L3_s56",
+      "L3_s57",
+      "L3_s58",
+      "L3_s59",
+      "L3_s60",
+      "L3_s61",
+      "L3_s62"
+    ],
+    "继承、重写与多态": [
+      "L4_s3",
+      "L4_s4",
+      "L4_s5",
+      "L4_s6",
+      "L4_s7",
+      "L4_s8",
+      "L4_s9",
+      "L4_s10",
+      "L4_s11",
+      "L4_s12",
+      "L4_s13",
+      "L4_s14",
+      "L4_s15",
+      "L4_s16",
+      "L4_s17",
+      "L4_s18",
+      "L4_s19",
+      "L4_s20",
+      "L4_s21",
+      "L4_s22",
+      "L4_s23",
+      "L4_s24",
+      "L4_s25",
+      "L4_s26",
+      "L4_s27"
+    ],
+    "抽象类与面向抽象编程": [
+      "L4_s28",
+      "L4_s29",
+      "L4_s30",
+      "L4_s31",
+      "L4_s32",
+      "L4_s33",
+      "L4_s34",
+      "L4_s35",
+      "L4_s36",
+      "L4_s37",
+      "L4_s38"
+    ],
+    "接口与面向接口编程": [
+      "L5_s3",
+      "L5_s4",
+      "L5_s5",
+      "L5_s6",
+      "L5_s7",
+      "L5_s8",
+      "L5_s9",
+      "L5_s10",
+      "L5_s11",
+      "L5_s12",
+      "L5_s13",
+      "L5_s14",
+      "L5_s15",
+      "L5_s16"
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "t01q1",
+      "topic": "标识符与基本数据类型",
+      "prompt": "下列哪一组全部属于 Java 的基本数据类型？",
+      "options": [
+        "D. int、数组、float、对象",
+        "C. boolean、Integer、char、double",
+        "A. boolean、int、char、double",
+        "B. String、int、char、double"
+      ],
+      "correct_option": "C",
+      "explanation": "Java 有 8 种基本数据类型，其中包括 boolean、int、char 和 double；String、数组和对象不属于基本数据类型。",
+      "source_chunk_ids": [
+        "L1_s5"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t01q2",
+      "topic": "标识符与基本数据类型",
+      "prompt": "关于 Java 的字符类型，下列说法正确的是？",
+      "options": [
+        "char 型变量占用 2 个字节，并可表示 Unicode 表中的一个字符",
+        "要表示 Unicode 字符必须使用 int 型变量",
+        "char 型常量必须使用双引号括起来",
+        "char 型变量占用 4 个字节，且只能表示 ASCII 字符"
+      ],
+      "correct_option": "A",
+      "explanation": "Java 的 char 型变量占用 2 个字节（16 位），字符常量使用单引号表示，并对应 Unicode 表中的一个字符。",
+      "source_chunk_ids": [
+        "L1_s8"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t01q3",
+      "topic": "标识符与基本数据类型",
+      "prompt": "关于 Java 标识符和关键字，下列说法正确的是：",
+      "options": [
+        "关键字可以直接作为变量名使用",
+        "标识符是用来标识类名、变量名、方法名等的有效字符序列",
+        "关键字只是程序员自定义的任意名称",
+        "标识符只能用于标识变量名，不能用于标识类名和方法名"
+      ],
+      "correct_option": "B",
+      "explanation": "标识符是用来标识类名、变量名、方法名、类型名、数组名和文件名的有效字符序列。关键字具有特定语言含义，不能作为标识符使用。",
+      "source_chunk_ids": [
+        "L1_s3"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q1",
+      "topic": "类型转换与命令行输入输出",
+      "prompt": "在Java中，以下哪种赋值可以由系统自动完成类型转换？",
+      "options": [
+        "将int型变量赋值给float型变量",
+        "将int型变量赋值给byte型变量",
+        "将long型变量赋值给char型变量",
+        "将double型变量赋值给int型变量"
+      ],
+      "correct_option": "A",
+      "explanation": "基本类型按精度从低到高排列为 byte、short、char、int、long、float、double。将级别低的int型值赋给级别高的float型变量时，系统会自动完成类型转换。",
+      "source_chunk_ids": [
+        "L1_s10"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q2",
+      "topic": "类型转换与命令行输入输出",
+      "prompt": "在Java中，使用Scanner对象从命令行读取一个整数时，应调用哪个方法？",
+      "options": [
+        "getInt()",
+        "readInt()",
+        "nextInteger()",
+        "nextInt()"
+      ],
+      "correct_option": "D",
+      "explanation": "Scanner对象提供nextInt()方法读取命令行输入的int类型数据；读取时程序会等待用户输入并按回车确认。",
+      "source_chunk_ids": [
+        "L1_s11"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q3",
+      "topic": "类型转换与命令行输入输出",
+      "prompt": "在Java中，关于System.out.println()和System.out.print()的说法，正确的是哪一项？",
+      "options": [
+        "两者都不会输出表达式的值，只能输出字符串",
+        "println()只能输出字符串，而print()可以输出任意表达式的值",
+        "println()输出数据后换行，而print()输出数据后不换行",
+        "print()输出数据后换行，而println()输出数据后不换行"
+      ],
+      "correct_option": "C",
+      "explanation": "System.out.println()和System.out.print()都可以输出字符串或表达式的值；区别在于println()输出后换行，而print()不换行。",
+      "source_chunk_ids": [
+        "L1_s12"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q1",
+      "topic": "运算符与表达式",
+      "prompt": "在Java中，关于赋值运算符“=”的说法正确的是哪一项？",
+      "options": [
+        "“=”是二目运算符，左侧操作元必须是变量",
+        "“=”的优先级高于算术运算符，结合方向从左到右",
+        "赋值表达式的值是右侧表达式的值，与左侧变量无关",
+        "“=”是单目运算符，左侧可以是任意表达式"
+      ],
+      "correct_option": "A",
+      "explanation": "赋值运算符“=”是二目运算符，且左侧操作元必须是变量；赋值表达式的值是左侧变量被赋予的值。",
+      "source_chunk_ids": [
+        "L2_s9"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q2",
+      "topic": "运算符与表达式",
+      "prompt": "在Java中，若变量x为整型变量，关于表达式“y = x++”的说法正确的是哪一项？",
+      "options": [
+        "先将x当前值赋给y，再将x加1",
+        "x的值不变，y的值加1",
+        "x++只能用于浮点型变量，不能用于整型变量",
+        "先将x加1，再将自增后的值赋给y"
+      ],
+      "correct_option": "A",
+      "explanation": "后置自增运算符x++表示先使用x的当前值，之后再使x的值增加1，因此先赋值给y，再将x加1。",
+      "source_chunk_ids": [
+        "L2_s5"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q3",
+      "topic": "运算符与表达式",
+      "prompt": "在Java中，关于逻辑运算符的说法正确的是哪一项？",
+      "options": [
+        "&&和||是单目运算符，!是双目运算符",
+        "逻辑运算符的操作元必须是整型数据",
+        "&&和||分别实现逻辑与和逻辑或，!实现逻辑非",
+        "逻辑运算符只能用于连接算术表达式，不能连接关系表达式"
+      ],
+      "correct_option": "C",
+      "explanation": "Java中的&&和||是二目逻辑运算符，分别实现逻辑与和逻辑或；!是单目运算符，实现逻辑非。逻辑运算符的操作元必须是boolean型数据，也可以连接关系表达式。",
+      "source_chunk_ids": [
+        "L2_s8"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q1",
+      "topic": "条件分支与循环控制",
+      "prompt": "关于 Java 中的 do-while 循环，下列说法正确的是？",
+      "options": [
+        "先判断循环条件，条件为 true 时才执行循环体",
+        "先执行一次循环体，再判断循环条件是否为 true",
+        "do-while 循环不需要使用 while 关键字",
+        "只要循环条件为 false，循环体就永远不会执行"
+      ],
+      "correct_option": "B",
+      "explanation": "do-while 循环的执行规则是先执行循环体，再计算表达式的值；当表达式为 true 时继续循环。",
+      "source_chunk_ids": [
+        "L2_s24"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q2",
+      "topic": "条件分支与循环控制",
+      "prompt": "关于 Java 中的 for 循环执行规则，下列说法正确的是？",
+      "options": [
+        "先计算表达式1，然后判断表达式2；若为 true，则执行循环体并计算表达式3",
+        "表达式2为 false 时仍会先执行一次循环体，然后结束循环",
+        "先判断表达式2，再计算表达式1并执行循环体",
+        "每次执行循环体后先判断表达式2，再决定是否计算表达式3"
+      ],
+      "correct_option": "A",
+      "explanation": "for 循环首先计算表达式1完成初始化，随后判断表达式2；若为 true，则执行循环体并计算表达式3，再次判断循环条件。",
+      "source_chunk_ids": [
+        "L2_s21"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q3",
+      "topic": "条件分支与循环控制",
+      "prompt": "关于 Java 中的 switch 语句，下列说法正确的是？",
+      "options": [
+        "switch 只能根据多个条件依次判断，不能使用 default 分支",
+        "switch 是单条件多分支的开关语句，case 中通常可使用 break 结束当前分支",
+        "switch 语句中的 break 是必需的，缺少时程序无法编译",
+        "switch 只能用于执行一个固定的语句，不能包含若干个语句"
+      ],
+      "correct_option": "B",
+      "explanation": "课件指出，switch 是单条件多分支语句，并给出了包含多个 case、可选 break 以及 default 的语法格式，因此 A 正确。",
+      "source_chunk_ids": [
+        "L2_s19"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q1",
+      "topic": "数组",
+      "prompt": "在Java中，关于数组元素索引的说法正确的是？",
+      "options": [
+        "数组的索引必须从数组长度开始",
+        "一维数组和二维数组的索引都从0开始",
+        "一维数组的索引从1开始，二维数组的索引从0开始",
+        "一维数组的索引从0开始，二维数组的索引从1开始"
+      ],
+      "correct_option": "B",
+      "explanation": "一维数组和二维数组都通过索引符访问元素，并且索引均从0开始。",
+      "source_chunk_ids": [
+        "L2_s30"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q2",
+      "topic": "数组",
+      "prompt": "在Java中，以下哪条语句可以为一个一维float数组分配包含4个元素的内存空间？",
+      "options": [
+        "boy = float[4];",
+        "float boy = new float(4);",
+        "boy = new float[4];",
+        "float boy[4];"
+      ],
+      "correct_option": "C",
+      "explanation": "为一维数组分配内存需要使用“数组名 = new 数组元素的类型[数组元素的个数]”的格式，因此正确语句是boy = new float[4];",
+      "source_chunk_ids": [
+        "L2_s29"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q3",
+      "topic": "数组",
+      "prompt": "在Java中，创建一个数组后，如果没有显式初始化其元素，float类型数组元素的默认值是？",
+      "options": [
+        "未定义，不能访问",
+        "null",
+        "0.0",
+        "1.0f"
+      ],
+      "correct_option": "C",
+      "explanation": "创建数组后，系统会为每个元素提供默认值，其中float类型元素的默认值为0.0。",
+      "source_chunk_ids": [
+        "L2_s32"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q1",
+      "topic": "面向对象与类的定义",
+      "prompt": "在Java中，关于“类”的描述正确的是哪一项？",
+      "options": [
+        "类只能包含成员变量，不能定义方法",
+        "类声明必须同时包含一个具体对象",
+        "类体中可以直接放置任意独立的赋值语句",
+        "类是用来定义对象的模板，并封装一类对象的状态和方法"
+      ],
+      "correct_option": "D",
+      "explanation": "类是Java程序的基本要素，用来定义对象的模板，并封装一类对象的状态和方法。类体主要由变量声明和方法定义构成，不能包含独立的赋值语句。",
+      "source_chunk_ids": [
+        "L3_s4",
+        "L3_s9"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q2",
+      "topic": "面向对象与类的定义",
+      "prompt": "关于Java类体内容的组成，下列说法正确的是哪一项？",
+      "options": [
+        "类体中可以直接包含任意独立的赋值语句",
+        "类体由变量声明和方法定义两部分构成",
+        "类体只能包含方法定义，不能包含变量声明",
+        "类体只能包含变量声明，不能包含方法定义"
+      ],
+      "correct_option": "B",
+      "explanation": "Java类体的内容由两部分构成：变量的声明用于刻画属性，方法的定义用于刻画功能；类体中不能包含独立的赋值语句。",
+      "source_chunk_ids": [
+        "L3_s6",
+        "L3_s9"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q3",
+      "topic": "面向对象与类的定义",
+      "prompt": "下列关于Java类声明和类名命名风格的说法，正确的是哪一项？",
+      "options": [
+        "D. Java类名使用拉丁字母时必须全部使用小写字母",
+        "A. `class People`是类声明，其中People是类名；类名使用拉丁字母时通常首字母大写",
+        "C. `class People()`是标准的类声明形式",
+        "B. `People class`是Java规定的类声明形式"
+      ],
+      "correct_option": "B",
+      "explanation": "Java类声明的形式是`class 类名`，因此`class People`中People是类名；使用拉丁字母命名类时，通常遵循首字母大写的编程风格。",
+      "source_chunk_ids": [
+        "L3_s5"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q1",
+      "topic": "构造方法、对象与参数传值",
+      "prompt": "关于 Java 方法的参数传递机制，下列说法正确的是？",
+      "options": [
+        "方法的所有参数都是按值传递的，形参获得的是调用者传入值的拷贝",
+        "方法的所有参数都是按引用传递的",
+        "只有基本数据类型参数按值传递，对象参数按引用传递",
+        "只有构造方法的参数按值传递，普通方法的参数按引用传递"
+      ],
+      "correct_option": "A",
+      "explanation": "Java 中方法的所有参数都是“传值”的，形参获得的是调用者指定值的拷贝；基本数据类型参数也遵循这一机制。",
+      "source_chunk_ids": [
+        "L3_s18"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q2",
+      "topic": "构造方法、对象与参数传值",
+      "prompt": "关于 Java 构造方法，下列说法正确的是？",
+      "options": [
+        "如果类中定义了一个或多个构造方法，Java 仍会自动提供无参数构造方法",
+        "同一个类中可以定义多个构造方法，但它们的参数个数或类型必须不同",
+        "构造方法的名称可以与所在类的名称不同",
+        "构造方法必须声明返回类型为 void"
+      ],
+      "correct_option": "B",
+      "explanation": "构造方法名称必须与类名完全相同且没有返回类型；同一个类可以有多个构造方法，但参数必须不同。若类中已定义构造方法，Java不会再提供默认无参数构造方法。",
+      "source_chunk_ids": [
+        "L3_s12"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q3",
+      "topic": "构造方法、对象与参数传值",
+      "prompt": "在 Java 中，当一个引用类型变量作为方法参数传入时，实际传递的是什么？",
+      "options": [
+        "对象实体本身的副本",
+        "变量中存放的引用的副本",
+        "对象所在内存地址的永久所有权",
+        "变量名本身"
+      ],
+      "correct_option": "B",
+      "explanation": "Java 方法的所有参数都是传值的；对于引用类型参数，传递的是变量中存放的引用的副本，而不是变量所引用的对象实体本身。",
+      "source_chunk_ids": [
+        "L3_s18",
+        "L3_s20"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q1",
+      "topic": "类成员、重载与对象引用",
+      "prompt": "关于Java中的类方法（用static修饰的方法），下列说法正确的是：",
+      "options": [
+        "类方法可以通过类名直接调用，但不能操作实例变量",
+        "类方法中可以使用this关键字表示当前对象",
+        "类方法只能由对象调用，不能通过类名调用",
+        "类方法可以直接操作任意对象的实例变量"
+      ],
+      "correct_option": "A",
+      "explanation": "类方法既可以被对象调用，也可以通过类名直接调用；由于实例成员在创建对象后才分配内存，类方法不能操作实例变量，且不能使用this。",
+      "source_chunk_ids": [
+        "L3_s30",
+        "L3_s34"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q2",
+      "topic": "类成员、重载与对象引用",
+      "prompt": "关于Java实例方法中的关键字this，下列说法正确的是：",
+      "options": [
+        "this代表包含该方法的类对象，并且只能访问类变量",
+        "this可以使实例方法通过类名直接调用",
+        "this代表当前正在调用该实例方法的对象",
+        "this在实例方法中始终代表调用该方法的上一个对象"
+      ],
+      "correct_option": "C",
+      "explanation": "在实例方法中，this代表正在调用该方法的当前对象；实例方法必须通过对象调用，不能使用类名调用。",
+      "source_chunk_ids": [
+        "L3_s37"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q3",
+      "topic": "类成员、重载与对象引用",
+      "prompt": "关于Java中的方法重载，下列说法正确的是：",
+      "options": [
+        "同一个类中可以有多个同名方法，但参数的个数或类型必须不同",
+        "只要方法的返回值不同，就一定构成方法重载",
+        "同一个类中只能有一个方法名，不能重复定义",
+        "重载方法必须使用static关键字修饰"
+      ],
+      "correct_option": "A",
+      "explanation": "方法重载允许同一个类中存在多个同名方法，但这些方法的参数个数或参数类型必须不同。",
+      "source_chunk_ids": [
+        "L3_s32"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t09q1",
+      "topic": "包、导入与访问控制",
+      "prompt": "Java 中包的主要作用是什么？",
+      "options": [
+        "自动编译包目录中的全部源文件",
+        "限制所有类只能被同一包访问",
+        "区分名字相同的类并有效管理类",
+        "将基本数据类型转换为对应的包装类"
+      ],
+      "correct_option": "C",
+      "explanation": "包是 Java 语言中有效管理类的机制，其主要目的是通过不同的包区分名字相同的类。",
+      "source_chunk_ids": [
+        "L3_s38"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t09q2",
+      "topic": "包、导入与访问控制",
+      "prompt": "在Java中，使用private修饰的成员变量或方法具有怎样的访问特点？",
+      "options": [
+        "可以被任何其他类直接访问",
+        "可以被同一包中的所有类直接访问",
+        "只能在子类中访问",
+        "只能在本类中创建该类对象时访问"
+      ],
+      "correct_option": "D",
+      "explanation": "讲义指出，private修饰的成员变量和方法是私有成员，只有在本类中创建该类对象时，该对象才能访问自己的私有成员变量和类中的私有方法。",
+      "source_chunk_ids": [
+        "L3_s51"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t09q3",
+      "topic": "包、导入与访问控制",
+      "prompt": "关于Java中的public类和友好类，下列说法正确的是？",
+      "options": [
+        "友好类可以在任何包中的类里直接创建对象",
+        "public类只能在声明它的包中使用",
+        "public类可以在任何另外一个类中使用，而友好类应与使用它的类处于同一包中",
+        "友好类必须使用import语句后才能在同一包中使用"
+      ],
+      "correct_option": "C",
+      "explanation": "课件指出，public类可以在任何另外一个类中使用；不加public修饰的友好类，则要求使用它的类与其位于同一包中。",
+      "source_chunk_ids": [
+        "L3_s56"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t10q1",
+      "topic": "继承、重写与多态",
+      "prompt": "在Java中，若A是B的父类，以下哪项正确描述了对象上转型？",
+      "options": [
+        "将一个类声明为final，使其可以被多个子类继承",
+        "子类通过super调用父类方法时产生的对象",
+        "用子类创建对象，并将该对象的引用赋值给父类类型的引用",
+        "将父类对象的引用赋值给子类对象的引用"
+      ],
+      "correct_option": "C",
+      "explanation": "对象上转型是指用子类创建对象，并将该对象的引用放到父类类型的引用中，例如A a = new B()。",
+      "source_chunk_ids": [
+        "L4_s23"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t10q2",
+      "topic": "继承、重写与多态",
+      "prompt": "已知父类A的实例方法f()被子类B重写。若将B类对象上转型为A类对象后调用f()，实际执行的是哪一个方法？",
+      "options": [
+        "B. B类中重写后的f()方法",
+        "D. 由于上转型后不能调用任何f()方法，因此编译错误",
+        "A. A类中原来的f()方法",
+        "C. 编译器随机选择A类或B类的f()方法"
+      ],
+      "correct_option": "A",
+      "explanation": "上转型对象可以调用子类重写的实例方法；当子类重写父类实例方法时，调用该方法时实际执行子类重写的方法。",
+      "source_chunk_ids": [
+        "L4_s24"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t10q3",
+      "topic": "继承、重写与多态",
+      "prompt": "在Java继承中，如果子类声明了与父类同名的成员变量，以下说法正确的是？",
+      "options": [
+        "子类声明同名成员变量会导致程序编译错误",
+        "父类的同名成员变量会自动变为private，子类无法再访问",
+        "子类隐藏了从父类继承的同名成员变量，子类方法中使用的是子类重新声明的变量",
+        "子类重写了父类的成员变量，两个变量始终指向同一个存储位置"
+      ],
+      "correct_option": "C",
+      "explanation": "子类声明与父类同名的成员变量时，会隐藏继承的成员变量；子类自行定义的方法操作的是子类重新声明的变量。",
+      "source_chunk_ids": [
+        "L4_s9"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t11q1",
+      "topic": "抽象类与面向抽象编程",
+      "prompt": "在Java中，关于抽象类与抽象方法的说法，正确的是哪一项？",
+      "options": [
+        "抽象类可以直接使用new创建对象，但抽象方法必须由抽象类实现",
+        "任何继承抽象类的子类都不需要重写其中的抽象方法",
+        "抽象类必须只包含抽象方法，不能包含普通方法",
+        "抽象类不能使用new创建对象，但可以包含已经实现的普通方法"
+      ],
+      "correct_option": "D",
+      "explanation": "抽象类不能用new运算创建对象，但可以同时包含抽象方法和已实现的普通方法；具体子类需要重写抽象方法。",
+      "source_chunk_ids": [
+        "L4_s28",
+        "L4_s29"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t11q2",
+      "topic": "抽象类与面向抽象编程",
+      "prompt": "在面向抽象编程的柱体类设计中，将Pillar类的bottom声明为抽象类Geometry类型，而不是具体的Circle类型，主要带来的好处是什么？",
+      "options": [
+        "Pillar不依赖具体底面类型，可通过Geometry子类创建矩形底或圆形底的柱体",
+        "Pillar可以直接实例化抽象类Geometry作为柱体底面",
+        "Pillar必须为每一种底面类型分别定义一个getVolume方法",
+        "Pillar只能创建圆形底的柱体，但代码结构更简单"
+      ],
+      "correct_option": "A",
+      "explanation": "Pillar面向抽象类Geometry编程，bottom可以引用其不同子类对象，并调用子类重写的getArea方法，因此同一Pillar类能够支持矩形底和圆形底等不同底面类型。",
+      "source_chunk_ids": [
+        "L4_s30",
+        "L4_s34",
+        "L4_s36"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t11q3",
+      "topic": "抽象类与面向抽象编程",
+      "prompt": "根据面向抽象编程的思想，若程序中需要统一处理圆形和矩形的面积，最合适的设计是以下哪一项？",
+      "options": [
+        "让处理面积的代码只接收Circle对象，以便直接使用圆的实现",
+        "取消继承关系，分别为Circle和Rectangle编写完全独立的面积处理代码",
+        "在Geometry中直接实现固定的圆面积公式，所有子类都调用该公式",
+        "定义抽象类Geometry并声明抽象的getArea()方法，让Circle和Rectangle分别实现该方法"
+      ],
+      "correct_option": "D",
+      "explanation": "面向抽象编程要求重要数据面向抽象类而非具体类；Geometry抽象出getArea()行为，由Circle和Rectangle等子类分别实现。",
+      "source_chunk_ids": [
+        "L4_s30",
+        "L4_s33",
+        "L4_s35"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t12q1",
+      "topic": "接口与面向接口编程",
+      "prompt": "在Java中，使用接口进行程序设计时，接口变量的主要作用是什么？",
+      "options": [
+        "存放实现该接口的类的对象引用，并回调其实现的接口方法",
+        "只能存放接口中常量的值",
+        "用于直接创建接口的实例对象",
+        "只能调用接口中已经定义好方法体的方法"
+      ],
+      "correct_option": "A",
+      "explanation": "接口变量可以存放实现该接口的类的对象引用，从而回调该类实现的接口方法。这体现了接口与多态的核心思想。",
+      "source_chunk_ids": [
+        "L5_s10",
+        "L5_s12"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t12q2",
+      "topic": "接口与面向接口编程",
+      "prompt": "关于Java接口的实现，下列说法正确的是？",
+      "options": [
+        "一个类可以实现多个接口，并且必须重写这些接口的所有方法",
+        "一个类只能实现一个接口，且必须继承该接口",
+        "只有与接口存在继承关系的类才能实现该接口",
+        "接口中声明的方法都已经提供了具体实现，实现类无需重写"
+      ],
+      "correct_option": "A",
+      "explanation": "Java类可以通过implements实现一个或多个接口；如果实现某个接口，就必须重写该接口的所有方法。",
+      "source_chunk_ids": [
+        "L5_s4",
+        "L5_s6"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t12q3",
+      "topic": "接口与面向接口编程",
+      "prompt": "关于“接口变量做参数”的作用，下列说法正确的是？",
+      "options": [
+        "方法可以接收任何实现该接口的类的实例引用，并回调其实现的接口方法",
+        "接口类型参数只能用于访问接口中的常量，不能调用方法",
+        "方法只能接收接口本身的对象，不能接收实现该接口的类的对象",
+        "只有继承抽象类的实例才能作为接口类型参数传递"
+      ],
+      "correct_option": "A",
+      "explanation": "当方法参数声明为接口类型时，可以传入任何实现该接口的类的实例引用，并回调该类实现的接口方法。",
+      "source_chunk_ids": [
+        "L5_s12"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    }
+  ],
+  "build": {
+    "model": "gpt-5.6-luna",
+    "calls": 37,
+    "seconds": 110.8,
+    "date": "2026-11-19"
+  }
+}

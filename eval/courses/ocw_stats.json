@@ -1,0 +1,901 @@
+{
+  "_note": "Real-course fixture. Lecture text is NOT stored: chunks are re-extracted from source_files. Questions are model-generated drafts until 'reviewed' is true.",
+  "source_files": [
+    {
+      "path": "test_slide_docs/ocw_stats/mit18_05_s22_lec01.pdf",
+      "sha256": "6e3155eab5b3e98d86115f80acb59f25c876f8e79951e6d830f26902b5c7944a",
+      "chunks": 34
+    },
+    {
+      "path": "test_slide_docs/ocw_stats/mit18_05_s22_lec02.pdf",
+      "sha256": "5f8e4b037c34e7157d49420d52a23063c6f58152cb8b8ee125154b7e622cc638",
+      "chunks": 22
+    },
+    {
+      "path": "test_slide_docs/ocw_stats/mit18_05_s22_lec03.pdf",
+      "sha256": "d32247c1baee591605d14fccc2b551a084d3b14d1ccb6194991bff24e643fcd1",
+      "chunks": 23
+    },
+    {
+      "path": "test_slide_docs/ocw_stats/mit18_05_s22_lec04.pdf",
+      "sha256": "ae4eb684ca2f8d56c5564ab05c0ce79930f0502e686ba333f49f142e87e265e5",
+      "chunks": 31
+    },
+    {
+      "path": "test_slide_docs/ocw_stats/mit18_05_s22_lec05a.pdf",
+      "sha256": "07e20106b52b54927ca143ac5a609e1e0af08826fd6e920c64f11a745b2871dc",
+      "chunks": 25
+    }
+  ],
+  "topics": {
+    "Sets and set operations": [
+      "L1_p15",
+      "L1_p16",
+      "L1_p17",
+      "L1_p18",
+      "L1_p19"
+    ],
+    "Counting principles": [
+      "L1_p12",
+      "L1_p13",
+      "L1_p14",
+      "L1_p20",
+      "L1_p21",
+      "L1_p22",
+      "L1_p23",
+      "L1_p24",
+      "L1_p25"
+    ],
+    "Permutations and combinations": [
+      "L1_p26",
+      "L1_p27",
+      "L1_p28",
+      "L1_p29",
+      "L1_p30",
+      "L1_p31",
+      "L1_p32",
+      "L1_p33"
+    ],
+    "Probability spaces and events": [
+      "L2_p3",
+      "L2_p4",
+      "L2_p5",
+      "L2_p6",
+      "L2_p7",
+      "L2_p9",
+      "L2_p10",
+      "L2_p11",
+      "L2_p12",
+      "L2_p13"
+    ],
+    "Probability rules and sample-space modeling": [
+      "L2_p14",
+      "L2_p15",
+      "L2_p16",
+      "L2_p17",
+      "L2_p18",
+      "L2_p19",
+      "L2_p20",
+      "L2_p21"
+    ],
+    "Conditional probability and total probability": [
+      "L3_p4",
+      "L3_p5",
+      "L3_p6",
+      "L3_p7",
+      "L3_p8",
+      "L3_p9",
+      "L3_p10",
+      "L3_p11",
+      "L3_p12",
+      "L3_p13",
+      "L3_p14"
+    ],
+    "Independence and Bayes theorem": [
+      "L3_p15",
+      "L3_p16",
+      "L3_p17",
+      "L3_p18",
+      "L3_p19",
+      "L3_p20",
+      "L3_p21",
+      "L3_p22"
+    ],
+    "Discrete random variables": [
+      "L4_p3",
+      "L4_p4",
+      "L4_p5",
+      "L4_p6",
+      "L4_p7",
+      "L4_p8",
+      "L4_p9"
+    ],
+    "Expectation and discrete distributions": [
+      "L4_p10",
+      "L4_p11",
+      "L4_p12",
+      "L4_p13",
+      "L4_p14",
+      "L4_p15",
+      "L4_p16",
+      "L4_p17",
+      "L4_p18",
+      "L4_p19",
+      "L4_p20",
+      "L4_p21",
+      "L4_p22",
+      "L4_p23",
+      "L4_p24",
+      "L4_p25",
+      "L4_p26",
+      "L4_p27",
+      "L4_p28",
+      "L4_p29",
+      "L4_p30"
+    ],
+    "Variance and standard deviation": [
+      "L5_p4",
+      "L5_p5",
+      "L5_p6",
+      "L5_p7",
+      "L5_p8",
+      "L5_p9",
+      "L5_p10",
+      "L5_p11",
+      "L5_p12"
+    ],
+    "Continuous random variables": [
+      "L5_p13",
+      "L5_p14",
+      "L5_p15",
+      "L5_p16",
+      "L5_p17",
+      "L5_p18",
+      "L5_p19",
+      "L5_p20",
+      "L5_p21",
+      "L5_p22"
+    ],
+    "Exponential distribution": [
+      "L5_p23",
+      "L5_p24"
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "t01q1",
+      "topic": "Sets and set operations",
+      "prompt": "Using the sets of months defined in the lecture, which set represents the months with 31 days and an “r” in their name?",
+      "options": [
+        "{Jan, Mar, May, Jul, Aug, Oct, Dec}",
+        "{Jan, Mar, Oct, Dec}",
+        "{Jan, Feb, Mar, Apr, Sep, Oct, Nov, Dec}",
+        "{Feb, Apr, Sep, Nov}"
+      ],
+      "correct_option": "B",
+      "explanation": "The intersection of the 31-day-month set and the set of months containing an “r” is {Jan, Mar, Oct, Dec}.",
+      "source_chunk_ids": [
+        "L1_p15"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t01q2",
+      "topic": "Sets and set operations",
+      "prompt": "Which statement correctly describes the Cartesian product of two sets, S and T?",
+      "options": [
+        "S × T is the set of elements that are in both S and T.",
+        "S × T is the set of pairs (s, t) where s is in S and t is in T.",
+        "S × T is the set of elements in S but not in T.",
+        "S × T is the set of elements that are in either S or T."
+      ],
+      "correct_option": "B",
+      "explanation": "The Cartesian product S × T consists of ordered pairs (s, t) with s ∈ S and t ∈ T. The other options describe intersection, union, and set difference, respectively.",
+      "source_chunk_ids": [
+        "L1_p17"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t01q3",
+      "topic": "Sets and set operations",
+      "prompt": "Which formula gives the size of the union of two sets, A and B?",
+      "options": [
+        "|A ∪ B| = |A| · |B|",
+        "|A ∪ B| = |A ∩ B| − |A| − |B|",
+        "|A ∪ B| = |A| + |B| − |A ∩ B|",
+        "|A ∪ B| = |A| + |B|"
+      ],
+      "correct_option": "C",
+      "explanation": "The inclusion-exclusion principle states that the size of the union is the sum of the sizes of the two sets minus the size of their intersection, which would otherwise be counted twice.",
+      "source_chunk_ids": [
+        "L1_p18"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q1",
+      "topic": "Counting principles",
+      "prompt": "A DNA sequence has 3 positions, and each position can contain one of 4 nucleotides: A, C, G, or T. How many different DNA sequences of length 3 are possible?",
+      "options": [
+        "12",
+        "24",
+        "81",
+        "64"
+      ],
+      "correct_option": "D",
+      "explanation": "By the rule of product, each of the 3 positions has 4 choices, so there are 4 × 4 × 4 = 64 possible sequences.",
+      "source_chunk_ids": [
+        "L1_p20",
+        "L1_p21"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q2",
+      "topic": "Counting principles",
+      "prompt": "In the wardrobe example, why are the numbers of choices along each path multiplied together?",
+      "options": [
+        "Because the numbers of choices along each path must be added regardless of compatibility",
+        "Because each outfit must contain exactly three shirts",
+        "Because all shirts, sweaters, and pants must have the same color",
+        "Because the rule of product counts combinations of successive choices by multiplying the numbers of choices"
+      ],
+      "correct_option": "D",
+      "explanation": "The solution uses the rule of product: for a given compatible path, the number of choices at each successive stage is multiplied to count the outfits on that path. The resulting path counts are then added.",
+      "source_chunk_ids": [
+        "L1_p25"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q3",
+      "topic": "Counting principles",
+      "prompt": "If there are 3 shirt choices and 4 pant choices, how many different shirt-and-pant outfits can be formed?",
+      "options": [
+        "8",
+        "12",
+        "7",
+        "16"
+      ],
+      "correct_option": "B",
+      "explanation": "By the rule of product, each of the 3 shirts can be paired with each of the 4 pants, giving 3 × 4 = 12 outfits. This is the example presented in the lecture.",
+      "source_chunk_ids": [
+        "L1_p20"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q1",
+      "topic": "Permutations and combinations",
+      "prompt": "Which statement correctly distinguishes a permutation from a combination?",
+      "options": [
+        "A permutation is an ordered list, while a combination is a subset in which order does not matter.",
+        "Both permutations and combinations are ordered lists.",
+        "Both permutations and combinations are subsets in which order does not matter.",
+        "A permutation is a subset, while a combination is an ordered list."
+      ],
+      "correct_option": "A",
+      "explanation": "The lecture defines a permutation as an ordered list of k things and a combination as a subset of k things, so order distinguishes the two.",
+      "source_chunk_ids": [
+        "L1_p31"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q2",
+      "topic": "Permutations and combinations",
+      "prompt": "Which formula gives the number of permutations of k things chosen from n things?",
+      "options": [
+        "\\(\\frac{k!}{(n-k)!}\\)",
+        "\\(\\frac{n!}{k!(n-k)!}\\)",
+        "\\(\\frac{(n-k)!}{n!}\\)",
+        "\\(\\frac{n!}{(n-k)!}\\)"
+      ],
+      "correct_option": "D",
+      "explanation": "The number of ordered lists of k things from n is \\(nP_k=\\frac{n!}{(n-k)!}\\).",
+      "source_chunk_ids": [
+        "L1_p31"
+      ],
+      "purpose": "initial",
+      "flagged": true,
+      "flag_reason": "correct answer has no word overlap with cited sources",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q3",
+      "topic": "Permutations and combinations",
+      "prompt": "Which of the following is a combination of 3 things chosen from the set {a, b, c, d}?",
+      "options": [
+        "{c, b, a}",
+        "acb",
+        "abc",
+        "{a, b, c}"
+      ],
+      "correct_option": "D",
+      "explanation": "A combination is a subset in which order does not matter, so {a, b, c} is a combination. The strings abc and acb represent ordered permutations, while {c, b, a} denotes the same subset rather than a distinct combination.",
+      "source_chunk_ids": [
+        "L1_p29",
+        "L1_p30",
+        "L1_p32"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q1",
+      "topic": "Probability spaces and events",
+      "prompt": "Which statement correctly defines an event in a probability space?",
+      "options": [
+        "A set containing all possible outcomes",
+        "A function assigning probabilities to outcomes",
+        "A subset of the sample space",
+        "A procedure that can be repeated"
+      ],
+      "correct_option": "C",
+      "explanation": "An event is defined as a subset of the sample space, which is the set of all possible outcomes.",
+      "source_chunk_ids": [
+        "L2_p4"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q2",
+      "topic": "Probability spaces and events",
+      "prompt": "For one toss of a fair coin, what is the sample space?",
+      "options": [
+        "{Heads only}",
+        "{H, T, HT}",
+        "{H, T}",
+        "{1, 2}"
+      ],
+      "correct_option": "C",
+      "explanation": "The sample space is the set of all possible outcomes. For one fair coin toss, the possible outcomes are heads and tails, so the sample space is {H, T}.",
+      "source_chunk_ids": [
+        "L2_p5"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q3",
+      "topic": "Probability spaces and events",
+      "prompt": "Consider tossing a coin three times. Are the events “exactly 2 heads” and “exactly 2 tails” disjoint?",
+      "options": [
+        "Yes, because no single outcome can have both exactly 2 heads and exactly 2 tails",
+        "No, because the two events contain the same outcomes",
+        "Yes, because every three-toss outcome belongs to one of the two events",
+        "No, because all events in a coin-toss experiment overlap"
+      ],
+      "correct_option": "A",
+      "explanation": "The events are disjoint because a three-toss outcome cannot simultaneously contain exactly 2 heads and exactly 2 tails.",
+      "source_chunk_ids": [
+        "L2_p11"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q1",
+      "topic": "Probability rules and sample-space modeling",
+      "prompt": "If an event A has probability 0.7, what is the probability of its complement Aᶜ?",
+      "options": [
+        "0.7",
+        "1.7",
+        "0.3",
+        "1.0"
+      ],
+      "correct_option": "C",
+      "explanation": "The complement rule states that P(Aᶜ) = 1 − P(A). Thus, P(Aᶜ) = 1 − 0.7 = 0.3.",
+      "source_chunk_ids": [
+        "L2_p14"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q2",
+      "topic": "Probability rules and sample-space modeling",
+      "prompt": "For an experiment consisting of flipping a coin twice, which set correctly represents the sample space of ordered outcomes?",
+      "options": [
+        "{H, T}",
+        "{HH, HT, TH, TT}",
+        "{2H, 2T}",
+        "{HH, TT}"
+      ],
+      "correct_option": "B",
+      "explanation": "The sample space lists all possible ordered outcomes of the two tosses: HH, HT, TH, and TT. The set {HH, TT} represents only the event that the tosses are the same, not the full sample space.",
+      "source_chunk_ids": [
+        "L2_p20",
+        "L2_p21"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q3",
+      "topic": "Probability rules and sample-space modeling",
+      "prompt": "If two events L and R are disjoint, which probability rule applies?",
+      "options": [
+        "P(L ∪ R) = P(L) + P(R) − P(L ∩ R)",
+        "P(L ∪ R) = 1 − P(L)",
+        "P(L ∪ R) = P(L) + P(R)",
+        "P(L ∪ R) = P(L)P(R)"
+      ],
+      "correct_option": "C",
+      "explanation": "For disjoint events, L and R have no overlap, so P(L ∪ R) equals the sum of their probabilities.",
+      "source_chunk_ids": [
+        "L2_p14"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q1",
+      "topic": "Conditional probability and total probability",
+      "prompt": "Which formula correctly defines the conditional probability of event A given event B, assuming P(B) ≠ 0?",
+      "options": [
+        "P(A|B) = P(A) / P(B)",
+        "P(A|B) = P(A ∩ B) / P(B)",
+        "P(A|B) = P(A) + P(B)",
+        "P(A|B) = P(A ∩ B) / P(A)"
+      ],
+      "correct_option": "B",
+      "explanation": "Conditional probability is defined as the probability of both A and B occurring divided by the probability of B: P(A|B) = P(A ∩ B)/P(B), provided P(B) is not zero.",
+      "source_chunk_ids": [
+        "L3_p5"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q2",
+      "topic": "Conditional probability and total probability",
+      "prompt": "In a probability tree, what does the probability on the branch from event A₁ to event B₂ represent?",
+      "options": [
+        "P(A₁ | B₂)",
+        "P(A₁ ∩ B₂)",
+        "P(B₂ | A₁)",
+        "P(B₂)"
+      ],
+      "correct_option": "C",
+      "explanation": "A branch extending from A₁ to B₂ represents the probability of B₂ given that A₁ has occurred, written P(B₂ | A₁).",
+      "source_chunk_ids": [
+        "L3_p10"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q3",
+      "topic": "Conditional probability and total probability",
+      "prompt": "If B₁, B₂, and B₃ partition the sample space, which expression gives the total probability of event A?",
+      "options": [
+        "P(A) = P(B₁|A)P(B₁) + P(B₂|A)P(B₂) + P(B₃|A)P(B₃)",
+        "P(A) = P(A|B₁)P(B₁) + P(A|B₂)P(B₂) + P(A|B₃)P(B₃)",
+        "P(A) = P(A∩B₁)P(A∩B₂)P(A∩B₃)",
+        "P(A) = P(A|B₁) + P(A|B₂) + P(A|B₃)"
+      ],
+      "correct_option": "B",
+      "explanation": "The law of total probability sums the conditional probabilities of A within each partition part, weighted by the probabilities of those parts.",
+      "source_chunk_ids": [
+        "L3_p7"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q1",
+      "topic": "Independence and Bayes theorem",
+      "prompt": "What does Bayes’ theorem allow you to find?",
+      "options": [
+        "The probability that two events are independent without knowing any probabilities",
+        "The probability of an event without considering any conditions",
+        "The conditional probability P(A|B) from P(B|A) and related probabilities",
+        "The total number of possible outcomes in an experiment"
+      ],
+      "correct_option": "C",
+      "explanation": "Bayes’ theorem allows conditional probabilities to be inverted: it finds P(A|B) from P(B|A), along with P(A) and P(B).",
+      "source_chunk_ids": [
+        "L3_p17"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q2",
+      "topic": "Independence and Bayes theorem",
+      "prompt": "Two fair dice are rolled. Let A be the event that the first die is 3, B the event that the sum is 6, and C the event that the sum is 7. Which statement is correct?",
+      "options": [
+        "A is independent of both B and C.",
+        "A is independent of B but not C.",
+        "A is independent of C but not B.",
+        "A is independent of neither B nor C."
+      ],
+      "correct_option": "C",
+      "explanation": "A and C are independent because knowing that the first die is 3 does not change the probability that the sum is 7. However, A and B are not independent, since a first die of 3 changes the probability of obtaining a sum of 6.",
+      "source_chunk_ids": [
+        "L3_p16"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q3",
+      "topic": "Independence and Bayes theorem",
+      "prompt": "Which condition is equivalent to events A and B being independent?",
+      "options": [
+        "P(A ∩ B) = P(A)P(B)",
+        "P(A | B) = P(B | A)",
+        "P(A ∪ B) = P(A)P(B)",
+        "P(A ∩ B) = P(A) + P(B)"
+      ],
+      "correct_option": "A",
+      "explanation": "Events A and B are independent exactly when the probability of their intersection equals the product of their probabilities: P(A ∩ B) = P(A)P(B).",
+      "source_chunk_ids": [
+        "L3_p15"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q1",
+      "topic": "Discrete random variables",
+      "prompt": "For a discrete random variable X, what does its probability mass function p(a) represent?",
+      "options": [
+        "The probability that X equals a",
+        "The cumulative probability of all possible values of X",
+        "The probability that X is less than or equal to a",
+        "The numerical value assigned to each outcome by X"
+      ],
+      "correct_option": "A",
+      "explanation": "The probability mass function is defined by p(a) = P(X = a), so it gives the probability that X equals a.",
+      "source_chunk_ids": [
+        "L4_p3"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q2",
+      "topic": "Discrete random variables",
+      "prompt": "For a random variable X, what does the cumulative distribution function F(a) represent?",
+      "options": [
+        "The average value of X",
+        "The probability that X is less than or equal to a",
+        "The probability that X is exactly equal to a",
+        "The probability that X is greater than a"
+      ],
+      "correct_option": "B",
+      "explanation": "The CDF is the probability accumulated from the left, so F(a) = P(X ≤ a).",
+      "source_chunk_ids": [
+        "L4_p4",
+        "L4_p5"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q3",
+      "topic": "Discrete random variables",
+      "prompt": "Which property must a probability mass function (pmf) of a discrete random variable satisfy?",
+      "options": [
+        "It must equal 1 for every possible outcome.",
+        "It must be decreasing as the input increases.",
+        "Its values must sum to 1 over all possible outcomes.",
+        "Its values must approach 1 as the input approaches infinity."
+      ],
+      "correct_option": "C",
+      "explanation": "A discrete random variable's pmf assigns probabilities to its possible values, and those probabilities must sum to 1. The other properties describe neither the required behavior of a pmf nor its basic definition.",
+      "source_chunk_ids": [
+        "L4_p6"
+      ],
+      "purpose": "initial",
+      "flagged": true,
+      "flag_reason": "correct answer has no word overlap with cited sources",
+      "reviewed": false
+    },
+    {
+      "question_id": "t09q1",
+      "topic": "Expectation and discrete distributions",
+      "prompt": "A discrete random variable X takes values x₁, x₂, ... with probabilities p(x₁), p(x₂), .... Which formula gives its expected value?",
+      "options": [
+        "E[X] = the most probable value of X",
+        "E[X] = ∑ p(xᵢ) / xᵢ",
+        "E[X] = ∑ xᵢp(xᵢ)",
+        "E[X] = ∑ xᵢ + p(xᵢ)"
+      ],
+      "correct_option": "C",
+      "explanation": "The expected value is found by multiplying each possible value by its probability and summing: E[X] = ∑ xᵢp(xᵢ).",
+      "source_chunk_ids": [
+        "L4_p20"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t09q2",
+      "topic": "Expectation and discrete distributions",
+      "prompt": "If X is the number of successes in n independent Bernoulli(p) trials, what is E[X]?",
+      "options": [
+        "B. n+p",
+        "D. n(1-p)",
+        "A. np",
+        "C. p/n"
+      ],
+      "correct_option": "C",
+      "explanation": "A Binomial(n, p) random variable counts successes in n independent Bernoulli(p) trials, and its expected value is E[X] = np.",
+      "source_chunk_ids": [
+        "L4_p25"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t09q3",
+      "topic": "Expectation and discrete distributions",
+      "prompt": "If X follows a geometric distribution with success probability p and counts the number of failures before the first success, what is E[X]?",
+      "options": [
+        "(1-p)/p",
+        "p/(1-p)",
+        "p",
+        "1-p"
+      ],
+      "correct_option": "A",
+      "explanation": "For X ~ Geometric(p) defined as the number of failures before the first success, the lecture states that E[X] = (1-p)/p.",
+      "source_chunk_ids": [
+        "L4_p26"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t10q1",
+      "topic": "Variance and standard deviation",
+      "prompt": "Which statement correctly describes the relationship between variance and standard deviation for a random variable X?",
+      "options": [
+        "Standard deviation is the square of the variance.",
+        "Variance and standard deviation are always equal.",
+        "Variance is the square root of the standard deviation.",
+        "Standard deviation is the square root of the variance."
+      ],
+      "correct_option": "D",
+      "explanation": "The lecture defines standard deviation as σ = √Var(X), so standard deviation is the square root of the variance.",
+      "source_chunk_ids": [
+        "L5_p4"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t10q2",
+      "topic": "Variance and standard deviation",
+      "prompt": "If a discrete random variable X has Var(X) = 0, what must be true?",
+      "options": [
+        "X takes at least two different values",
+        "X is constant",
+        "X has standard deviation 1",
+        "X has mean 0"
+      ],
+      "correct_option": "B",
+      "explanation": "A variance of zero means there is no variation in X, so X must be constant.",
+      "source_chunk_ids": [
+        "L5_p6"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t10q3",
+      "topic": "Variance and standard deviation",
+      "prompt": "What does the variance of a discrete random variable measure?",
+      "options": [
+        "The units in which the random variable is measured",
+        "The spread of probability mass about the mean",
+        "The most probable value of the random variable",
+        "The probability that the random variable equals its mean"
+      ],
+      "correct_option": "B",
+      "explanation": "Variance measures the spread of probability mass about the mean. It is defined as the expected squared deviation from the mean.",
+      "source_chunk_ids": [
+        "L5_p4"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t11q1",
+      "topic": "Continuous random variables",
+      "prompt": "For a continuous random variable with probability density function f(x), how is the probability P(c ≤ X ≤ d) determined?",
+      "options": [
+        "By evaluating the area under f(x) from c to d",
+        "By evaluating f(c) + f(d)",
+        "By counting the number of possible values between c and d",
+        "By evaluating the maximum value of f(x) on [c,d]"
+      ],
+      "correct_option": "A",
+      "explanation": "For a continuous random variable, probability over an interval is represented by the area under the pdf over that interval, computed using an integral.",
+      "source_chunk_ids": [
+        "L5_p14",
+        "L5_p16"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t11q2",
+      "topic": "Continuous random variables",
+      "prompt": "For a continuous random variable X, what does the cumulative distribution function F(x) represent?",
+      "options": [
+        "The value of the probability density function at x",
+        "The probability that X is greater than x",
+        "The probability that X is less than or equal to x",
+        "The probability that X is exactly equal to x"
+      ],
+      "correct_option": "C",
+      "explanation": "By definition, the cumulative distribution function is F(x) = P(X ≤ x), representing the probability that X is at most x.",
+      "source_chunk_ids": [
+        "L5_p15",
+        "L5_p17"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t11q3",
+      "topic": "Continuous random variables",
+      "prompt": "Which condition must a probability density function f(x) for a continuous random variable satisfy?",
+      "options": [
+        "f(x) must be an integer for every x",
+        "f(x) must be nonnegative for every x",
+        "f(x) must equal 1 for every x",
+        "f(x) must be negative for some x"
+      ],
+      "correct_option": "B",
+      "explanation": "A probability density function satisfies f(x) ≥ 0, as shown in the lecture definition. The other conditions are not required and can be inconsistent with a valid density.",
+      "source_chunk_ids": [
+        "L5_p15"
+      ],
+      "purpose": "initial",
+      "flagged": true,
+      "flag_reason": "correct answer has no word overlap with cited sources",
+      "reviewed": false
+    },
+    {
+      "question_id": "t12q1",
+      "topic": "Exponential distribution",
+      "prompt": "Which statement correctly describes an exponential random variable with rate parameter λ?",
+      "options": [
+        "It has density f(x) = λe^{-λx} for all real x and models only discrete outcomes.",
+        "It can take only integer values and is used to model the number of trials until success.",
+        "It has density f(x) = λe^{-λx} for x ≥ 0 and is commonly used to model waiting times.",
+        "It has a constant density on the interval [0, λ]."
+      ],
+      "correct_option": "C",
+      "explanation": "The lecture defines the exponential density as f(x) = λe^{-λx} for x ≥ 0 and identifies waiting time as a common model.",
+      "source_chunk_ids": [
+        "L5_p23"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t12q2",
+      "topic": "Exponential distribution",
+      "prompt": "What type of quantity is commonly modeled by an exponential random variable?",
+      "options": [
+        "C A discrete count with only finitely many possible values",
+        "B A fixed categorical label",
+        "A waiting time",
+        "D A normally distributed measurement"
+      ],
+      "correct_option": "C",
+      "explanation": "The lecture identifies waiting time as a model for an exponential random variable. The other options do not describe the core application given in the material.",
+      "source_chunk_ids": [
+        "L5_p23",
+        "L5_p24"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t12q3",
+      "topic": "Exponential distribution",
+      "prompt": "For an exponential random variable with rate parameter λ, which formula gives its cumulative distribution function for x ≥ 0?",
+      "options": [
+        "F(x) = e^(λx)",
+        "F(x) = 1 − e^(−λx)",
+        "F(x) = λe^(−λx)",
+        "F(x) = 1 − λe^(−x)"
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture states that the exponential distribution has cumulative distribution function F(x) = 1 − e^(−λx) for x ≥ 0. The expression λe^(−λx) is its density, not its CDF.",
+      "source_chunk_ids": [
+        "L5_p23"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    }
+  ],
+  "build": {
+    "model": "gpt-5.6-luna",
+    "level": "basic",
+    "calls": 37,
+    "seconds": 95.7,
+    "date": "2026-11-19"
+  }
+}

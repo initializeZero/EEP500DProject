@@ -1,0 +1,832 @@
+{
+  "_note": "Real-course fixture. Lecture text is NOT stored: chunks are re-extracted from source_files. Questions are model-generated drafts until 'reviewed' is true.",
+  "source_files": [
+    {
+      "path": "test_slide_docs/ee348_signals/1(a)  Signals and systems part 1.pdf",
+      "sha256": "6f1d9e18a315050a479cb95e9db012d428aac031778c35e3a52ccbbeeed1d2db",
+      "chunks": 61
+    },
+    {
+      "path": "test_slide_docs/ee348_signals/1(b)  Signals and systems part 2.pdf",
+      "sha256": "67d578259518becd5cb69fb43ed3bedb4ccf9d4e2ae9e18acab849483dba3769",
+      "chunks": 47
+    },
+    {
+      "path": "test_slide_docs/ee348_signals/2 LTI system.pdf",
+      "sha256": "bd3fa843bceb8765b8f414271a203bf02b9b05ed4b4731a23296e27841653ddc",
+      "chunks": 56
+    },
+    {
+      "path": "test_slide_docs/ee348_signals/3 Fourier Series.pdf",
+      "sha256": "a24ab2d89de6d605255b27aa1dfba9cd09ceee16602506716f3cddd4f27ffb05",
+      "chunks": 61
+    },
+    {
+      "path": "test_slide_docs/ee348_signals/4 Fourier Transform.pdf",
+      "sha256": "bcbeca036c5443bd5e52db015b6f3349448c62092690061826f2ef99f324516f",
+      "chunks": 76
+    }
+  ],
+  "topics": {
+    "Signal representations and classifications": [
+      "L1_p2",
+      "L1_p3",
+      "L1_p4",
+      "L1_p5",
+      "L1_p6",
+      "L1_p7",
+      "L1_p23",
+      "L1_p24",
+      "L1_p25",
+      "L1_p26",
+      "L1_p27",
+      "L1_p28",
+      "L1_p32",
+      "L1_p33",
+      "L1_p34"
+    ],
+    "Signal energy, power, and properties": [
+      "L1_p9",
+      "L1_p10",
+      "L1_p11",
+      "L1_p12",
+      "L1_p13",
+      "L1_p14",
+      "L1_p15",
+      "L1_p16",
+      "L1_p17",
+      "L1_p18",
+      "L1_p19",
+      "L1_p20",
+      "L1_p21",
+      "L1_p22",
+      "L1_p66",
+      "L1_p67",
+      "L1_p68",
+      "L1_p69",
+      "L1_p70"
+    ],
+    "Elementary continuous- and discrete-time signals": [
+      "L1_p35",
+      "L1_p36",
+      "L1_p37",
+      "L1_p38",
+      "L1_p39",
+      "L1_p40",
+      "L1_p41",
+      "L1_p42",
+      "L1_p43",
+      "L1_p44",
+      "L1_p45",
+      "L1_p46",
+      "L1_p47",
+      "L1_p48",
+      "L1_p49",
+      "L1_p50",
+      "L1_p51",
+      "L1_p52",
+      "L1_p54",
+      "L1_p55",
+      "L1_p56",
+      "L1_p57",
+      "L1_p58",
+      "L1_p62",
+      "L1_p63",
+      "L1_p64"
+    ],
+    "Systems, interconnections, and system properties": [
+      "L2_p2",
+      "L2_p3",
+      "L2_p4",
+      "L2_p5",
+      "L2_p6",
+      "L2_p7",
+      "L2_p8",
+      "L2_p9",
+      "L2_p10",
+      "L2_p11",
+      "L2_p12",
+      "L2_p13",
+      "L2_p14",
+      "L2_p15",
+      "L2_p16",
+      "L2_p17",
+      "L2_p18",
+      "L2_p19",
+      "L2_p20",
+      "L2_p21",
+      "L2_p22",
+      "L2_p23",
+      "L2_p24",
+      "L2_p25",
+      "L2_p26",
+      "L2_p27",
+      "L2_p28",
+      "L2_p29",
+      "L2_p30",
+      "L2_p31",
+      "L2_p32",
+      "L2_p33",
+      "L2_p34",
+      "L2_p35",
+      "L2_p36",
+      "L2_p38",
+      "L2_p39",
+      "L2_p40",
+      "L2_p41",
+      "L2_p43",
+      "L2_p44",
+      "L2_p45",
+      "L2_p46",
+      "L2_p47",
+      "L2_p48",
+      "L2_p49"
+    ],
+    "LTI systems and convolution": [
+      "L3_p3",
+      "L3_p4",
+      "L3_p5",
+      "L3_p6",
+      "L3_p7",
+      "L3_p8",
+      "L3_p9",
+      "L3_p10",
+      "L3_p11",
+      "L3_p13",
+      "L3_p14",
+      "L3_p15",
+      "L3_p16",
+      "L3_p17",
+      "L3_p18",
+      "L3_p19",
+      "L3_p20",
+      "L3_p21",
+      "L3_p22",
+      "L3_p23",
+      "L3_p24",
+      "L3_p25",
+      "L3_p26",
+      "L3_p27",
+      "L3_p28",
+      "L3_p29",
+      "L3_p30",
+      "L3_p31",
+      "L3_p32",
+      "L3_p33",
+      "L3_p34",
+      "L3_p35",
+      "L3_p36",
+      "L3_p39",
+      "L3_p40",
+      "L3_p41",
+      "L3_p42",
+      "L3_p45",
+      "L3_p47",
+      "L3_p48",
+      "L3_p49",
+      "L3_p50",
+      "L3_p51",
+      "L3_p52",
+      "L3_p53",
+      "L3_p54",
+      "L3_p55",
+      "L3_p56"
+    ],
+    "LTI impulse-response criteria": [
+      "L3_p58",
+      "L3_p59",
+      "L3_p60",
+      "L3_p61",
+      "L3_p62",
+      "L3_p63"
+    ],
+    "Fourier series representations and properties": [
+      "L4_p2",
+      "L4_p3",
+      "L4_p4",
+      "L4_p5",
+      "L4_p6",
+      "L4_p7",
+      "L4_p8",
+      "L4_p9",
+      "L4_p10",
+      "L4_p11",
+      "L4_p12",
+      "L4_p13",
+      "L4_p14",
+      "L4_p15",
+      "L4_p16",
+      "L4_p18",
+      "L4_p19",
+      "L4_p20",
+      "L4_p21",
+      "L4_p22",
+      "L4_p23",
+      "L4_p24",
+      "L4_p26",
+      "L4_p27",
+      "L4_p28",
+      "L4_p29",
+      "L4_p30",
+      "L4_p31",
+      "L4_p35",
+      "L4_p36",
+      "L4_p38",
+      "L4_p39",
+      "L4_p40",
+      "L4_p41",
+      "L4_p44",
+      "L4_p45",
+      "L4_p46",
+      "L4_p48",
+      "L4_p49",
+      "L4_p50",
+      "L4_p51",
+      "L4_p52",
+      "L4_p53",
+      "L4_p54",
+      "L4_p55",
+      "L4_p56",
+      "L4_p57",
+      "L4_p58",
+      "L4_p59",
+      "L4_p60",
+      "L4_p61",
+      "L4_p62",
+      "L4_p63",
+      "L4_p64",
+      "L4_p65",
+      "L4_p66",
+      "L4_p67",
+      "L4_p68",
+      "L4_p69",
+      "L4_p70"
+    ],
+    "Continuous-time Fourier transform and applications": [
+      "L5_p2",
+      "L5_p3",
+      "L5_p4",
+      "L5_p5",
+      "L5_p5_1",
+      "L5_p6",
+      "L5_p7",
+      "L5_p8",
+      "L5_p9",
+      "L5_p10",
+      "L5_p11",
+      "L5_p12",
+      "L5_p13",
+      "L5_p14",
+      "L5_p15",
+      "L5_p16",
+      "L5_p17",
+      "L5_p18",
+      "L5_p19",
+      "L5_p20",
+      "L5_p21",
+      "L5_p22",
+      "L5_p23",
+      "L5_p24",
+      "L5_p25",
+      "L5_p26",
+      "L5_p27",
+      "L5_p28",
+      "L5_p29",
+      "L5_p30",
+      "L5_p31",
+      "L5_p32",
+      "L5_p33",
+      "L5_p34",
+      "L5_p35",
+      "L5_p36",
+      "L5_p38",
+      "L5_p39",
+      "L5_p41",
+      "L5_p42",
+      "L5_p43",
+      "L5_p44",
+      "L5_p45",
+      "L5_p46",
+      "L5_p47",
+      "L5_p48",
+      "L5_p49",
+      "L5_p50",
+      "L5_p51",
+      "L5_p52",
+      "L5_p53",
+      "L5_p54",
+      "L5_p55",
+      "L5_p56",
+      "L5_p57",
+      "L5_p58",
+      "L5_p59",
+      "L5_p60",
+      "L5_p61",
+      "L5_p62",
+      "L5_p63",
+      "L5_p64",
+      "L5_p65",
+      "L5_p66",
+      "L5_p67",
+      "L5_p68",
+      "L5_p69",
+      "L5_p71",
+      "L5_p72",
+      "L5_p73",
+      "L5_p74",
+      "L5_p75",
+      "L5_p76",
+      "L5_p77",
+      "L5_p78"
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "t01q1",
+      "topic": "Signal representations and classifications",
+      "prompt": "For a signal x(t), which expression gives its even part?",
+      "options": [
+        "A. x_e(t) = 1/2 [x(t) + x(-t)]",
+        "C. x_e(t) = x(-t)",
+        "B. x_e(t) = 1/2 [x(t) - x(-t)]",
+        "D. x_e(t) = -x(t)"
+      ],
+      "correct_option": "A",
+      "explanation": "The even part of x(t) is defined as one-half the sum of x(t) and its time-reversed version x(-t).",
+      "source_chunk_ids": [
+        "L1_p24"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t01q2",
+      "topic": "Signal representations and classifications",
+      "prompt": "Which condition defines a periodic discrete-time signal x[n]?",
+      "options": [
+        "x[n] = -x[n + N] for all n, where N > 0",
+        "x[n] = x[n + N] for all n, where N > 0",
+        "x[n] = x[n - N] for one value of n, where N > 0",
+        "x[n] = x[n + t] for all t, where t > 0"
+      ],
+      "correct_option": "B",
+      "explanation": "A discrete-time signal is periodic when there is a positive period N such that x[n] = x[n + N] for every n.",
+      "source_chunk_ids": [
+        "L1_p25"
+      ],
+      "purpose": "initial",
+      "flagged": true,
+      "flag_reason": "correct answer has no word overlap with cited sources",
+      "reviewed": false
+    },
+    {
+      "question_id": "t01q3",
+      "topic": "Signal representations and classifications",
+      "prompt": "When a discrete-time sequence is obtained by sampling a continuous-time signal, what does x[n] represent?",
+      "options": [
+        "The derivative of the analog signal at time nT",
+        "The value of the analog signal at time nT",
+        "The value of the analog signal at time n+T",
+        "The average value of the analog signal over an interval of length T"
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture states that, when sequences are obtained by sampling, x[n] is the value of the analog signal at x_c(nT), where T is the sampling period.",
+      "source_chunk_ids": [
+        "L1_p6"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q1",
+      "topic": "Signal energy, power, and properties",
+      "prompt": "Which condition defines a power signal?",
+      "options": [
+        "Its total energy is finite, so E∞ < ∞.",
+        "Its total energy and average power are both zero.",
+        "Its average power satisfies 0 < P∞ < ∞.",
+        "Its average power is infinite, so P∞ = ∞."
+      ],
+      "correct_option": "C",
+      "explanation": "A power signal is defined as one whose average power satisfies 0 < P∞ < ∞. A signal with finite total energy is instead classified as an energy signal.",
+      "source_chunk_ids": [
+        "L1_p9"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q2",
+      "topic": "Signal energy, power, and properties",
+      "prompt": "When is a continuous-time signal considered stable according to the absolute-integrability criterion?",
+      "options": [
+        "When the integral of its magnitude over all time is finite",
+        "When the sum of its samples over all integer indices is finite",
+        "When its average power over all time is finite",
+        "When its energy is infinite but its amplitude is bounded"
+      ],
+      "correct_option": "A",
+      "explanation": "A continuous-time signal is stable if it is absolutely integrable, meaning the integral of |x(t)| from −∞ to ∞ is finite. The summation criterion applies to discrete-time signals.",
+      "source_chunk_ids": [
+        "L1_p68"
+      ],
+      "purpose": "initial",
+      "flagged": true,
+      "flag_reason": "correct answer has no word overlap with cited sources",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q3",
+      "topic": "Signal energy, power, and properties",
+      "prompt": "For the signal x(t) = e^{2jt}, which statement is correct?",
+      "options": [
+        "It is a power signal with positive average power and infinite energy.",
+        "It is an energy signal with finite energy and zero average power.",
+        "It is both an energy signal and a power signal with finite energy.",
+        "It is neither an energy signal nor a power signal."
+      ],
+      "correct_option": "A",
+      "explanation": "The lecture states that x(t) = e^{2jt} has positive average power and infinite energy, so it is a power signal.",
+      "source_chunk_ids": [
+        "L1_p20"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q1",
+      "topic": "Elementary continuous- and discrete-time signals",
+      "prompt": "Which expression represents a discrete-time sinusoidal signal in standard form?",
+      "options": [
+        "x[n] = A cos(Ω₀ + φn)",
+        "x[n] = Ce^(βn)",
+        "x[n] = A cos(Ω₀n + φ)",
+        "x[n] = A sin(Ω₀t + φ)"
+      ],
+      "correct_option": "C",
+      "explanation": "A discrete-time sinusoidal signal is represented as x[n] = A cos(Ω₀n + φ). The use of the discrete-time index n distinguishes it from the continuous-time sinusoid using t.",
+      "source_chunk_ids": [
+        "L1_p39"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q2",
+      "topic": "Elementary continuous- and discrete-time signals",
+      "prompt": "Which statement correctly describes the discrete-time unit step and unit impulse functions?",
+      "options": [
+        "u[n] = 1 for n ≥ 0, while δ[n] = 1 only at n = 0",
+        "u[n] = 1 only at n = 0, while δ[n] = 1 for n ≥ 0",
+        "u[n] = 0 for n ≥ 0, while δ[n] = 1 for every n ≠ 0",
+        "u[n] = 1 for n < 0, while δ[n] = 0 only at n = 0"
+      ],
+      "correct_option": "A",
+      "explanation": "The discrete-time unit step is defined as 1 for n ≥ 0, whereas the unit impulse equals 1 at n = 0 and 0 otherwise.",
+      "source_chunk_ids": [
+        "L1_p58"
+      ],
+      "purpose": "initial",
+      "flagged": true,
+      "flag_reason": "correct answer has no word overlap with cited sources",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q3",
+      "topic": "Elementary continuous- and discrete-time signals",
+      "prompt": "Under what condition is the discrete-time complex exponential x[n] = e^{j\\omega_0 n} periodic?",
+      "options": [
+        "When 2\\pi/\\omega_0 is an irrational number",
+        "Only when \\omega_0 = 0",
+        "Only when \\omega_0 is a positive integer",
+        "When 2\\pi/\\omega_0 is a rational number"
+      ],
+      "correct_option": "D",
+      "explanation": "The signal e^{j\\omega_0 n} is periodic when 2\\pi/\\omega_0 is a rational number. If this ratio is irrational, the signal is not periodic.",
+      "source_chunk_ids": [
+        "L1_p55"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q1",
+      "topic": "Systems, interconnections, and system properties",
+      "prompt": "What is a system in the context of signals and systems?",
+      "options": [
+        "A physical device, process, or computer algorithm that transforms input signals into output signals",
+        "A device that produces outputs without receiving any inputs",
+        "A signal that remains unchanged over time",
+        "A mathematical expression used only to represent CT signals"
+      ],
+      "correct_option": "A",
+      "explanation": "A system is defined as any physical device, process, or computer algorithm that transforms input signals into output signals.",
+      "source_chunk_ids": [
+        "L2_p2"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q2",
+      "topic": "Systems, interconnections, and system properties",
+      "prompt": "Which discrete-time system is causal?",
+      "options": [
+        "y[n] = (1/3){x[n−1] + x[n] + x[n+1]}",
+        "y[n] = x[n+2]",
+        "y[n] = x[n] + x[n+1]",
+        "y[n] = (1/3){x[n−2] + x[n−1] + x[n]}"
+      ],
+      "correct_option": "D",
+      "explanation": "A system is causal when its output depends only on present and past input values. The first system uses x[n], x[n−1], and x[n−2], whereas the others use a future input value such as x[n+1] or x[n+2].",
+      "source_chunk_ids": [
+        "L2_p26"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q3",
+      "topic": "Systems, interconnections, and system properties",
+      "prompt": "Which statement correctly characterizes an invertible system?",
+      "options": [
+        "The output depends only on present and past inputs.",
+        "Every bounded input produces a bounded output.",
+        "The system satisfies superposition and scaling.",
+        "Distinct inputs lead to distinct outputs."
+      ],
+      "correct_option": "D",
+      "explanation": "A system is invertible when distinct inputs lead to distinct outputs, allowing the input to be uniquely determined from the output.",
+      "source_chunk_ids": [
+        "L2_p19"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q1",
+      "topic": "LTI systems and convolution",
+      "prompt": "For a discrete-time LTI system, how is the output y[n] expressed in terms of the input x[k] and impulse response h[n]?",
+      "options": [
+        "y[n] = ∑ₖ x[k]h[k + n]",
+        "y[n] = ∑ₖ x[n]h[k − n]",
+        "y[n] = ∑ₖ x[k]h[n − k]",
+        "y[n] = x[n]h[n]"
+      ],
+      "correct_option": "C",
+      "explanation": "The output of a discrete-time LTI system is the convolution of the input and impulse response: y[n] = ∑ₖ x[k]h[n − k]. This represents a weighted sum of delayed impulse responses.",
+      "source_chunk_ids": [
+        "L3_p11"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q2",
+      "topic": "LTI systems and convolution",
+      "prompt": "For a continuous-time LTI system in zero state, which information and operation are sufficient to determine the output?",
+      "options": [
+        "Only the system’s differential equation, without the input",
+        "The initial conditions and multiplication of the input by the impulse response",
+        "The step response and differentiation of the input",
+        "The impulse response and convolution with the input"
+      ],
+      "correct_option": "D",
+      "explanation": "The lecture states that for a zero-state continuous-time LTI system, the output is found using the impulse response and the convolution integral with the input.",
+      "source_chunk_ids": [
+        "L3_p21"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q3",
+      "topic": "LTI systems and convolution",
+      "prompt": "In graphical continuous-time convolution, what is the correct sequence for processing h(τ) before multiplying by x(τ) and integrating?",
+      "options": [
+        "Flip h(τ) to obtain h(−τ), then shift it by t to obtain h(t−τ)",
+        "Shift h(τ) by t, then flip it to obtain h(t−τ)",
+        "Integrate h(τ) first, then reflect the resulting function about t",
+        "Differentiate h(τ), then shift it by t"
+      ],
+      "correct_option": "A",
+      "explanation": "The graphical convolution procedure first flips h(τ) to h(−τ) and then shifts it by t to form h(t−τ), which is multiplied by x(τ) and integrated.",
+      "source_chunk_ids": [
+        "L3_p40"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q1",
+      "topic": "LTI impulse-response criteria",
+      "prompt": "Which condition on the impulse response guarantees that a continuous-time LTI system is stable?",
+      "options": [
+        "h(t) is zero for all t < 0",
+        "h(t) is absolutely integrable over all time",
+        "h(t) equals k\u0003b4(t) for some constant k",
+        "There exists h₁(t) such that h(t) * h₁(t) = \u0003b4(t)"
+      ],
+      "correct_option": "B",
+      "explanation": "A continuous-time LTI system is stable when its impulse response is absolutely integrable, meaning \u001b[math]∫|h(t)|dt < \u001b[math]∞.",
+      "source_chunk_ids": [
+        "L3_p61"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q2",
+      "topic": "LTI impulse-response criteria",
+      "prompt": "Which condition on the impulse response guarantees that a discrete-time LTI system is causal?",
+      "options": [
+        "The impulse response is absolutely summable",
+        "h[n] = 0 for n < 0",
+        "h[n] = kδ[n]",
+        "h[n] = 0 for n > 0"
+      ],
+      "correct_option": "B",
+      "explanation": "A discrete-time LTI system is causal when its impulse response satisfies h[n] = 0 for all n < 0. Absolute summability guarantees stability, while h[n] = kδ[n] characterizes a memoryless system.",
+      "source_chunk_ids": [
+        "L3_p60"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q3",
+      "topic": "LTI impulse-response criteria",
+      "prompt": "A discrete-time LTI system has impulse response h[n] = δ[n − n₀], where n₀ is an integer. Which property does this impulse response guarantee?",
+      "options": [
+        "The system is memoryless because the impulse response is a shifted impulse",
+        "The system is causal for every possible value of n₀",
+        "The system is stable because the impulse response is absolutely summable",
+        "The system is noninvertible because it contains only one nonzero sample"
+      ],
+      "correct_option": "C",
+      "explanation": "The impulse response is absolutely summable because its absolute-value sum equals 1, so the system is stable. A shifted impulse is not necessarily memoryless or causal for all n₀.",
+      "source_chunk_ids": [
+        "L3_p61",
+        "L3_p62"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q1",
+      "topic": "Fourier series representations and properties",
+      "prompt": "For a periodic signal with period T, what is the fundamental frequency used in its complex-exponential Fourier series?",
+      "options": [
+        "\\(\\omega_0=1/T\\)",
+        "\\(\\omega_0=2\\pi T\\)",
+        "\\(\\omega_0=T/(2\\pi)\\)",
+        "\\(\\omega_0=2\\pi/T\\)"
+      ],
+      "correct_option": "D",
+      "explanation": "The Fourier-series harmonics occur at integer multiples of the fundamental angular frequency, \\(\\omega_0=2\\pi/T\\). Thus the adjacent spectral lines are separated by \\(\\omega_0\\).",
+      "source_chunk_ids": [
+        "L4_p61"
+      ],
+      "purpose": "initial",
+      "flagged": true,
+      "flag_reason": "correct answer has no word overlap with cited sources",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q2",
+      "topic": "Fourier series representations and properties",
+      "prompt": "Which condition is required for a periodic signal to be represented by a complex-exponential Fourier series under the stated Dirichlet conditions?",
+      "options": [
+        "The signal must have no discontinuities in any interval",
+        "The signal must have infinitely many maxima and minima in every period",
+        "The signal must be absolutely integrable over any period",
+        "The signal must be constant over each period"
+      ],
+      "correct_option": "C",
+      "explanation": "The lecture states that a periodic signal satisfying the Dirichlet conditions must be absolutely integrable over any period, along with bounded variation and finitely many discontinuities. Such signals can be expressed as a linear combination of complex exponentials.",
+      "source_chunk_ids": [
+        "L4_p13"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q3",
+      "topic": "Fourier series representations and properties",
+      "prompt": "For a discrete-time periodic signal with period N, which expression gives its complex Fourier series coefficient a_k?",
+      "options": [
+        "B. \\(a_k=\\sum_{n=0}^{N-1}x[n]e^{jk\\Omega_0 n}\\)",
+        "C. \\(a_k=N\\sum_{n=0}^{N-1}x[n]e^{-jk\\Omega_0 n}\\)",
+        "A. \\(a_k=\\frac{1}{N}\\sum_{n=0}^{N-1}x[n]e^{-jk\\Omega_0 n}\\)",
+        "D. \\(a_k=\\frac{1}{N}\\sum_{n=0}^{N-1}x[n]e^{jk n}\\)"
+      ],
+      "correct_option": "C",
+      "explanation": "The lecture gives the discrete-time Fourier series coefficient as \\(a_k=\\frac{1}{N}\\sum x[n]e^{-jk\\Omega_0 n}\\), with the sum taken over one period. This includes both the normalization factor and the negative complex-exponential sign.",
+      "source_chunk_ids": [
+        "L4_p63"
+      ],
+      "purpose": "initial",
+      "flagged": true,
+      "flag_reason": "correct answer has no word overlap with cited sources",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q1",
+      "topic": "Continuous-time Fourier transform and applications",
+      "prompt": "If x(t) has Fourier transform X(jω), what is the Fourier transform of the time-shifted signal x(t−t₀)?",
+      "options": [
+        "e^{-jωt₀}X(jω)",
+        "X(j(ω−t₀))",
+        "X(jω−t₀)",
+        "e^{jωt₀}X(jω)"
+      ],
+      "correct_option": "A",
+      "explanation": "A delay by t₀ in time multiplies the Fourier transform by e^{-jωt₀}, producing a frequency-dependent phase shift without changing the magnitude spectrum.",
+      "source_chunk_ids": [
+        "L5_p13"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q2",
+      "topic": "Continuous-time Fourier transform and applications",
+      "prompt": "If x(t) has Fourier transform X(jω), what is the Fourier transform of x(t)e^{jω₀t}?",
+      "options": [
+        "X(jω−ω₀)",
+        "X(j(ω−ω₀))",
+        "e^{jω₀}X(jω)",
+        "X(j(ω+ω₀))"
+      ],
+      "correct_option": "B",
+      "explanation": "Multiplication by e^{jω₀t} shifts the spectrum by ω₀, giving X(j(ω−ω₀)).",
+      "source_chunk_ids": [
+        "L5_p14"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q3",
+      "topic": "Continuous-time Fourier transform and applications",
+      "prompt": "If a periodic signal has the Fourier series representation x_T(t)=∑_{k=-∞}^{∞} a_k e^{jkω₀t}, what is its continuous-time Fourier transform?",
+      "options": [
+        "X(jω)=∑_{k=-∞}^{∞} a_k e^{jkω₀ω}",
+        "X(jω)=2π∑_{k=-∞}^{∞} a_k δ(ω−k)",
+        "X(jω)=2π∑_{k=-∞}^{∞} a_k δ(ω−kω₀)",
+        "X(jω)=∑_{k=-∞}^{∞} a_k δ(ω−kω₀)"
+      ],
+      "correct_option": "C",
+      "explanation": "Each Fourier-series harmonic e^{jkω₀t} transforms to 2πδ(ω−kω₀). By linearity, the periodic signal’s transform is therefore an impulse train weighted by a_k and scaled by 2π.",
+      "source_chunk_ids": [
+        "L5_p67"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    }
+  ],
+  "build": {
+    "model": "gpt-5.6-luna",
+    "calls": 25,
+    "seconds": 682.4,
+    "date": "2026-11-19"
+  }
+}

@@ -1,0 +1,957 @@
+{
+  "_note": "Real-course fixture. Lecture text is NOT stored: chunks are re-extracted from source_files. Questions are model-generated drafts until 'reviewed' is true.",
+  "source_files": [
+    {
+      "path": "test_slide_docs/ee406_power/#1 Power Electronics An Enabling Technology.pdf",
+      "sha256": "2ab3ce4c0dfe47591480e3bcdfce72dba05b14bfd88a84c725858d8d945e7382",
+      "chunks": 48
+    },
+    {
+      "path": "test_slide_docs/ee406_power/#2 Design of Switching Power Poles.pdf",
+      "sha256": "ff49bb0d4a5f53533606f92ccfb6edcce2cb65013972f56a0bc3e38f23623576",
+      "chunks": 37
+    },
+    {
+      "path": "test_slide_docs/ee406_power/#3 Switch‐Mode DC‐DC Converters.pdf",
+      "sha256": "fe599a48230969c1f4e84e4d185b217af913d860076bcc13c0effadd4a6c190d",
+      "chunks": 63
+    },
+    {
+      "path": "test_slide_docs/ee406_power/#5 Diode Rectifiers.pdf",
+      "sha256": "35744209c44b1ad707779612ed1b54751fe27f7cc5b5cc719dfe06ef01c34025",
+      "chunks": 28
+    },
+    {
+      "path": "test_slide_docs/ee406_power/#7 Magnetic Circuits.pdf",
+      "sha256": "a3044ecd335f0db866869cd3aeb873476fd2e3a568c34f9110f81aacc7f42f8b",
+      "chunks": 20
+    }
+  ],
+  "topics": {
+    "Power electronics foundations and objectives": [
+      "L1_p2",
+      "L1_p3",
+      "L1_p4",
+      "L1_p5",
+      "L1_p6",
+      "L1_p7",
+      "L1_p8",
+      "L1_p10",
+      "L1_p11",
+      "L1_p32"
+    ],
+    "Power electronics applications": [
+      "L1_p12",
+      "L1_p15",
+      "L1_p17",
+      "L1_p18",
+      "L1_p19",
+      "L1_p20",
+      "L1_p21",
+      "L1_p22",
+      "L1_p23",
+      "L1_p24",
+      "L1_p25",
+      "L1_p26",
+      "L1_p27",
+      "L1_p28",
+      "L1_p29",
+      "L1_p30",
+      "L1_p31"
+    ],
+    "Converter interfaces and switched-mode conversion": [
+      "L1_p33",
+      "L1_p34",
+      "L1_p35",
+      "L1_p36",
+      "L1_p37",
+      "L1_p38",
+      "L1_p39",
+      "L1_p40",
+      "L1_p40_1",
+      "L1_p41",
+      "L1_p42"
+    ],
+    "Power semiconductor devices and switching losses": [
+      "L2_p2",
+      "L2_p3",
+      "L2_p4",
+      "L2_p5",
+      "L2_p6",
+      "L2_p7",
+      "L2_p8",
+      "L2_p9",
+      "L2_p10",
+      "L2_p11",
+      "L2_p12",
+      "L2_p13",
+      "L2_p14",
+      "L2_p15",
+      "L2_p16",
+      "L2_p17",
+      "L2_p18",
+      "L2_p19",
+      "L2_p20",
+      "L2_p21",
+      "L2_p22",
+      "L2_p23",
+      "L2_p34",
+      "L2_p35",
+      "L2_p36",
+      "L2_p37"
+    ],
+    "Gate drives and converter design considerations": [
+      "L2_p24",
+      "L2_p25",
+      "L2_p26",
+      "L2_p27",
+      "L2_p28",
+      "L2_p29",
+      "L2_p30",
+      "L2_p31",
+      "L2_p32",
+      "L2_p33"
+    ],
+    "DC-DC converter fundamentals and basic topologies": [
+      "L3_p2",
+      "L3_p3",
+      "L3_p4",
+      "L3_p5",
+      "L3_p6",
+      "L3_p7",
+      "L3_p8",
+      "L3_p9",
+      "L3_p10",
+      "L3_p11",
+      "L3_p12",
+      "L3_p13",
+      "L3_p14",
+      "L3_p15",
+      "L3_p16",
+      "L3_p17",
+      "L3_p18",
+      "L3_p19",
+      "L3_p20",
+      "L3_p21",
+      "L3_p22",
+      "L3_p23",
+      "L3_p24",
+      "L3_p25",
+      "L3_p26",
+      "L3_p27",
+      "L3_p28",
+      "L3_p29",
+      "L3_p30",
+      "L3_p31",
+      "L3_p32",
+      "L3_p33",
+      "L3_p34"
+    ],
+    "Advanced DC-DC converter topologies and control": [
+      "L3_p35",
+      "L3_p35_1",
+      "L3_p36",
+      "L3_p37",
+      "L3_p38",
+      "L3_p39",
+      "L3_p40",
+      "L3_p41",
+      "L3_p42",
+      "L3_p43",
+      "L3_p44",
+      "L3_p45"
+    ],
+    "DC-DC discontinuous conduction and average models": [
+      "L3_p46",
+      "L3_p46_1",
+      "L3_p47",
+      "L3_p48",
+      "L3_p49",
+      "L3_p50",
+      "L3_p51",
+      "L3_p52",
+      "L3_p53"
+    ],
+    "Diode rectifiers and power quality": [
+      "L4_p2",
+      "L4_p3",
+      "L4_p4",
+      "L4_p5",
+      "L4_p6",
+      "L4_p7",
+      "L4_p8",
+      "L4_p9",
+      "L4_p10",
+      "L4_p11",
+      "L4_p12",
+      "L4_p13",
+      "L4_p14",
+      "L4_p15",
+      "L4_p16"
+    ],
+    "Single-phase and three-phase diode rectifiers": [
+      "L4_p17",
+      "L4_p18",
+      "L4_p19",
+      "L4_p20",
+      "L4_p21",
+      "L4_p22",
+      "L4_p23",
+      "L4_p24",
+      "L4_p25",
+      "L4_p26",
+      "L4_p27",
+      "L4_p28"
+    ],
+    "Magnetic circuits and inductors": [
+      "L5_p2",
+      "L5_p3",
+      "L5_p4",
+      "L5_p5",
+      "L5_p6",
+      "L5_p7",
+      "L5_p8",
+      "L5_p9",
+      "L5_p10",
+      "L5_p11",
+      "L5_p12"
+    ],
+    "Transformers and transformer modeling": [
+      "L5_p13",
+      "L5_p14",
+      "L5_p15",
+      "L5_p16",
+      "L5_p17",
+      "L5_p18",
+      "L5_p19",
+      "L5_p20"
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "t01q1",
+      "topic": "Power electronics foundations and objectives",
+      "prompt": "Which statement best defines power electronics?",
+      "options": [
+        "The design of computer software that processes information without handling power",
+        "The study of mechanical systems used to generate fossil fuels",
+        "The design of circuits that only distribute electrical energy without controlling it",
+        "The conversion and control of electrical power for various applications"
+      ],
+      "correct_option": "D",
+      "explanation": "Power electronics is concerned with converting and controlling electrical power for various applications, including controlling electric energy flow with electronic components.",
+      "source_chunk_ids": [
+        "L1_p3",
+        "L1_p5"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t01q2",
+      "topic": "Power electronics foundations and objectives",
+      "prompt": "Which set of goals best represents the objectives of power electronic systems?",
+      "options": [
+        "Highest power loss, cost, and size, with minimum reliability",
+        "Lowest efficiency and availability, with maximum size and weight",
+        "Maximum voltage gain, frequency, and switching speed, with highest cost and weight",
+        "Highest efficiency, availability, and reliability, with lowest cost, size, and weight"
+      ],
+      "correct_option": "D",
+      "explanation": "The lecture lists highest efficiency, availability, and reliability, along with lowest cost, smallest size, and least weight as objectives of power electronic systems.",
+      "source_chunk_ids": [
+        "L1_p32"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t01q3",
+      "topic": "Power electronics foundations and objectives",
+      "prompt": "Which combination correctly describes the possible input and output power forms in a power electronic system?",
+      "options": [
+        "Input AC and output DC only",
+        "Input and output can each be either AC or DC",
+        "Input and output must both be AC",
+        "Input DC and output AC only"
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture states that the input power may be AC or DC, and the output power may also be AC or DC.",
+      "source_chunk_ids": [
+        "L1_p4"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q1",
+      "topic": "Power electronics applications",
+      "prompt": "In a grid-tied photovoltaic system, what is the primary function of the inverter?",
+      "options": [
+        "Convert the solar panels’ DC output to AC for the grid",
+        "Convert grid AC into DC for the solar panels",
+        "Store the solar panels’ energy in a flywheel",
+        "Regulate motor speed using variable-frequency AC"
+      ],
+      "correct_option": "A",
+      "explanation": "A grid-tied solar inverter converts the DC produced by solar panels into AC suitable for the electrical grid. This function is stated directly in the lecture material.",
+      "source_chunk_ids": [
+        "L1_p20"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q2",
+      "topic": "Power electronics applications",
+      "prompt": "In a Tesla Model S electric vehicle, what is a primary function of the power electronics system during propulsion?",
+      "options": [
+        "Convert the motor’s AC output directly into grid-frequency AC for the garage",
+        "Maintain the battery voltage at a fixed level while the motor operates at one speed",
+        "Convert the DC battery voltage into variable-voltage, variable-frequency AC for the motor",
+        "Convert the vehicle’s mechanical braking energy into gasoline for the engine"
+      ],
+      "correct_option": "C",
+      "explanation": "The power electronics convert the 240 V DC battery voltage into variable-voltage, variable-frequency AC needed to drive the AC motor. This enables control of motor operation and vehicle propulsion.",
+      "source_chunk_ids": [
+        "L1_p15"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q3",
+      "topic": "Power electronics applications",
+      "prompt": "In a wind energy system, what is the primary role of the inverter?",
+      "options": [
+        "To inject power into the grid while matching its fixed voltage and frequency",
+        "To control the mechanical torque produced by the turbine blades",
+        "To convert fixed-frequency grid power into variable-frequency generator power",
+        "To store the generator’s electrical output for use when wind speed decreases"
+      ],
+      "correct_option": "A",
+      "explanation": "The lecture states that the generator output varies with wind speed, while the grid voltage and frequency are fixed; the inverter injects the conditioned power into the grid.",
+      "source_chunk_ids": [
+        "L1_p19"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q1",
+      "topic": "Converter interfaces and switched-mode conversion",
+      "prompt": "Which power converter interface changes DC power into AC power?",
+      "options": [
+        "DC-AC inverter",
+        "AC-DC rectifier",
+        "AC-AC direct converter",
+        "DC-DC chopper"
+      ],
+      "correct_option": "A",
+      "explanation": "The lecture classifies converters by input and output: a DC-AC converter is an inverter. Therefore, the DC-AC inverter performs this conversion.",
+      "source_chunk_ids": [
+        "L1_p33"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q2",
+      "topic": "Converter interfaces and switched-mode conversion",
+      "prompt": "In the switching power-pole model, how is the average inductor voltage related to the input voltage and duty cycle?",
+      "options": [
+        "It is equal to V_in/d_A",
+        "It is equal to d_A V_in",
+        "It is equal to (1 − d_A) V_in",
+        "It is always equal to V_in, regardless of duty cycle"
+      ],
+      "correct_option": "B",
+      "explanation": "The average voltage is given by v̄_A = d_A V_in, where d_A is the fraction of the switching period during which the switch is in the corresponding position.",
+      "source_chunk_ids": [
+        "L1_p40_1"
+      ],
+      "purpose": "initial",
+      "flagged": true,
+      "flag_reason": "correct answer has no word overlap with cited sources",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q3",
+      "topic": "Converter interfaces and switched-mode conversion",
+      "prompt": "What is a defining characteristic of a direct-link structure, such as a matrix converter?",
+      "options": [
+        "It uses a large capacitor to create an intermediate DC link",
+        "It is primarily used for high-voltage transmission systems",
+        "It has no energy storage between the two converters",
+        "It permits power flow only from the utility to the load"
+      ],
+      "correct_option": "C",
+      "explanation": "A direct-link structure has no inductor or capacitor for energy storage between the converters. Its bidirectional switches enable inherent bidirectional power flow.",
+      "source_chunk_ids": [
+        "L1_p38"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q1",
+      "topic": "Power semiconductor devices and switching losses",
+      "prompt": "According to the switching-loss model for a switching power pole, how does switching loss power depend on the input voltage, output current, total transition times, and switching frequency?",
+      "options": [
+        "It is independent of switching frequency because losses occur only during transitions",
+        "It is proportional to V_in I_o (t_c,on + t_c,off) / f_s",
+        "It is proportional to V_in I_o (t_c,on + t_c,off) f_s",
+        "It is proportional only to the on-state voltage drop and conduction current"
+      ],
+      "correct_option": "C",
+      "explanation": "The lecture gives the relationship P_sw = 1/2 V_in I_o (t_c,on + t_c,off) f_s, so switching loss increases with voltage, current, transition time, and switching frequency. Option A states these dependencies, though it omits the constant factor of 1/2.",
+      "source_chunk_ids": [
+        "L2_p23"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q2",
+      "topic": "Power semiconductor devices and switching losses",
+      "prompt": "For a complementary MOSFET-diode switching pole, which change reduces the diode’s forward conduction power loss while keeping the output current and duty cycle unchanged?",
+      "options": [
+        "Increasing the MOSFET on-state duration",
+        "Increasing the diode forward voltage drop",
+        "Decreasing the diode forward voltage drop",
+        "Increasing the MOSFET switching frequency"
+      ],
+      "correct_option": "C",
+      "explanation": "The diode forward loss is proportional to its forward voltage drop, output current, and off-duration \u001d(1−d). Therefore, decreasing the diode forward voltage drop reduces the loss when the other quantities remain unchanged (L2_p34).",
+      "source_chunk_ids": [
+        "L2_p34"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q3",
+      "topic": "Power semiconductor devices and switching losses",
+      "prompt": "Which phenomenon causes switching loss when a power diode turns off?",
+      "options": [
+        "The MOSFET gate draws continuous current",
+        "Reverse current flows briefly to remove accumulated charge",
+        "The diode’s forward voltage becomes permanently zero",
+        "The diode blocks voltage without any current"
+      ],
+      "correct_option": "B",
+      "explanation": "When the diode turns off, a brief reverse-recovery current clears accumulated charge, and this negative current causes switching loss. This behavior is described in the diode switching-loss material.",
+      "source_chunk_ids": [
+        "L2_p35"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q1",
+      "topic": "Gate drives and converter design considerations",
+      "prompt": "What is the primary role of a gate driver circuit in a power converter?",
+      "options": [
+        "To convert switching losses directly into electrical energy",
+        "To provide cooling through forced airflow",
+        "To interface the analog or digital control circuit with the power circuit",
+        "To determine the capacitor’s series resonant frequency"
+      ],
+      "correct_option": "C",
+      "explanation": "A gate driver circuit interfaces the analog/digital control circuit with the power circuit and may also provide electrical isolation.",
+      "source_chunk_ids": [
+        "L2_p24"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q2",
+      "topic": "Gate drives and converter design considerations",
+      "prompt": "What is the primary design trade-off when increasing the switching frequency of a power converter?",
+      "options": [
+        "Smaller inductors and capacitors, but faster devices with higher switching losses",
+        "Larger inductors and capacitors, but slower devices with lower switching losses",
+        "Smaller inductors and capacitors, with lower switching losses in the transistors and diodes",
+        "Larger inductors and capacitors, with higher control bandwidth and reduced device stress"
+      ],
+      "correct_option": "A",
+      "explanation": "Higher switching frequencies allow smaller inductors and capacitors, but require faster transistors and diodes that experience higher switching losses. This is an engineering trade-off in selecting the operating frequency.",
+      "source_chunk_ids": [
+        "L2_p26"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q3",
+      "topic": "Gate drives and converter design considerations",
+      "prompt": "What happens to a non-ideal capacitor when the operating frequency rises above its series resonant frequency?",
+      "options": [
+        "It behaves like an ideal capacitor with zero impedance",
+        "It behaves like an inductor because its inductive reactance exceeds its capacitive reactance",
+        "It stops conducting at all frequencies above resonance",
+        "It behaves like a resistor because its ESR dominates completely"
+      ],
+      "correct_option": "B",
+      "explanation": "Above the series resonant frequency, the capacitor’s equivalent series inductance causes its inductive reactance to exceed its capacitive reactance, so it behaves like an inductor.",
+      "source_chunk_ids": [
+        "L2_p29"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q1",
+      "topic": "DC-DC converter fundamentals and basic topologies",
+      "prompt": "Which statement correctly describes the switching power-pole in a DC-DC converter?",
+      "options": [
+        "The switching signal q determines only the load resistance and not the converter voltage.",
+        "The switching signal q prevents the inductor current from changing.",
+        "The switching signal q maintains a constant voltage across the inductor at all times.",
+        "The switching signal q turns the transistor on and off, causing the voltage to change."
+      ],
+      "correct_option": "D",
+      "explanation": "The lecture states that q switches the transistor on and off, causing a change in voltage. It also notes that a positive DC voltage across the inductor causes its current to increase.",
+      "source_chunk_ids": [
+        "L3_p7"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q2",
+      "topic": "DC-DC converter fundamentals and basic topologies",
+      "prompt": "Which statement about an ideal buck-boost converter is supported by the lecture material?",
+      "options": [
+        "Its output voltage is independent of the duty cycle.",
+        "Its output voltage must always be greater than its input voltage.",
+        "Its output voltage can be greater than, less than, or equal to its input voltage, depending on the duty cycle.",
+        "Its output voltage must always be less than its input voltage."
+      ],
+      "correct_option": "C",
+      "explanation": "The lecture states that a buck-boost converter’s output voltage can be greater than, less than, or equal to the input voltage, and that the duty cycle determines the value of the output voltage.",
+      "source_chunk_ids": [
+        "L3_p30"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q3",
+      "topic": "DC-DC converter fundamentals and basic topologies",
+      "prompt": "Which statement correctly distinguishes non-isolated and isolated DC-DC converters?",
+      "options": [
+        "Non-isolated converters block input noise from the output, while isolated converters pass it directly.",
+        "Non-isolated converters are always step-up, while isolated converters are always step-down.",
+        "Non-isolated converters use transformers, while isolated converters never use transformers.",
+        "Non-isolated converters share a common ground, while isolated converters are grounded independently."
+      ],
+      "correct_option": "D",
+      "explanation": "The lecture states that non-isolated systems share a common ground, whereas isolated systems are grounded independently. It also notes that isolation prevents input/output noise from being passed between sides.",
+      "source_chunk_ids": [
+        "L3_p4"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q1",
+      "topic": "Advanced DC-DC converter topologies and control",
+      "prompt": "What is the primary benefit of interleaving multiple converter power poles connected in parallel?",
+      "options": [
+        "It guarantees continuous-conduction mode at any load",
+        "It allows the converters to operate without switching-time coordination",
+        "It increases power-handling capacity while canceling much of the input and output ripple",
+        "It eliminates the need for inductors in each converter"
+      ],
+      "correct_option": "C",
+      "explanation": "Interleaving connects converters in parallel to increase power-handling capacity and shifts their switching times to cancel much of the ripple. This technique can be applied with any number of power poles.",
+      "source_chunk_ids": [
+        "L3_p38"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q2",
+      "topic": "Advanced DC-DC converter topologies and control",
+      "prompt": "In PWM regulation of a DC-DC converter, under what condition does the power-switch transistor turn ON?",
+      "options": [
+        "When the output voltage equals the reference voltage",
+        "When the ramp voltage exceeds the control voltage",
+        "When the control voltage exceeds the ramp voltage",
+        "When the duty ratio reaches 50%"
+      ],
+      "correct_option": "C",
+      "explanation": "The transistor turns ON only when the controller’s control voltage VC(t) is greater than the comparator ramp voltage VR. This comparison determines the PWM pulse width and corrects output-voltage errors.",
+      "source_chunk_ids": [
+        "L3_p41"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q3",
+      "topic": "Advanced DC-DC converter topologies and control",
+      "prompt": "What is a key characteristic of the Cuk converter highlighted in the lecture?",
+      "options": [
+        "It requires multiple interleaved power poles to reduce ripple.",
+        "It maintains zero voltage across the energy-transfer capacitor during both switch states.",
+        "It can operate only when the input voltage exceeds the output voltage.",
+        "It has non-pulsing input and output currents."
+      ],
+      "correct_option": "D",
+      "explanation": "The lecture identifies non-pulsing currents at both the input and output as a key characteristic of the Cuk converter.",
+      "source_chunk_ids": [
+        "L3_p36"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q1",
+      "topic": "DC-DC discontinuous conduction and average models",
+      "prompt": "At the boundary between continuous conduction mode (CCM) and discontinuous conduction mode (DCM), what happens to the inductor current by the time the transistor turns back on?",
+      "options": [
+        "It reverses direction and becomes negative",
+        "It has decreased to zero after releasing all stored energy",
+        "It remains constant at its average value",
+        "It has increased to its maximum value"
+      ],
+      "correct_option": "B",
+      "explanation": "At the critical inductance separating CCM and DCM, the inductor has released all of its stored energy by the time the transistor turns back on, so its current reaches zero.",
+      "source_chunk_ids": [
+        "L3_p48"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q2",
+      "topic": "DC-DC discontinuous conduction and average models",
+      "prompt": "Which condition characterizes discontinuous conduction mode (DCM) in the buck converter according to the lecture material?",
+      "options": [
+        "The inductor current remains constant throughout the entire switching cycle.",
+        "The transistor conducts continuously, so the inductor voltage is always positive.",
+        "The inductor has zero voltage and zero current for part of the switching cycle.",
+        "The output capacitor has zero voltage for part of the switching cycle."
+      ],
+      "correct_option": "C",
+      "explanation": "In DCM, the lecture states that the inductor has no voltage and current for part of the cycle. This distinguishes DCM from continuous conduction operation.",
+      "source_chunk_ids": [],
+      "purpose": "initial",
+      "flagged": true,
+      "flag_reason": "no valid source chunk cited",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q3",
+      "topic": "DC-DC discontinuous conduction and average models",
+      "prompt": "In a buck converter operating in discontinuous conduction mode, what happens during part of each switching cycle?",
+      "options": [
+        "The output capacitor is disconnected from the load",
+        "The transistor remains continuously on",
+        "The inductor has zero voltage and zero current",
+        "The inductor current becomes equal to the input current"
+      ],
+      "correct_option": "C",
+      "explanation": "In buck-converter DCM, the lecture states that the inductor has no voltage and current for part of the switching cycle.",
+      "source_chunk_ids": [
+        "L3_p50"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t09q1",
+      "topic": "Diode rectifiers and power quality",
+      "prompt": "For a nonlinear load, what happens to the ratio of actual power factor (PF) to displacement power factor (DPF) as total harmonic distortion (THD) increases?",
+      "options": [
+        "It decreases",
+        "It remains equal to 1",
+        "It becomes equal to the DPF",
+        "It increases toward 1"
+      ],
+      "correct_option": "A",
+      "explanation": "The lecture states that PF/DPF = 1/√(1 + THD²), so the ratio decreases as THD increases.",
+      "source_chunk_ids": [
+        "L4_p14"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t09q2",
+      "topic": "Diode rectifiers and power quality",
+      "prompt": "In a voltage-link power electronics interface, what is the primary characteristic of a diode rectifier used as the first converter stage?",
+      "options": [
+        "It converts the DC-link voltage directly into variable-frequency AC",
+        "It provides unidirectional power flow from the AC source to the DC link",
+        "It allows bidirectional power flow between the AC source and DC link",
+        "It regulates the DC-link voltage using pulse-width modulation"
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture states that a diode rectifier is used for unidirectional power flow, while PWM rectifiers support bidirectional power flow.",
+      "source_chunk_ids": [
+        "L4_p3"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t09q3",
+      "topic": "Diode rectifiers and power quality",
+      "prompt": "Which statement best describes the power-quality behavior of a diode-bridge rectifier front end?",
+      "options": [
+        "It provides unity source power factor without additional compensation.",
+        "It has non-unity source power factor and may require harmonic compensation circuits.",
+        "It enables bidirectional power flow with controllable leading or lagging power factor.",
+        "It provides bidirectional power flow with no need for power-factor compensation."
+      ],
+      "correct_option": "B",
+      "explanation": "Diode-bridge rectifiers are used for unidirectional power flow, have non-unity source power factor, and require additional harmonic compensation circuits. (L4_p16)",
+      "source_chunk_ids": [
+        "L4_p16"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t10q1",
+      "topic": "Single-phase and three-phase diode rectifiers",
+      "prompt": "In a three-phase full-wave diode-bridge rectifier without a DC-link capacitor, how long does each phase current flow during one AC cycle?",
+      "options": [
+        "120°",
+        "30°",
+        "60°",
+        "180°"
+      ],
+      "correct_option": "A",
+      "explanation": "Without a DC-link capacitor, each phase current flows for a full 120° duration, as stated in the lecture material.",
+      "source_chunk_ids": [
+        "L4_p25"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t10q2",
+      "topic": "Single-phase and three-phase diode rectifiers",
+      "prompt": "In a single-phase diode-bridge rectifier with a DC-link capacitor, what is the primary function of the capacitor?",
+      "options": [
+        "To convert the DC output back into AC",
+        "To smooth the output-voltage ripple",
+        "To force all four diodes to conduct continuously",
+        "To increase the AC source frequency"
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture states that the capacitor acts like a recharging battery and smooths the output-voltage ripple.",
+      "source_chunk_ids": [
+        "L4_p20"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t10q3",
+      "topic": "Single-phase and three-phase diode rectifiers",
+      "prompt": "In a three-phase full-wave diode-bridge rectifier, which phase voltage determines the positive output terminal at any given moment?",
+      "options": [
+        "The phase voltage that crosses zero first",
+        "The phase voltage that is most negative",
+        "The phase voltage that is most positive",
+        "The average of all three phase voltages"
+      ],
+      "correct_option": "C",
+      "explanation": "The positive output terminal P follows whichever phase voltage is most positive at that moment. The negative terminal N separately follows the most negative phase voltage.",
+      "source_chunk_ids": [
+        "L4_p25"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t11q1",
+      "topic": "Magnetic circuits and inductors",
+      "prompt": "For a coil operating under linear magnetic conditions, what does its inductance depend on?",
+      "options": [
+        "The instantaneous current only",
+        "The rate of change of current only",
+        "The induced voltage only",
+        "The magnetic circuit only"
+      ],
+      "correct_option": "D",
+      "explanation": "Under linear magnetic conditions, the lecture states that inductance depends only on the magnetic circuit. It is expressed as L = N²μₘAₘ/ℓₘ.",
+      "source_chunk_ids": [
+        "L5_p9"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t11q2",
+      "topic": "Magnetic circuits and inductors",
+      "prompt": "According to Faraday’s law, what determines the induced voltage in a coil with N turns?",
+      "options": [
+        "The magnetic flux density multiplied by the conductor resistance",
+        "The total magnetic reluctance divided by the coil current",
+        "The time rate of change of flux linkage, expressed as e = d(Nφ)/dt",
+        "The coil current multiplied by the air-gap length"
+      ],
+      "correct_option": "C",
+      "explanation": "Faraday’s law states that the induced voltage is e = dλ/dt = N dφ/dt, so it is determined by the time rate of change of flux linkage. This is given in chunk L5_p10.",
+      "source_chunk_ids": [
+        "L5_p10"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t11q3",
+      "topic": "Magnetic circuits and inductors",
+      "prompt": "Under linear magnetic conditions, what is the energy stored in an inductor carrying current i?",
+      "options": [
+        "D. W = Li²",
+        "A. W = Li",
+        "C. W = 1/2 L²i",
+        "B. W = 1/2 Li²"
+      ],
+      "correct_option": "D",
+      "explanation": "The lecture gives the stored magnetic energy as W = 1/2 Li² for an inductor under linear magnetic conditions.",
+      "source_chunk_ids": [
+        "L5_p9"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t12q1",
+      "topic": "Transformers and transformer modeling",
+      "prompt": "For an ideal two-winding transformer, how are the winding voltages related to the numbers of turns?",
+      "options": [
+        "The voltage ratio equals the square of the turns ratio: e₁/e₂ = (N₁/N₂)²",
+        "The two winding voltages are always equal, regardless of turns",
+        "The voltage ratio equals the turns ratio: e₁/e₂ = N₁/N₂",
+        "The voltage ratio equals the inverse of the turns ratio: e₁/e₂ = N₂/N₁"
+      ],
+      "correct_option": "C",
+      "explanation": "For the two coils, both winding voltages are proportional to the same changing mutual flux, giving e₁/N₁ = e₂/N₂ and therefore e₁/e₂ = N₁/N₂.",
+      "source_chunk_ids": [
+        "L5_p14"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t12q2",
+      "topic": "Transformers and transformer modeling",
+      "prompt": "For an ideal transformer with a load connected to the secondary, how is the primary current represented?",
+      "options": [
+        "As the sum of the magnetizing current and the reflected secondary load current",
+        "As only the secondary current multiplied by the turns ratio",
+        "As the difference between the magnetizing current and the secondary load current",
+        "As the magnetizing current only, independent of the secondary load"
+      ],
+      "correct_option": "A",
+      "explanation": "The lecture states that the primary current is the sum of the magnetizing current and the reflected secondary current: i₁(t) = i₂′(t) + iₘ(t).",
+      "source_chunk_ids": [
+        "L5_p16"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t12q3",
+      "topic": "Transformers and transformer modeling",
+      "prompt": "Which transformer test is used to estimate winding resistance and leakage inductance?",
+      "options": [
+        "Short-circuit test",
+        "No-load voltage-ratio test",
+        "Polarity test",
+        "Open-circuit test"
+      ],
+      "correct_option": "A",
+      "explanation": "The lecture identifies the short-circuit test as the method for estimating winding resistance and leakage inductance, whereas the open-circuit test estimates core loss and magnetizing inductance.",
+      "source_chunk_ids": [
+        "L5_p20"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    }
+  ],
+  "build": {
+    "model": "gpt-5.6-luna",
+    "calls": 37,
+    "seconds": 104.7,
+    "date": "2026-11-19"
+  }
+}

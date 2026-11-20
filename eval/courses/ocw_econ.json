@@ -1,0 +1,434 @@
+{
+  "_note": "Real-course fixture. Lecture text is NOT stored: chunks are re-extracted from source_files. Questions are model-generated drafts until 'reviewed' is true.",
+  "source_files": [
+    {
+      "path": "test_slide_docs/ocw_econ/mit14_01_f23_lec1.pdf",
+      "sha256": "f6f44a7f08e5d673a8148e349594e5c0d77b0d9341a8fd7d4c8f6b80b014b990",
+      "chunks": 4
+    },
+    {
+      "path": "test_slide_docs/ocw_econ/mit14_01_f23_lec2.pdf",
+      "sha256": "9bb690e9f1fc931fa585c395bc2bdca87c37bad0cf3144222fbf6056403233ef",
+      "chunks": 4
+    },
+    {
+      "path": "test_slide_docs/ocw_econ/mit14_01_f23_lec3.pdf",
+      "sha256": "14abcbac7f4598eef89f11f76751c95b35159eefcfec6c7ca885a2541d56302d",
+      "chunks": 4
+    },
+    {
+      "path": "test_slide_docs/ocw_econ/mit14_01_f23_lec4.pdf",
+      "sha256": "2f69f4267e74158c76fe2ca1ee0dacc586eb45d9be73933b02538d59c81e9b95",
+      "chunks": 6
+    },
+    {
+      "path": "test_slide_docs/ocw_econ/mit14_01_f23_lec5.pdf",
+      "sha256": "0e4751964f6272c9cf246026bae0c0e07399a84278fb3470a984297529bcf637",
+      "chunks": 4
+    }
+  ],
+  "topics": {
+    "Microeconomics and Market Economies": [
+      "L1_p1",
+      "L1_p1_1",
+      "L1_p2"
+    ],
+    "Consumer Preferences and Utility": [
+      "L2_p1",
+      "L2_p1_1",
+      "L2_p2"
+    ],
+    "Budget Constraints and Consumer Choice": [
+      "L3_p1",
+      "L3_p1_1",
+      "L3_p2"
+    ],
+    "Demand Curves and Elasticity": [
+      "L4_p1",
+      "L4_p1_1",
+      "L4_p2",
+      "L4_p2_1",
+      "L4_p3"
+    ],
+    "Production Functions and Isoquants": [
+      "L5_p1",
+      "L5_p1_1"
+    ],
+    "Returns to Scale": [
+      "L5_p2"
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "t01q1",
+      "topic": "Microeconomics and Market Economies",
+      "prompt": "Which statement best describes microeconomics?",
+      "options": [
+        "The study of how prices are fixed without considering trade-offs",
+        "The study of how governments control national production",
+        "The study of how individuals and firms make choices under scarcity",
+        "The study of how societies eliminate opportunity costs"
+      ],
+      "correct_option": "C",
+      "explanation": "Microeconomics studies how individuals and firms maximize their well-being or make optimal choices in a world of scarcity, focusing on trade-offs and opportunity cost.",
+      "source_chunk_ids": [
+        "L1_p1",
+        "L1_p2"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t01q2",
+      "topic": "Microeconomics and Market Economies",
+      "prompt": "What characterizes a capitalistic market economy?",
+      "options": [
+        "Consumers and producers must follow a single centrally determined price",
+        "The government controls all production and allocation decisions",
+        "Individuals and firms decide what to produce and consume, with limited government restrictions",
+        "Individuals make economic decisions without facing scarcity"
+      ],
+      "correct_option": "C",
+      "explanation": "In a capitalistic economy, individuals and firms decide what to produce and consume, subject to limited government restrictions. This contrasts with a command economy, where the government controls production and allocation.",
+      "source_chunk_ids": [
+        "L1_p1_1",
+        "L1_p2"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t01q3",
+      "topic": "Microeconomics and Market Economies",
+      "prompt": "Which statement is an example of normative economic analysis?",
+      "options": [
+        "D. An online auction ended with a winning bid of $50.",
+        "A. The price of gasoline increased this month.",
+        "C. The government should provide free public transportation.",
+        "B. Consumers buy less of a good when its price rises."
+      ],
+      "correct_option": "C",
+      "explanation": "Normative economics concerns how things should be, while the other statements describe observations or relationships about how things are.",
+      "source_chunk_ids": [
+        "L1_p1_1",
+        "L1_p2"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q1",
+      "topic": "Consumer Preferences and Utility",
+      "prompt": "What is the primary purpose of utility in consumer theory?",
+      "options": [
+        "To measure a consumer’s total income",
+        "To determine the budget constraint",
+        "To provide an ordinal ranking of consumption bundles",
+        "To assign prices to different consumption bundles"
+      ],
+      "correct_option": "C",
+      "explanation": "Utility is used to map and ordinally rank consumer preferences across different consumption bundles; it is not a measure of prices, income, or budget constraints.",
+      "source_chunk_ids": [
+        "L2_p1"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q2",
+      "topic": "Consumer Preferences and Utility",
+      "prompt": "Which assumption means that, when comparing any two bundles of goods, a consumer can state a preference for one bundle, prefer the other, or be indifferent between them?",
+      "options": [
+        "Transitivity",
+        "Diminishing marginal utility",
+        "Completeness",
+        "Non-satiation"
+      ],
+      "correct_option": "C",
+      "explanation": "Completeness requires consumers to be able to compare any two bundles by preferring one, preferring the other, or being indifferent. The lecture distinguishes this from transitivity and non-satiation.",
+      "source_chunk_ids": [
+        "L2_p1"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q3",
+      "topic": "Consumer Preferences and Utility",
+      "prompt": "What does the principle of diminishing marginal utility state?",
+      "options": [
+        "Consumers can never compare two different consumption bundles.",
+        "Consumers receive less additional utility from each successive unit of a good they consume.",
+        "Consumers always prefer a lower indifference curve to a higher one.",
+        "Consumers receive the same amount of utility from every unit of a good."
+      ],
+      "correct_option": "B",
+      "explanation": "Diminishing marginal utility means that consumers receive less utility from each additional unit of a good they consume.",
+      "source_chunk_ids": [
+        "L2_p1"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q1",
+      "topic": "Budget Constraints and Consumer Choice",
+      "prompt": "What does a consumer’s budget constraint represent?",
+      "options": [
+        "The combination of goods that provides the consumer with maximum utility regardless of income",
+        "The combinations of goods the consumer can afford given income and prices",
+        "The amount of one good the consumer must consume to obtain any utility",
+        "The rate at which the consumer’s preferences change between two goods"
+      ],
+      "correct_option": "B",
+      "explanation": "A budget constraint represents the combinations of goods that a consumer can afford, given their income and the prices of the goods. In the lecture, this is written as I = pX X + pY Y.",
+      "source_chunk_ids": [
+        "L3_p1"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q2",
+      "topic": "Budget Constraints and Consumer Choice",
+      "prompt": "What happens to a consumer’s budget constraint when the price of good X increases, holding income and the price of good Y constant?",
+      "options": [
+        "It shifts outward and becomes steeper.",
+        "It shifts inward and becomes flatter.",
+        "It becomes flatter while its Y-intercept remains unchanged.",
+        "It remains unchanged because income is constant."
+      ],
+      "correct_option": "C",
+      "explanation": "The lecture states that an increase in the price of good X makes the budget constraint flatter; with income and the price of Y unchanged, the Y-intercept remains the same.",
+      "source_chunk_ids": [
+        "L3_p1"
+      ],
+      "purpose": "initial",
+      "flagged": true,
+      "flag_reason": "correct answer has no word overlap with cited sources",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q3",
+      "topic": "Budget Constraints and Consumer Choice",
+      "prompt": "What is the consumer’s objective in a constrained choice problem?",
+      "options": [
+        "To maximize income regardless of preferences",
+        "To minimize the prices of both goods",
+        "To consume equal amounts of the two goods",
+        "To maximize utility subject to the budget constraint"
+      ],
+      "correct_option": "D",
+      "explanation": "In constrained choice, the consumer seeks to maximize utility while remaining within the budget constraint.",
+      "source_chunk_ids": [
+        "L3_p1"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q1",
+      "topic": "Demand Curves and Elasticity",
+      "prompt": "What is the difference between a movement along a demand curve and a shift of the demand curve?",
+      "options": [
+        "A movement along the curve results from a change in preferences, while a shift results from a change in income.",
+        "A movement along the curve results from a change in income, while a shift results from a change in the good’s price holding income constant.",
+        "Both a movement along the curve and a shift result only from changes in the good’s price.",
+        "A movement along the curve results from a change in the good’s price, while a shift results from a change in income holding prices constant."
+      ],
+      "correct_option": "D",
+      "explanation": "Tracing a demand curve changes price while holding income constant, whereas shifting the demand curve changes income while holding prices constant.",
+      "source_chunk_ids": [
+        "L4_p1",
+        "L4_p1_1"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q2",
+      "topic": "Demand Curves and Elasticity",
+      "prompt": "What does the price elasticity of demand measure?",
+      "options": [
+        "The change in utility caused by a change in price",
+        "The percentage change in quantity demanded divided by the percentage change in price",
+        "The percentage change in income divided by the percentage change in consumption",
+        "The percentage change in price divided by the percentage change in income"
+      ],
+      "correct_option": "B",
+      "explanation": "Price elasticity of demand is defined as the percentage change in quantity demanded divided by the percentage change in price, indicating how quantity demanded responds to price changes.",
+      "source_chunk_ids": [
+        "L4_p1"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q3",
+      "topic": "Demand Curves and Elasticity",
+      "prompt": "Which statement correctly describes perfectly inelastic demand?",
+      "options": [
+        "Quantity demanded always increases when the price increases.",
+        "Quantity demanded falls to zero whenever the price changes at all.",
+        "Quantity demanded changes by the same percentage as price.",
+        "Quantity demanded does not change when the price changes."
+      ],
+      "correct_option": "D",
+      "explanation": "Perfectly inelastic demand means demand does not change regardless of what happens to price, so its price elasticity is 0.",
+      "source_chunk_ids": [
+        "L4_p1"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q1",
+      "topic": "Production Functions and Isoquants",
+      "prompt": "What does an isoquant represent?",
+      "options": [
+        "The maximum output possible when at least one input is fixed",
+        "All combinations of labor and capital that produce the same level of output",
+        "All combinations of labor and capital that have the same total cost",
+        "The additional output produced by one more unit of labor"
+      ],
+      "correct_option": "B",
+      "explanation": "An isoquant is a curve showing all labor–capital combinations that produce the same output. This describes technologically equivalent input combinations for a given production level.",
+      "source_chunk_ids": [
+        "L5_p1"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q2",
+      "topic": "Production Functions and Isoquants",
+      "prompt": "What does a production function describe?",
+      "options": [
+        "The combinations of inputs that always have the same price",
+        "The total cost of producing each level of output",
+        "The amount of profit earned from selling output",
+        "The technologically feasible relationship between inputs and output"
+      ],
+      "correct_option": "D",
+      "explanation": "A production function describes what is technologically feasible for a firm to produce by showing how inputs such as labor and capital are converted into output.",
+      "source_chunk_ids": [
+        "L5_p1"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q3",
+      "topic": "Production Functions and Isoquants",
+      "prompt": "In the short run, which statement about a firm's inputs is correct?",
+      "options": [
+        "Output cannot change when inputs change.",
+        "All inputs are fixed.",
+        "All inputs are variable.",
+        "At least one input is fixed."
+      ],
+      "correct_option": "D",
+      "explanation": "In the short run, at least one input is fixed, while other inputs may be variable. This distinguishes the short run from the long run, when all inputs are variable.",
+      "source_chunk_ids": [
+        "L5_p1"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q1",
+      "topic": "Returns to Scale",
+      "prompt": "What characterizes constant returns to scale?",
+      "options": [
+        "Increasing all inputs proportionally causes output to increase by the same proportion.",
+        "Increasing all inputs proportionally causes output to increase by a smaller proportion.",
+        "Increasing all inputs proportionally causes output to increase by a greater proportion.",
+        "Increasing one input while holding all other inputs fixed causes output to remain unchanged."
+      ],
+      "correct_option": "A",
+      "explanation": "Constant returns to scale occurs when all inputs increase proportionally and output increases by the same proportion.",
+      "source_chunk_ids": [
+        "L5_p2"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q2",
+      "topic": "Returns to Scale",
+      "prompt": "What characterizes increasing returns to scale?",
+      "options": [
+        "Increasing all inputs proportionally causes output to increase more than proportionally.",
+        "Increasing all inputs proportionally causes output to increase by the same proportion.",
+        "Increasing all inputs proportionally causes output to increase less than proportionally.",
+        "Increasing one input while holding all other inputs fixed causes output to increase."
+      ],
+      "correct_option": "A",
+      "explanation": "Increasing returns to scale occurs when all inputs increase proportionally but output increases more than proportionally.",
+      "source_chunk_ids": [
+        "L5_p2"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q3",
+      "topic": "Returns to Scale",
+      "prompt": "What characterizes decreasing returns to scale?",
+      "options": [
+        "When all inputs increase proportionally, output increases by the same proportion",
+        "When all inputs increase proportionally, output increases less than proportionally",
+        "When all inputs increase proportionally, output increases more than proportionally",
+        "When all inputs increase proportionally, output remains unchanged"
+      ],
+      "correct_option": "B",
+      "explanation": "Decreasing returns to scale occur when proportional increases in all inputs lead to a less-than-proportional increase in output.",
+      "source_chunk_ids": [
+        "L5_p2"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    }
+  ],
+  "build": {
+    "model": "gpt-5.6-luna",
+    "level": "basic",
+    "calls": 19,
+    "seconds": 41.4,
+    "date": "2026-11-19"
+  }
+}

@@ -172,7 +172,7 @@ def _tool_task(sc, qs, tags, origin=None, extra_input=None):
     task = {"id": sc["id"], "type": "tool", "question": sc["description"],
             "input": {"history": sc["history"], "prior_actions": sc.get("prior_actions", {}),
                       "current": sc["current"], **(extra_input or {})},
-            "expected_call": {"name": r["preferred"]},
+            "expected_call": {"name": r["preferred"], "topic": qs[sc["current"]["question_id"]]["topic"]},
             "acceptable_calls": sorted(r["acceptable"]),
             "expected_weak_topics": sorted(r["weak"]),
             "tags": [r["category"], *tags]}

@@ -22,6 +22,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
 from coursepilot.generation import extract_topics, generate_questions  # noqa: E402
+from coursepilot.prompts import BASIC_LEVEL  # noqa: E402
 from coursepilot.llm import OpenAILLM  # noqa: E402
 from coursepilot.parsing import parse_files  # noqa: E402
 from coursepilot.retrieval import RetrievalIndex  # noqa: E402
@@ -45,7 +46,8 @@ def main(args):
     for topic, ids in topics.items():
         made: list = []
         for _ in range(args.per_topic):  # one call per question → different chunk slices via `avoid` offset
-            qs = generate_questions(topic, ids, index, llm, purpose="initial", n=1, avoid=[q.prompt for q in made])
+            qs = generate_questions(topic, ids, index, llm, purpose="initial", n=1, avoid=[q.prompt for q in made],
+                                    guidance=BASIC_LEVEL if args.basic else "")
             made.extend(qs)
         for i, q in enumerate(made, start=1):
             d = q.to_dict()
@@ -62,7 +64,7 @@ def main(args):
         "source_files": [{"path": str(p.relative_to(ROOT)), "sha256": sha256(p), "chunks": by_file[p.name]} for p in paths],
         "topics": topics,
         "questions": questions,
-        "build": {"model": llm.model, "calls": llm.meter.calls, "seconds": round(time.time() - t, 1),
+        "build": {"model": llm.model, "level": "basic" if args.basic else "default", "calls": llm.meter.calls, "seconds": round(time.time() - t, 1),
                   "date": time.strftime("%Y-%m-%d")},
     }
     Path(args.out).write_text(json.dumps(fixture, indent=2, ensure_ascii=False))
@@ -74,4 +76,5 @@ if __name__ == "__main__":
     ap.add_argument("files", nargs="+")
     ap.add_argument("--out", default=str(ROOT / "eval" / "cv_course.json"))
     ap.add_argument("--per-topic", type=int, default=3)
+    ap.add_argument("--basic", action="store_true", help="ask for introductory-level questions")
     main(ap.parse_args())

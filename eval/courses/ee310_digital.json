@@ -1,0 +1,730 @@
+{
+  "_note": "Real-course fixture. Lecture text is NOT stored: chunks are re-extracted from source_files. Questions are model-generated drafts until 'reviewed' is true.",
+  "source_files": [
+    {
+      "path": "test_slide_docs/ee310_digital/Lecture 5.1 ALU_ jy.pptx",
+      "sha256": "6e96d8ddc11a72e56229400b695cd5615530258c62c3d200478135cd63370b7f",
+      "chunks": 14
+    },
+    {
+      "path": "test_slide_docs/ee310_digital/Lecture 5.3 SystemVerilog for Lab5.pptx",
+      "sha256": "bf569f35de9edfda9197e96c27c2a3c7fc1a70aa8837cece4cdabfd1a67c3247",
+      "chunks": 8
+    },
+    {
+      "path": "test_slide_docs/ee310_digital/Lecture 6 Memories Tutorial_jy.pptx",
+      "sha256": "d0f9b83d64fb35227df7ea908373ef0e28251440888c6eca199608df136c8ac1",
+      "chunks": 17
+    },
+    {
+      "path": "test_slide_docs/ee310_digital/Lecture 7.1 Instruction Fetch_jy.pptx",
+      "sha256": "44aed206580b2b71e40a6aa06d07501982404748ef7b92bc320d292cbd0ee7fa",
+      "chunks": 10
+    },
+    {
+      "path": "test_slide_docs/ee310_digital/Lecture 8 Complete Processor_jy.pptx",
+      "sha256": "a9f3d779e242a75cdfeccdcbe379cace4e92bf5f7b857eb1ed3766355f1fde97",
+      "chunks": 18
+    }
+  ],
+  "topics": {
+    "Processor Organization and Registers": [
+      "L1_s3",
+      "L1_s4",
+      "L1_s5"
+    ],
+    "Instruction Representation and Addressing": [
+      "L1_s7",
+      "L1_s8"
+    ],
+    "ALU Data Flow and Instruction Operations": [
+      "L1_s9",
+      "L1_s10",
+      "L1_s12",
+      "L1_s13",
+      "L1_s14",
+      "L1_s15",
+      "L1_s16"
+    ],
+    "SystemVerilog ALU Implementation": [
+      "L2_s2",
+      "L2_s3",
+      "L2_s4",
+      "L2_s5",
+      "L2_s6",
+      "L2_s7",
+      "L2_s8",
+      "L2_s9"
+    ],
+    "Memory Organization and Capacity": [
+      "L3_s3",
+      "L3_s4",
+      "L3_s7"
+    ],
+    "Memory Technologies and Timing": [
+      "L3_s8",
+      "L3_s9",
+      "L3_s10",
+      "L3_s12",
+      "L3_s13",
+      "L3_s14",
+      "L3_s15",
+      "L3_s16",
+      "L3_s17",
+      "L3_s18",
+      "L3_s19",
+      "L3_s20"
+    ],
+    "Instruction Fetch and Interrupts": [
+      "L4_s3",
+      "L4_s5",
+      "L4_s6",
+      "L4_s7",
+      "L4_s8",
+      "L4_s9",
+      "L4_s10",
+      "L4_s12",
+      "L4_s13"
+    ],
+    "Processor Microarchitecture and Control": [
+      "L5_s2",
+      "L5_s3",
+      "L5_s4",
+      "L5_s5"
+    ],
+    "Instruction Classes and Fetch-Execute Cycles": [
+      "L5_s6",
+      "L5_s7",
+      "L5_s8",
+      "L5_s9",
+      "L5_s10",
+      "L5_s11"
+    ],
+    "Processor Verification and Lab Implementation": [
+      "L3_s21",
+      "L5_s12",
+      "L5_s13",
+      "L5_s15",
+      "L5_s17",
+      "L5_s18",
+      "L5_s19",
+      "L5_s20"
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "t01q1",
+      "topic": "Processor Organization and Registers",
+      "prompt": "Which register holds the address of the memory location to be accessed?",
+      "options": [
+        "Memory Address Register (MAR)",
+        "Memory Data Register (MDR)",
+        "Instruction Register (IR)",
+        "Program Counter (PC)"
+      ],
+      "correct_option": "A",
+      "explanation": "The Memory Address Register (MAR) holds the address of the memory location to be accessed. The PC holds an instruction address, while the IR and MDR hold instruction and data contents, respectively.",
+      "source_chunk_ids": [
+        "L1_s5"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t01q2",
+      "topic": "Processor Organization and Registers",
+      "prompt": "Which register holds the current instruction fetched from memory?",
+      "options": [
+        "Program Counter (PC)",
+        "Accumulator (AC)",
+        "Instruction Register (IR)",
+        "Memory Data Register (MDR)"
+      ],
+      "correct_option": "C",
+      "explanation": "The Instruction Register (IR) holds the current instruction that has been fetched from memory.",
+      "source_chunk_ids": [
+        "L1_s5"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t01q3",
+      "topic": "Processor Organization and Registers",
+      "prompt": "What is the primary role of the accumulator (AC) in a simple processor?",
+      "options": [
+        "It contains the address of the current instruction",
+        "It holds one operand for the ALU and receives the ALU result",
+        "It stores the address of the memory location to be accessed",
+        "It holds the current instruction fetched from memory"
+      ],
+      "correct_option": "B",
+      "explanation": "The accumulator holds one operand for the ALU and receives the result produced by the ALU.",
+      "source_chunk_ids": [
+        "L1_s5"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q1",
+      "topic": "Instruction Representation and Addressing",
+      "prompt": "Which addressing mode places the data directly within the instruction itself?",
+      "options": [
+        "Register Indirect",
+        "Immediate",
+        "Register Direct",
+        "Absolute"
+      ],
+      "correct_option": "B",
+      "explanation": "The lecture defines immediate addressing as the mode in which the data is in the instruction. Register Direct uses a named register, Register Indirect uses a register pointing to memory, and Absolute specifies a memory address.",
+      "source_chunk_ids": [
+        "L1_s7"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q2",
+      "topic": "Instruction Representation and Addressing",
+      "prompt": "In register indirect addressing, what does the register contain?",
+      "options": [
+        "The memory address where the data is stored",
+        "The opcode for the operation",
+        "The data value used directly by the operation",
+        "The number of bits used to represent the data"
+      ],
+      "correct_option": "A",
+      "explanation": "Register indirect addressing uses a register that points to data in memory. The register therefore contains the memory address of the data, not the data itself.",
+      "source_chunk_ids": [
+        "L1_s7"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t02q3",
+      "topic": "Instruction Representation and Addressing",
+      "prompt": "Which addressing mode specifies that the data is stored in a named register?",
+      "options": [
+        "Absolute addressing",
+        "Register indirect addressing",
+        "Immediate addressing",
+        "Register direct addressing"
+      ],
+      "correct_option": "D",
+      "explanation": "Register direct addressing means the data is located in a named register, as stated in the lecture’s list of addressing modes.",
+      "source_chunk_ids": [
+        "L1_s7"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q1",
+      "topic": "ALU Data Flow and Instruction Operations",
+      "prompt": "Under what conditions does the accumulator (AC) store the ALU result Z in the Lab 5 ALU flow?",
+      "options": [
+        "Whenever the ALU processes operands X and Y",
+        "When EN=0 and the clock rises",
+        "Only when the instruction is LOADI",
+        "When EN=1 and the clock rises"
+      ],
+      "correct_option": "D",
+      "explanation": "The lecture states that AC stores the 8-bit result Z when the control line EN=1 and CLK rises.",
+      "source_chunk_ids": [
+        "L1_s10"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q2",
+      "topic": "ALU Data Flow and Instruction Operations",
+      "prompt": "For the SHL and SHR instructions, how is the shift amount determined from the value field?",
+      "options": [
+        "Only the upper 5 bits are used, while the lower 3 bits are ignored.",
+        "The value field is ignored, and the shift amount is always zero.",
+        "The full 8-bit value field is used as a signed integer.",
+        "Only the lower 3 bits are used, while the upper 5 bits are ignored."
+      ],
+      "correct_option": "D",
+      "explanation": "SHL and SHR use the lower 3 bits of the value field as an unsigned shift amount; the upper 5 bits are ignored. This allows shift amounts from 0 through 7.",
+      "source_chunk_ids": [
+        "L1_s12",
+        "L1_s15"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t03q3",
+      "topic": "ALU Data Flow and Instruction Operations",
+      "prompt": "What does the NEG instruction do in the ALU instruction set?",
+      "options": [
+        "It takes the two’s complement of the number in the MDR",
+        "It shifts the number in the MDR one bit to the left",
+        "It adds the immediate value to the number in the MDR",
+        "It stores the number in the MDR directly into memory"
+      ],
+      "correct_option": "A",
+      "explanation": "NEG takes the two’s complement of the number in the MDR. The arithmetic instructions operate on 8-bit signed integers represented in two’s-complement form.",
+      "source_chunk_ids": [
+        "L1_s14"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q1",
+      "topic": "SystemVerilog ALU Implementation",
+      "prompt": "When implementing an ALU with an always_comb block containing a case statement, what is required to avoid inferring latches?",
+      "options": [
+        "Assign every output within each case",
+        "Use a sensitivity list containing every input",
+        "Assign outputs only in the default case",
+        "Declare all outputs as signed"
+      ],
+      "correct_option": "A",
+      "explanation": "All outputs must be assigned within each case to prevent inferred latches in an always_comb implementation.",
+      "source_chunk_ids": [
+        "L2_s4"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q2",
+      "topic": "SystemVerilog ALU Implementation",
+      "prompt": "In SystemVerilog, what is the result of shifting the 8-bit value `8'b10001010` left by 3 using `<<`?",
+      "options": [
+        "`8'b00010001`",
+        "`8'b01010000`",
+        "`8'b01010100`",
+        "`8'b10001010`"
+      ],
+      "correct_option": "B",
+      "explanation": "A left shift by 3 moves each bit three positions toward the most significant end and fills the vacated low-order positions with zeros, producing `8'b01010000`.",
+      "source_chunk_ids": [
+        "L2_s8"
+      ],
+      "purpose": "initial",
+      "flagged": true,
+      "flag_reason": "correct answer has no word overlap with cited sources",
+      "reviewed": false
+    },
+    {
+      "question_id": "t04q3",
+      "topic": "SystemVerilog ALU Implementation",
+      "prompt": "Which SystemVerilog declaration represents an 8-bit signed two’s-complement value suitable for signed ALU calculations and comparisons?",
+      "options": [
+        "signed logic [0:7]",
+        "logic unsigned [7:0]",
+        "logic [7:0]",
+        "logic signed [7:0]"
+      ],
+      "correct_option": "D",
+      "explanation": "`logic signed [7:0]` declares an 8-bit signed value using two’s-complement format, enabling signed calculations and comparisons. Logic vectors are unsigned by default unless `signed` is specified.",
+      "source_chunk_ids": [
+        "L2_s2",
+        "L2_s6"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q1",
+      "topic": "Memory Organization and Capacity",
+      "prompt": "A memory organized as 256 K × 4-bit has how many address bits and how many data bits?",
+      "options": [
+        "20 address bits and 4 data bits",
+        "8 address bits and 18 data bits",
+        "18 address bits and 8 data bits",
+        "18 address bits and 4 data bits"
+      ],
+      "correct_option": "D",
+      "explanation": "The lecture’s example for a 256 K × 4-bit memory specifies 18 address bits and 4 data bits. This follows because 256 K = 2^18 locations, with 4 bits stored at each location.",
+      "source_chunk_ids": [
+        "L3_s4"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q2",
+      "topic": "Memory Organization and Capacity",
+      "prompt": "A 1 Mb RAM organized as 1 M × 1-bit has how many address bits and how many data bits?",
+      "options": [
+        "10 address bits and 1 data bit",
+        "20 address bits and 8 data bits",
+        "20 address bits and 1 data bit",
+        "1 address bit and 20 data bits"
+      ],
+      "correct_option": "C",
+      "explanation": "Since 1 M = 2^20 memory locations, 20 address bits are required, and each location stores 1 bit, so there is 1 data bit.",
+      "source_chunk_ids": [
+        "L3_s4"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t05q3",
+      "topic": "Memory Organization and Capacity",
+      "prompt": "A 1 Mb RAM organized as 128 K × 8-bit has how many address bits and how many data bits?",
+      "options": [
+        "17 address bits and 8 data bits",
+        "16 address bits and 8 data bits",
+        "17 address bits and 16 data bits",
+        "20 address bits and 8 data bits"
+      ],
+      "correct_option": "A",
+      "explanation": "A 128 K organization provides 2^17 memory locations, requiring 17 address bits, while each location stores 8 bits, requiring 8 data bits.",
+      "source_chunk_ids": [
+        "L3_s4"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q1",
+      "topic": "Memory Technologies and Timing",
+      "prompt": "Which timing parameter is defined as the time from when the address or enable becomes valid until the data output becomes valid?",
+      "options": [
+        "Data hold time",
+        "Cycle time",
+        "Data setup time",
+        "Access time"
+      ],
+      "correct_option": "D",
+      "explanation": "Access time is the interval from address/enable validity to data-out validity, whereas cycle time measures the full access duration.",
+      "source_chunk_ids": [
+        "L3_s10"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q2",
+      "topic": "Memory Technologies and Timing",
+      "prompt": "Why must DRAM cells be refreshed periodically?",
+      "options": [
+        "DRAM outputs are combinational functions of the address",
+        "DRAM cells cannot be accessed unless the address is decoded twice",
+        "The charge on each cell's capacitor decays over time",
+        "DRAM stores data only on clock edges"
+      ],
+      "correct_option": "C",
+      "explanation": "DRAM cells store information as charge on capacitors, and that charge decays over time. Therefore, each location must be periodically sensed and rewritten to preserve its data.",
+      "source_chunk_ids": [
+        "L3_s16"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t06q3",
+      "topic": "Memory Technologies and Timing",
+      "prompt": "Why is pipelined synchronous SRAM (SSRAM) well suited for high-speed systems?",
+      "options": [
+        "It can erase and rewrite an entire block at a time",
+        "It registers the data output, allowing memory access in one cycle and data use in the next",
+        "It stores data without power and requires no clock",
+        "It uses a 1-transistor/1-capacitor cell that must be refreshed"
+      ],
+      "correct_option": "B",
+      "explanation": "Pipelined SSRAM includes a register on the data output, making it suitable for high-speed operation by accessing RAM in one cycle and using the data in the next.",
+      "source_chunk_ids": [
+        "L3_s13"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q1",
+      "topic": "Instruction Fetch and Interrupts",
+      "prompt": "What is the primary role of the program counter (PC) during instruction fetch?",
+      "options": [
+        "It stores the data produced by the current instruction",
+        "It performs arithmetic operations on instruction operands",
+        "It holds the address of the next instruction to be fetched",
+        "It identifies the type of interrupt requested by a device"
+      ],
+      "correct_option": "C",
+      "explanation": "The PC holds the address of the instruction to be fetched next, and it is incremented after each fetch.",
+      "source_chunk_ids": [
+        "L4_s5"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q2",
+      "topic": "Instruction Fetch and Interrupts",
+      "prompt": "What is the main purpose of interrupts in a processor?",
+      "options": [
+        "To improve processor utilization by interrupting normal sequencing when slower I/O devices require attention",
+        "To force every instruction to perform a branching operation",
+        "To increment the program counter after every instruction fetch",
+        "To ensure the processor always waits for an I/O device before executing another instruction"
+      ],
+      "correct_option": "A",
+      "explanation": "Interrupts interrupt the processor’s normal sequencing to improve utilization, especially because I/O devices are often slower than the processor. This avoids wasting processor time while waiting for devices.",
+      "source_chunk_ids": [
+        "L4_s9"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t07q3",
+      "topic": "Instruction Fetch and Interrupts",
+      "prompt": "Why do interrupts improve processor utilization during input/output operations?",
+      "options": [
+        "They prevent all I/O operations from producing errors",
+        "They allow the processor to avoid waiting idly for slower I/O devices",
+        "They increase the speed of I/O devices to match the processor",
+        "They eliminate the need for the processor to execute instructions"
+      ],
+      "correct_option": "B",
+      "explanation": "Interrupts improve utilization by allowing the processor to respond to I/O events instead of pausing and wasting time while slower devices complete operations.",
+      "source_chunk_ids": [
+        "L4_s9"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q1",
+      "topic": "Processor Microarchitecture and Control",
+      "prompt": "According to the processor microarchitecture, how many clock cycles are required to read a value from memory and load it into the accumulator (AC)?",
+      "options": [
+        "Three clock cycles",
+        "Two clock cycles",
+        "Four clock cycles",
+        "One clock cycle"
+      ],
+      "correct_option": "B",
+      "explanation": "Reading memory requires two clocks: first the memory address register is loaded from IRL, and then AC is loaded from the ALU output using MDR.",
+      "source_chunk_ids": [
+        "L5_s4"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q2",
+      "topic": "Processor Microarchitecture and Control",
+      "prompt": "According to the processor microarchitecture, when does the control unit change its control lines?",
+      "options": [
+        "Whenever the ALU produces a result",
+        "On the rising edge of the clock",
+        "On the falling edge of the clock",
+        "Only during processor reset"
+      ],
+      "correct_option": "C",
+      "explanation": "The control unit is a finite-state machine whose control lines can change only on the clock’s falling edge. Other processor actions occur on the rising edge.",
+      "source_chunk_ids": [
+        "L5_s5"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t08q3",
+      "topic": "Processor Microarchitecture and Control",
+      "prompt": "According to the processor microarchitecture, on which clock edge do processor actions such as loading registers occur?",
+      "options": [
+        "Both edges simultaneously",
+        "Only when RESET is asserted",
+        "The falling edge",
+        "The rising edge"
+      ],
+      "correct_option": "D",
+      "explanation": "The lecture states that all other processor action occurs on the CLK rising edge, while the control unit changes control lines on the falling edge.",
+      "source_chunk_ids": [
+        "L5_s5"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t09q1",
+      "topic": "Instruction Classes and Fetch-Execute Cycles",
+      "prompt": "Which instruction class requires fetching two bytes and then accessing memory to read data, taking a total of 6 clock cycles?",
+      "options": [
+        "Class 1: instructions with no argument",
+        "Class 4: instructions with an address argument and memory write",
+        "Class 2: instructions with a value argument",
+        "Class 3: instructions with an address argument and memory read"
+      ],
+      "correct_option": "D",
+      "explanation": "Class 3 instructions fetch a two-byte instruction, use the address argument to read from memory, and require 6 clock cycles.",
+      "source_chunk_ids": [
+        "L5_s6",
+        "L5_s9"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t09q2",
+      "topic": "Instruction Classes and Fetch-Execute Cycles",
+      "prompt": "Which instruction class fetches a two-byte instruction and then uses its address argument to write data to memory?",
+      "options": [
+        "Class 5: instructions with an address argument and no memory access",
+        "Class 1: instructions with no argument",
+        "Class 2: instructions with a value argument",
+        "Class 4: instructions with an address argument and memory write"
+      ],
+      "correct_option": "D",
+      "explanation": "Class 4 instructions, such as STORE, fetch two bytes and use the address argument for a memory write. They take 5 clock cycles.",
+      "source_chunk_ids": [
+        "L5_s6",
+        "L5_s10"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t09q3",
+      "topic": "Instruction Classes and Fetch-Execute Cycles",
+      "prompt": "Which instruction class uses a two-byte instruction fetch, performs no additional memory access, and may load its address argument into the program counter?",
+      "options": [
+        "Class 4: instructions with an address argument and memory write",
+        "Class 1: instructions with no argument",
+        "Class 5: instructions with an address argument and no memory access",
+        "Class 2: instructions with a value argument"
+      ],
+      "correct_option": "C",
+      "explanation": "Class 5 instructions, such as JUMP and conditional branches, fetch a two-byte instruction without another memory access and may store the address argument in the program counter.",
+      "source_chunk_ids": [
+        "L5_s6",
+        "L5_s11"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t10q1",
+      "topic": "Processor Verification and Lab Implementation",
+      "prompt": "In the processor testing interface, what does setting Mode = 1 indicate?",
+      "options": [
+        "Testing is disabled",
+        "The processor is reset with an active-high reset",
+        "Testing is enabled",
+        "The RAM is configured as a two-port module"
+      ],
+      "correct_option": "C",
+      "explanation": "The lecture identifies Mode = 1 as “on” and Mode = 0 as “off,” so Mode = 1 indicates that testing is enabled.",
+      "source_chunk_ids": [
+        "L5_s13"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t10q2",
+      "topic": "Processor Verification and Lab Implementation",
+      "prompt": "Which set of materials is identified for Lab 8 processor implementation and verification?",
+      "options": [
+        "Only a processor block diagram and timing chart",
+        "A memory map, assembler, and hardware wiring guide",
+        "Required tasks, sample code, a simulation do file, and a testbench",
+        "A final report template, grading rubric, and synthesis script"
+      ],
+      "correct_option": "C",
+      "explanation": "The lecture identifies Lab 8 required tasks and sample code, along with a do file for simulation and the up3_tb.sv testbench. These materials support implementing and verifying up3.sv.",
+      "source_chunk_ids": [
+        "L5_s15",
+        "L5_s18",
+        "L5_s19",
+        "L5_s20"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    },
+    {
+      "question_id": "t10q3",
+      "topic": "Processor Verification and Lab Implementation",
+      "prompt": "Which file is identified as sample code for the processor testbench in Lab 8?",
+      "options": [
+        "up3_tb.sv",
+        "ram.sv",
+        "up3.sv",
+        "control.sv"
+      ],
+      "correct_option": "A",
+      "explanation": "The lecture identifies `up3_tb.sv` as the sample testbench file for Lab 8. The other files are associated with control logic, simulation setup, or are not listed in the material.",
+      "source_chunk_ids": [
+        "L5_s20"
+      ],
+      "purpose": "initial",
+      "flagged": false,
+      "flag_reason": "",
+      "reviewed": false
+    }
+  ],
+  "build": {
+    "model": "gpt-5.6-luna",
+    "calls": 31,
+    "seconds": 85.5,
+    "date": "2026-11-19"
+  }
+}

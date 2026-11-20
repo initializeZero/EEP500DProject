@@ -91,7 +91,13 @@ Current results and threats to validity: [eval/RESULTS.md](eval/RESULTS.md).
 python eval/build_tasks.py                      # regenerate eval/tasks.jsonl
 python eval/harness.py                          # offline dry run (stub LLM)
 python eval/harness.py --llm openai --runs 3    # baseline once, Agent 3 times (needs test_slide_docs/ and a key)
+python eval/build_multi_tasks.py                # 60 tasks over six more courses (eval/courses/*.json)
+python eval/harness.py --tasks eval/tasks_multi.jsonl --llm openai --runs 3
+python eval/build_multi_tasks.py --set ocw      # 80 tasks over eight MIT OCW intro courses (CC BY-NC-SA)
+python eval/harness.py --tasks eval/tasks_ocw.jsonl --llm openai --runs 3
 ```
+
+A task may name its own course fixture (`"course": "eval/courses/<slug>.json"`). The harness then loads each course once and adds a per-course table to the report. The extra fixtures are built with `eval/build_course_fixture.py` (`--basic` asks for introductory-level questions; used for the OCW courses) from slides in `test_slide_docs/<slug>/`, which stay out of git.
 
 Both strategies name weak topics: the baseline applies the status rule in `state.py`; the Agent returns `weak_topics` judged from the raw answer record. The Agent's list is advisory and never changes topic status.
 

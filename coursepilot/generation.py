@@ -115,12 +115,12 @@ def shuffle_options(clean: dict, seed: str) -> dict:
 
 def generate_questions(topic: str, chunk_ids: list[str], index: RetrievalIndex, llm: BaseLLM,
                        purpose: str = "initial", n: int = 1, avoid: list[str] | None = None,
-                       keep_flagged: bool = True, anchor: Question | None = None) -> list[Question]:
+                       keep_flagged: bool = True, anchor: Question | None = None, guidance: str = "") -> list[Question]:
     chunks = select_chunks(topic, chunk_ids, index, anchor=anchor, offset=len(avoid or []))
     if not chunks:
         return []
     data = llm.json_call(prompts.QUESTION_SYSTEM,
-                         prompts.question_user(topic, chunks, purpose, n, avoid or [], anchor=anchor),
+                         prompts.question_user(topic, chunks, purpose, n, avoid or [], anchor=anchor, guidance=guidance),
                          purpose=f"question:{purpose}")
     allowed = {c.chunk_id for c in chunks}
     out = []
