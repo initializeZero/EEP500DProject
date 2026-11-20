@@ -81,6 +81,18 @@ python eval/audit.py score eval/audit/<file>.csv
 
 Current results and threats to validity: [eval/RESULTS.md](eval/RESULTS.md).
 
+### Take-home harness (`tasks.jsonl`)
+
+`eval/tasks.jsonl` holds 50 tasks in the Week 6 take-home format (`id`, `type`, `question`, `expected_call` / `expected` / `rubric`). It includes the 20 scenarios above (t01–t20), 22 new scenario tasks, 5 edge cases (flagged question, long session, repeated question, prompt injection in the material, follow-up cap) and 3 unanswerable tasks (concepts absent from the lectures). `eval/build_tasks.py` generates the file and derives every label from the written annotation rules; edit it, not the JSONL.
+
+`eval/harness.py` runs one full follow-up loop per task (`QuizController.answer`: policy decision, then the explanation and/or next question) for the baseline and the Agent. It reports accuracy, average turns (model calls), average and p95 latency, average tokens, pass@k / pass^k over repeated Agent runs, the tasks that flip, and every failure. A trace of every model call goes to `eval/results/*_traces.jsonl`.
+
+```bash
+python eval/build_tasks.py                      # regenerate eval/tasks.jsonl
+python eval/harness.py                          # offline dry run (stub LLM)
+python eval/harness.py --llm openai --runs 3    # baseline once, Agent 3 times (needs test_slide_docs/ and a key)
+```
+
 Both strategies name weak topics: the baseline applies the status rule in `state.py`; the Agent returns `weak_topics` judged from the raw answer record. The Agent's list is advisory and never changes topic status.
 
 ## Frontend Architecture and Interface Documentation
