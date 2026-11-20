@@ -16,6 +16,7 @@ class RetrievalIndex:
         self.chunks = chunks
         self.by_id = {c.chunk_id: c for c in chunks}
         self.alpha = alpha  # weight of dense score when embeddings are available
+        self.searches = 0   # retrieval searches served (shown as "Searches" in the Agent Lab)
         texts = [c.text for c in chunks]
         self.tfidf = TfidfVectorizer(stop_words="english", ngram_range=(1, 2), sublinear_tf=True)
         self.tfidf_matrix = self.tfidf.fit_transform(texts)
@@ -29,6 +30,7 @@ class RetrievalIndex:
                 self.encoder, self.emb = None, None
 
     def search(self, query: str, k: int = 4, min_score: float = 0.05) -> list[tuple[MaterialChunk, float]]:
+        self.searches += 1
         kw = (self.tfidf_matrix @ self.tfidf.transform([query]).T).toarray().ravel()
         score = kw
         if self.emb is not None:
@@ -39,3 +41,18 @@ class RetrievalIndex:
 
     def get(self, chunk_ids: list[str]) -> list[MaterialChunk]:
         return [self.by_id[c] for c in chunk_ids if c in self.by_id]
+
+
+class MeteredIndex:
+    """A view of an index with its own search counter, so parallel replays can each count their searches."""
+
+    def __init__(self, index: RetrievalIndex):
+        self._index = index
+        self.searches = 0
+
+    def search(self, query: str, k: int = 4, min_score: float = 0.05):
+        self.searches += 1
+        return self._index.search(query, k=k, min_score=min_score)
+
+    def __getattr__(self, name):
+        return getattr(self._index, name)

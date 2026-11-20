@@ -1,0 +1,607 @@
+{
+ "generated": "2026-11-20 00:55",
+ "datasets": {
+  "heldout3": {
+   "label": "Held-out set 3 \u00b7 228 tasks \u00b7 13 courses \u00b7 independent labels",
+   "strategies": [
+    {
+     "key": "rule",
+     "label": "Always explain",
+     "kind": "rule",
+     "loops": 228,
+     "accuracy_ci": [
+      0.2544,
+      0.3772
+     ],
+     "runs": 1,
+     "accuracy": 0.3158,
+     "acceptable": 1.0,
+     "tokens": 2451,
+     "calls": 2.0,
+     "tokens_per_correct": 7763,
+     "zero_call_decisions": 1.0,
+     "by_purpose": {
+      "write question": 1636,
+      "write explanation": 815
+     },
+     "source": "20261119-212422_tasks_heldout3_openai",
+     "hybrid_minus": {
+      "diff": 0.5132,
+      "ci": [
+       0.443,
+       0.5811
+      ]
+     }
+    },
+    {
+     "key": "history",
+     "label": "History rule",
+     "kind": "rule",
+     "loops": 228,
+     "accuracy_ci": [
+      0.4342,
+      0.5658
+     ],
+     "runs": 1,
+     "accuracy": 0.5,
+     "acceptable": 1.0,
+     "tokens": 2192,
+     "calls": 1.68,
+     "tokens_per_correct": 4384,
+     "zero_call_decisions": 1.0,
+     "by_purpose": {
+      "write question": 1638,
+      "write explanation": 554
+     },
+     "source": "20261119-212422_tasks_heldout3_openai",
+     "hybrid_minus": {
+      "diff": 0.3289,
+      "ci": [
+       0.2588,
+       0.3991
+      ]
+     }
+    },
+    {
+     "key": "llm_tutor",
+     "label": "Pure-LLM tutor",
+     "kind": "llm",
+     "loops": 456,
+     "accuracy_ci": [
+      0.2566,
+      0.3772
+     ],
+     "runs": 2,
+     "accuracy": 0.3158,
+     "acceptable": 1.0,
+     "tokens": 1467,
+     "calls": 1.0,
+     "tokens_per_correct": 4646,
+     "zero_call_decisions": 0.0,
+     "by_purpose": {
+      "decide + write everything (one call)": 1467
+     },
+     "source": "20261119-232612_tasks_heldout3_openai",
+     "hybrid_minus": {
+      "diff": 0.5132,
+      "ci": [
+       0.443,
+       0.5811
+      ]
+     }
+    },
+    {
+     "key": "agent",
+     "label": "Single-call Agent",
+     "kind": "llm",
+     "loops": 456,
+     "accuracy_ci": [
+      0.5877,
+      0.6952
+     ],
+     "runs": 2,
+     "accuracy": 0.6425,
+     "acceptable": 0.9145,
+     "tokens": 3385,
+     "calls": 2.21,
+     "tokens_per_correct": 5268,
+     "zero_call_decisions": null,
+     "by_purpose": {
+      "write question": 1635,
+      "decide (one call)": 1591,
+      "write explanation": 159
+     },
+     "source": "20261119-212422_tasks_heldout3_openai",
+     "hybrid_minus": {
+      "diff": 0.1864,
+      "ci": [
+       0.1206,
+       0.2522
+      ]
+     }
+    },
+    {
+     "key": "hybrid_noverify",
+     "label": "Hybrid \u2212 verifier",
+     "kind": "ablation",
+     "loops": 228,
+     "accuracy_ci": [
+      0.7763,
+      0.8772
+     ],
+     "runs": 1,
+     "accuracy": 0.8289,
+     "acceptable": 0.9518,
+     "tokens": 2607,
+     "calls": 2.32,
+     "tokens_per_correct": 3145,
+     "zero_call_decisions": 0.0,
+     "by_purpose": {
+      "write question": 1721,
+      "read the wrong answer": 637,
+      "write explanation": 249
+     },
+     "source": "20261119-233314_tasks_heldout3_openai",
+     "hybrid_minus": {
+      "diff": 0.0,
+      "ci": [
+       -0.0417,
+       0.0439
+      ]
+     }
+    },
+    {
+     "key": "hybrid_noprobe",
+     "label": "Hybrid \u2212 probe",
+     "kind": "ablation",
+     "loops": 228,
+     "accuracy_ci": [
+      0.7763,
+      0.8772
+     ],
+     "runs": 1,
+     "accuracy": 0.8289,
+     "acceptable": 0.9781,
+     "tokens": 3134,
+     "calls": 2.86,
+     "tokens_per_correct": 3781,
+     "zero_call_decisions": 0.0,
+     "by_purpose": {
+      "write question": 1631,
+      "read the wrong answer": 639,
+      "verify claim + write probe": 577,
+      "write explanation": 287
+     },
+     "source": "20261119-233314_tasks_heldout3_openai",
+     "hybrid_minus": {
+      "diff": 0.0,
+      "ci": [
+       -0.0395,
+       0.0395
+      ]
+     }
+    },
+    {
+     "key": "hybrid",
+     "label": "Hybrid Agent",
+     "kind": "agent",
+     "loops": 456,
+     "accuracy_ci": [
+      0.7851,
+      0.8728
+     ],
+     "runs": 2,
+     "accuracy": 0.8289,
+     "acceptable": 0.9781,
+     "tokens": 2435,
+     "calls": 2.43,
+     "tokens_per_correct": 2937,
+     "zero_call_decisions": 0.0,
+     "by_purpose": {
+      "write question": 890,
+      "read the wrong answer": 640,
+      "verify claim + write probe": 632,
+      "write explanation": 273
+     },
+     "source": "20261120-000940_tasks_heldout3_openai"
+    }
+   ]
+  },
+  "cv": {
+   "label": "CV course \u00b7 50 tasks \u00b7 labels from independent re-annotation",
+   "strategies": [
+    {
+     "key": "rule",
+     "label": "Always explain",
+     "kind": "rule",
+     "loops": 50,
+     "accuracy_ci": [
+      0.18,
+      0.42
+     ],
+     "runs": 1,
+     "accuracy": 0.3,
+     "acceptable": 0.72,
+     "tokens": 1793,
+     "calls": 1.96,
+     "tokens_per_correct": 5977,
+     "zero_call_decisions": 1.0,
+     "by_purpose": {},
+     "source": "20261119-200015_tasks_openai_regraded",
+     "hybrid_minus": {
+      "diff": 0.57,
+      "ci": [
+       0.41,
+       0.72
+      ]
+     }
+    },
+    {
+     "key": "history",
+     "label": "History rule",
+     "kind": "rule",
+     "loops": 50,
+     "accuracy_ci": [
+      0.56,
+      0.82
+     ],
+     "runs": 1,
+     "accuracy": 0.7,
+     "acceptable": 1.0,
+     "tokens": 1484,
+     "calls": 1.44,
+     "tokens_per_correct": 2120,
+     "zero_call_decisions": 1.0,
+     "by_purpose": {},
+     "source": "20261119-200015_tasks_openai_regraded",
+     "hybrid_minus": {
+      "diff": 0.17,
+      "ci": [
+       0.04,
+       0.31
+      ]
+     }
+    },
+    {
+     "key": "llm_tutor",
+     "label": "Pure-LLM tutor",
+     "kind": "llm",
+     "loops": 100,
+     "accuracy_ci": [
+      0.42,
+      0.69
+     ],
+     "runs": 2,
+     "accuracy": 0.56,
+     "acceptable": 0.98,
+     "tokens": 1324,
+     "calls": 1.04,
+     "tokens_per_correct": 2365,
+     "zero_call_decisions": 0.0,
+     "by_purpose": {
+      "decide + write everything (one call)": 1254,
+      "write question": 71
+     },
+     "source": "20261119-233512_tasks_openai_regraded",
+     "hybrid_minus": {
+      "diff": 0.31,
+      "ci": [
+       0.17,
+       0.45
+      ]
+     }
+    },
+    {
+     "key": "agent",
+     "label": "Single-call Agent",
+     "kind": "llm",
+     "loops": 150,
+     "accuracy_ci": [
+      0.6333,
+      0.84
+     ],
+     "runs": 3,
+     "accuracy": 0.74,
+     "acceptable": 0.96,
+     "tokens": 2665,
+     "calls": 2.09,
+     "tokens_per_correct": 3602,
+     "zero_call_decisions": null,
+     "by_purpose": {},
+     "source": "20261119-201309_tasks_openai_regraded",
+     "hybrid_minus": {
+      "diff": 0.13,
+      "ci": [
+       0.0133,
+       0.25
+      ]
+     }
+    },
+    {
+     "key": "hybrid_nocount",
+     "label": "Hybrid \u2212 count stage",
+     "kind": "ablation",
+     "loops": 50,
+     "accuracy_ci": [
+      0.56,
+      0.82
+     ],
+     "runs": 1,
+     "accuracy": 0.7,
+     "acceptable": 0.8,
+     "tokens": 2117,
+     "calls": 2.52,
+     "tokens_per_correct": 3024,
+     "zero_call_decisions": 0.0,
+     "by_purpose": {
+      "write question": 767,
+      "read the wrong answer": 607,
+      "verify claim + write probe": 460,
+      "write explanation": 283
+     },
+     "source": "20261119-233603_tasks_openai_regraded",
+     "hybrid_minus": {
+      "diff": 0.17,
+      "ci": [
+       0.05,
+       0.3
+      ]
+     }
+    },
+    {
+     "key": "hybrid",
+     "label": "Hybrid Agent",
+     "kind": "agent",
+     "loops": 100,
+     "accuracy_ci": [
+      0.78,
+      0.95
+     ],
+     "runs": 2,
+     "accuracy": 0.87,
+     "acceptable": 0.99,
+     "tokens": 1887,
+     "calls": 2.07,
+     "tokens_per_correct": 2169,
+     "zero_call_decisions": 0.2857,
+     "by_purpose": {
+      "write question": 872,
+      "read the wrong answer": 445,
+      "verify claim + write probe": 392,
+      "write explanation": 177
+     },
+     "source": "20261120-000346_tasks_openai_regraded"
+    }
+   ]
+  }
+ },
+ "class_sim": {
+  "students": 5,
+  "tasks": 30,
+  "source": "20261120-003923_tasks_heldout3_openai_classsim",
+  "curve": [
+   {
+    "strategy": "history",
+    "label": "History rule",
+    "student": 1,
+    "tokens": 2065
+   },
+   {
+    "strategy": "history",
+    "label": "History rule",
+    "student": 2,
+    "tokens": 2066
+   },
+   {
+    "strategy": "history",
+    "label": "History rule",
+    "student": 3,
+    "tokens": 2070
+   },
+   {
+    "strategy": "history",
+    "label": "History rule",
+    "student": 4,
+    "tokens": 2059
+   },
+   {
+    "strategy": "history",
+    "label": "History rule",
+    "student": 5,
+    "tokens": 2058
+   },
+   {
+    "strategy": "hybrid_cache",
+    "label": "Hybrid Agent + class cache",
+    "student": 1,
+    "tokens": 2226
+   },
+   {
+    "strategy": "hybrid_cache",
+    "label": "Hybrid Agent + class cache",
+    "student": 2,
+    "tokens": 953
+   },
+   {
+    "strategy": "hybrid_cache",
+    "label": "Hybrid Agent + class cache",
+    "student": 3,
+    "tokens": 966
+   },
+   {
+    "strategy": "hybrid_cache",
+    "label": "Hybrid Agent + class cache",
+    "student": 4,
+    "tokens": 959
+   },
+   {
+    "strategy": "hybrid_cache",
+    "label": "Hybrid Agent + class cache",
+    "student": 5,
+    "tokens": 963
+   },
+   {
+    "strategy": "llm_tutor",
+    "label": "Pure-LLM tutor",
+    "student": 1,
+    "tokens": 1456
+   },
+   {
+    "strategy": "llm_tutor",
+    "label": "Pure-LLM tutor",
+    "student": 2,
+    "tokens": 1447
+   },
+   {
+    "strategy": "llm_tutor",
+    "label": "Pure-LLM tutor",
+    "student": 3,
+    "tokens": 1442
+   },
+   {
+    "strategy": "llm_tutor",
+    "label": "Pure-LLM tutor",
+    "student": 4,
+    "tokens": 1448
+   },
+   {
+    "strategy": "llm_tutor",
+    "label": "Pure-LLM tutor",
+    "student": 5,
+    "tokens": 1448
+   }
+  ],
+  "accuracy": {
+   "history": 0.5,
+   "llm_tutor": 0.2667,
+   "hybrid_cache": 0.7333
+  },
+  "mean_tokens": {
+   "history": 2064,
+   "llm_tutor": 1448,
+   "hybrid_cache": 1213
+  },
+  "mean_tokens_ci": {
+   "history": [
+    1829,
+    2316
+   ],
+   "llm_tutor": [
+    1366,
+    1533
+   ],
+   "hybrid_cache": [
+    883,
+    1560
+   ]
+  },
+  "later_students_tokens_ci": {
+   "history": [
+    2063,
+    1828,
+    2316
+   ],
+   "llm_tutor": [
+    1446,
+    1364,
+    1530
+   ],
+   "hybrid_cache": [
+    960,
+    591,
+    1344
+   ]
+  }
+ },
+ "sim_learners": {
+  "episodes": 600,
+  "source": "20261120-005505_simlearners_tasks_heldout3_openai",
+  "strategies": [
+   {
+    "strategy": "history",
+    "label": "History rule",
+    "diagnostic_power": 0.6167,
+    "diagnostic_power_ci": [
+     0.4667,
+     0.7667
+    ],
+    "learner_model_ci": [
+     0.5,
+     0.5
+    ],
+    "learner_model": 0.5,
+    "remediation": 0.1167,
+    "tokens": 4216,
+    "calls": 2.8
+   },
+   {
+    "strategy": "llm_tutor",
+    "label": "Pure-LLM tutor",
+    "diagnostic_power": 0.7333,
+    "diagnostic_power_ci": [
+     0.6167,
+     0.8333
+    ],
+    "learner_model_ci": [
+     0.5,
+     0.5
+    ],
+    "learner_model": 0.5,
+    "remediation": 0.3,
+    "tokens": 3165,
+    "calls": 2.0
+   },
+   {
+    "strategy": "hybrid_noprobe",
+    "label": "Hybrid \u2212 probe",
+    "diagnostic_power": 0.6333,
+    "diagnostic_power_ci": [
+     0.5167,
+     0.75
+    ],
+    "learner_model_ci": [
+     0.5,
+     0.5
+    ],
+    "learner_model": 0.5,
+    "remediation": 0.1333,
+    "tokens": 5755,
+    "calls": 4.5
+   },
+   {
+    "strategy": "hybrid_nomemory",
+    "label": "Hybrid \u2212 memory",
+    "diagnostic_power": 0.8667,
+    "diagnostic_power_ci": [
+     0.7833,
+     0.95
+    ],
+    "learner_model_ci": [
+     0.5,
+     0.5
+    ],
+    "learner_model": 0.5,
+    "remediation": 0.6667,
+    "tokens": 4423,
+    "calls": 3.9
+   },
+   {
+    "strategy": "hybrid",
+    "label": "Hybrid Agent",
+    "diagnostic_power": 0.8667,
+    "diagnostic_power_ci": [
+     0.7667,
+     0.95
+    ],
+    "learner_model_ci": [
+     0.7917,
+     0.9083
+    ],
+    "learner_model": 0.85,
+    "remediation": 0.7667,
+    "tokens": 4488,
+    "calls": 3.73
+   }
+  ]
+ }
+}

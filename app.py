@@ -14,7 +14,7 @@ from coursepilot.generation import extract_topics
 from coursepilot.llm import DEFAULT_MODEL, LLMError, OpenAILLM, server_key_configured
 from coursepilot.models import OPTION_LETTERS
 from coursepilot.parsing import MAX_FILES, ParseError, parse_files
-from coursepilot.policy import AgentPolicy, RuleBasedPolicy
+from coursepilot.policy import HistoryRulePolicy, HybridAgentPolicy, RuleBasedPolicy
 from coursepilot.retrieval import RetrievalIndex
 from coursepilot.workflow import QuizController
 from ui.components import (html, brand, heading, sheet_title, desk_status, stat_cards, marked_options, verdict,
@@ -44,9 +44,24 @@ st.html(f'<script data-seq="{ss._scroll_seq}">{SCROLL_TOP_JS if scroll_now else 
 
 # ---- Callbacks ---------------------------------------------------------------
 
+def make_policy(strategy, llm):
+    if strategy == 'Agent':
+        return HybridAgentPolicy(llm)
+    return HistoryRulePolicy() if strategy == 'History rule' else RuleBasedPolicy()
+
+
 def navigate(view):
     ss.workspace_view = view
     ss._scroll_to_top = True
+
+
+SESSION_KEYS = ('snapshots', 'three_ways', 'feedback', 'pending_answer', 'session_id')
+
+
+def clear_session_data():
+    """A new upload, a new practice session or the sample starts with an empty Agent Lab."""
+    for key in SESSION_KEYS:
+        ss.pop(key, None)
 
 
 def reset_session():
@@ -68,6 +83,7 @@ def hand_in(question_id):
 
 
 def sample_session():
+    clear_session_data()
     ss.update(create_demo(ss.get('strategy', 'Agent')))
     ss.initial_count = 3
     ss._scroll_to_top = True
@@ -104,6 +120,18 @@ def reading_list(summary):
     html('<ol class="reading-list">' + ''.join(rows) + '</ol>')
 
 
+def misconception_list(ctl):
+    """The Agent's learner model: which confusions it suspects, has confirmed by a test, or has ruled out."""
+    items = ctl.state.misconceptions
+    if not items:
+        return False
+    icon = {'confirmed': 'Confirmed by your answer', 'suspected': 'Suspected, being tested', 'resolved': 'Ruled out'}
+    rows = [f'<li><strong>{escape(m["topic"])}</strong> ↔ {escape(m["confused_with"])}'
+            f'<span>{icon.get(m["status"], m["status"])} · seen {m["times_seen"]}×</span></li>' for m in items]
+    html('<ol class="reading-list">' + ''.join(rows) + '</ol>')
+    return True
+
+
 def learning_panel(ctl):
     if not ctl.state.attempts:
         # Before the first answer there is nothing to grade: one note instead of empty tables.
@@ -118,6 +146,10 @@ def learning_panel(ctl):
     with st.container(key='sheet_topics'):
         sheet_title('Topic signals')
         topic_chart(ctl)
+    if ctl.state.misconceptions:
+        with st.container(key='sheet_misconceptions'):
+            sheet_title('What the Agent thinks you mix up', 'learner model')
+            misconception_list(ctl)
 
 
 def upload_materials():
@@ -147,6 +179,8 @@ def upload_materials():
                     st.error(str(e))
                     st.stop()
                 if rep.chunks:
+                    clear_session_data()
+                    ss.pop('controller', None)
                     ss.update(chunks=rep.chunks, report=rep, workspace_view='materials', _scroll_to_top=True)
                     status.update(label='Course library ready', state='complete')
                     st.rerun()
@@ -170,7 +204,7 @@ sections = {
     'review': ('Analytics', '04'),
     'lab': ('Agent Lab', '05'),
 }
-STRATEGY_NAMES = {'agent': 'Agent', 'rule': 'Rule-based baseline'}
+STRATEGY_NAMES = {'hybrid': 'Agent', 'agent': 'Agent (single call)', 'history': 'History rule', 'rule': 'Rule-based baseline'}
 NAV_HELP = {'lab': 'Compare the Agent with the rule-based baseline and replay each decision.'}
 view = ss.get('workspace_view', 'overview')
 if view not in sections:
@@ -200,8 +234,11 @@ with st.container(key='desk_tools', horizontal=True, vertical_alignment='center'
     info = st.empty()
     with st.popover('Settings', icon=':material/tune:', key='workspace_preferences'):
         sheet_title('Settings', 'locked during practice' if active else 'used when practice starts')
-        strategy = st.radio('Follow-up strategy', ['Agent', 'Rule-based baseline'], key='strategy', disabled=active,
-                            help='Agent selects the follow-up. The baseline always explains, then reinforces.')
+        strategy = st.radio('Follow-up strategy', ['Agent', 'History rule', 'Rule-based baseline'], key='strategy',
+                            disabled=active,
+                            help='Agent: the history decides repeated misses; the model reads your wrong answer for a '
+                                 'specific confusion and a second check verifies it. History rule: counts only. '
+                                 'Baseline: always explains, then reinforces.')
         n_initial = st.slider('Initial questions', 3, 8, key='initial_count', disabled=active)
         st.caption('Extra questions may follow a missed answer.')
         sheet_title('Model')
@@ -291,12 +328,13 @@ def start_practice():
             st.write('02 · Finding course topics')
             topics = extract_topics(ss.chunks, llm)
             st.write('03 · Creating source-linked questions')
-            policy = AgentPolicy(llm) if strategy == 'Agent' else RuleBasedPolicy()
+            policy = make_policy(strategy, llm)
             ctl = QuizController(index, topics, llm, policy, n_initial=n_initial)
             if not ctl.start():
                 status.update(label='No supported questions generated', state='error')
                 st.error('Try materials with more explanatory text, or check your model configuration.')
                 st.stop()
+            clear_session_data()
             ss.update(index=index, topics=topics, controller=ctl, feedback=None, workspace_view='practice', _scroll_to_top=True)
             status.update(label='Practice ready', state='complete')
     except LLMError as e:
@@ -367,6 +405,9 @@ def page_complete(ctl, summary):
     with left, st.container(key='sheet_complete'):
         sheet_title('Suggested reading', 'from this session')
         reading_list(summary)
+        if ctl.state.misconceptions:
+            sheet_title('Concepts you tend to mix up', 'tested by the Agent')
+            misconception_list(ctl)
     with right:
         teacher_comment(summary['correct'], summary['questions_answered'])
     first, second = st.columns(2)
@@ -410,9 +451,19 @@ def page_practice(ctl, summary):
             if fb.decision:
                 html(f'<div class="next-slip"><span>Next →</span><strong>{escape(fb.decision.action.capitalize())}</strong>'
                      f'<p>{escape(fb.decision.reason)}</p></div>')
-                with st.expander('Follow-up details'):
-                    st.write(f'Selected by: {fb.decision.policy}')
-                    show_sources(fb.decision.source_chunk_ids, 'Decision sources')
+                d = fb.decision
+                if d.decided_by == 'hypothesis confirmed':
+                    margin_note('Confirmed', f'You picked the {d.confused_with} answer again on a question built to tell '
+                                'the two apart. The explanation now contrasts them directly.')
+                elif d.confused_with:
+                    margin_note('What your answer suggests',
+                                f'The option you chose is the right answer for {d.confused_with}, not for what was asked. '
+                                'The next question asks you to tell the two apart.')
+                with st.expander('Why this follow-up'):
+                    st.write(f'Strategy: {STRATEGY_NAMES.get(d.policy.split("→")[0], d.policy)}'
+                             + (f' · decided by: {d.decided_by}' if d.decided_by else '')
+                             + f' · model calls to decide: {d.model_calls}')
+                    show_sources(d.source_chunk_ids, 'Decision sources')
             for note in fb.notes:
                 if ss.get('demo') and 'Could not generate a supported follow-up' in note:
                     note = 'This sample has no more follow-up questions for this concept. Continue with the next topic.'
@@ -422,7 +473,9 @@ def page_practice(ctl, summary):
         else:
             q = ctl.current()
             html(f'<div class="q-head"><span class="q-no">No. {len(ctl.state.attempts) + 1:02d}</span>'
-                 f'<span class="q-tag">{escape(q.purpose)}</span><span class="q-topic">{escape(q.topic)}</span></div>')
+                 f'<span class="q-tag">{escape(q.purpose)}</span><span class="q-topic">{escape(q.topic)}</span>'
+                 + (f'<span class="q-tag">tests: {escape(q.topic)} vs. {escape(q.probes)}</span>' if q.probes else '')
+                 + '</div>')
             with st.container(key='question_text'):
                 st.markdown(q.prompt)
             if q.flagged:

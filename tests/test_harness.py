@@ -7,11 +7,12 @@ import pytest
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "eval"))
+sys.path.insert(0, str(ROOT / "eval" / "builders"))
 
 import harness  # noqa: E402
 from coursepilot.llm import ScriptedLLM  # noqa: E402
 
-FIXTURE = ROOT / "eval" / "fixture_course.json"
+FIXTURE = ROOT / "eval" / "fixtures" / "fixture_course.json"
 
 TASKS = [
     {"id": "a", "type": "tool", "question": "first miss",
@@ -58,6 +59,8 @@ def test_tool_task_counts_turns_and_traces(course):
     assert [c["purpose"] for c in trace["calls"]] == ["agent_decision", "explain", "question:reinforcement"]
     rule_row, _ = _run(TASKS[0], "rule", course)
     assert rule_row["turns"] == 2 and rule_row["correct"]
+    hist_row, _ = _run(TASKS[0], "history", course)
+    assert hist_row["turns"] == 2 and hist_row["preferred"] and hist_row["policy_used"] == "history"
 
 
 def test_followup_cap_is_an_exact_outcome(course):
@@ -112,7 +115,7 @@ def test_summary_lists_flips(course):
 
 
 def test_tasks_file_is_valid():
-    tasks = [json.loads(line) for line in (ROOT / "eval" / "tasks.jsonl").read_text().splitlines()]
+    tasks = [json.loads(line) for line in (ROOT / "eval" / "tasks" / "tasks.jsonl").read_text().splitlines()]
     assert len(tasks) == 50
     assert sum("edge" in t["tags"] for t in tasks) >= 3
     assert sum(t["type"] == "unanswerable" for t in tasks) >= 2

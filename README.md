@@ -2,7 +2,25 @@
 
 A course-grounded adaptive practice assistant (EE P 500D final project, Xianzhe Li & Weitao Yan).
 
-Students upload lecture PDFs/PPTX. CoursePilot extracts text with page or slide numbers, generates four-option multiple-choice questions with stored answer keys and sources, grades them deterministically, and after a wrong answer picks one follow-up: **explain**, **diagnose**, **reinforce** or **reassess**. The research question compares a **rule-based baseline** with a **single-step Agent** on annotated scenarios.
+Students upload lecture PDFs/PPTX. CoursePilot extracts text with page or slide numbers, generates four-option multiple-choice questions with stored answer keys and sources, and grades them deterministically. **The research problem is what to do after a wrong answer.** The tool picks one follow-up: **explain**, **diagnose**, **reinforce** or **reassess**.
+
+**The story in four lines** (full version, slide outline and demo script: [docs/STORY.md](docs/STORY.md)):
+1. **Problem.** Wrong answers mean different things: a slip, a repeated miss, a plain mistake, or a *specific confusion* with a neighbouring concept. "Re-explain everything" fails the slips and the confusions.
+2. **Where an agent is needed.** Counting what was already tried is a rule's job: a strong **History rule** baseline is exact there. Recognising a specific confusion needs reading the options and the course, and every count-based rule scores 0% on it.
+3. **Design.** The **Hybrid Agent** (`HybridAgentPolicy`) works in four steps:
+   - **counts** in code;
+   - **proposes** a confusion (substitution and swap tests);
+   - **verifies** the claim in an independent call, which also writes a contrast **probe** with a trap option;
+   - **observes** the student's answer to confirm or rule the confusion out, and **remembers** it in a learner model and a class-wide cache.
+4. **Evidence** (95% bootstrap intervals over tasks):
+   - **Main test:** 228 tasks over 13 English courses, labelled unanimously by independent annotator agents (κ = 0.82).
+   - **Right follow-up:** Hybrid 83% [79, 87], best baseline 64%; vs the History rule +33 pts [+26, +40].
+   - **Confusions:** 77% caught with 11% false alarms; the single-call Agent raises 54% false alarms.
+   - **Closed loop:** the learner model is right 85% [79, 91] of the time; rules and the pure-LLM tutor stay at 50%.
+   - **Ablations:** each removed part breaks one capability.
+   - **Cost:** cheapest per right decision (2,937 tokens vs 4,646 for a one-call pure-LLM tutor); with the class cache, each later student costs about 960 tokens vs 1,446.
+
+   Details: [eval/reports/RESULTS.md](eval/reports/RESULTS.md).
 
 ## Setup
 
@@ -17,11 +35,10 @@ export COURSEPILOT_MODEL=gpt-5.6-luna  # optional; this is the default
 ## Run
 
 ```bash
-streamlit run app.py                      # demo UI
-python -m pytest -q                       # offline tests (no API key needed)
-python eval/run_eval.py                   # dry run of the evaluation harness (stub LLM)
-python eval/run_eval.py --llm openai      # real baseline vs Agent comparison
-python scripts/smoke_real.py              # live run on test_slide_docs/2026-*.pdf (both strategies)
+streamlit run app.py                                   # the app (Agent Lab: decision trace, this session · 3 ways, cost)
+python -m pytest -q                                    # offline tests (no API key needed)
+python eval/harness.py                                 # offline dry run of the evaluation harness (stub LLM)
+python scripts/smoke_session_replay.py <lecture.pdf>   # one real PDF → full session → three-way replay (needs a key)
 ```
 
 ## Layout
@@ -39,7 +56,10 @@ python scripts/smoke_real.py              # live run on test_slide_docs/2026-*.p
 | `coursepilot/prompts.py` | All prompts; lecture text wrapped in `<lecture_material>` and treated as untrusted | shared |
 | `coursepilot/llm.py` | OpenAI Responses API wrapper with call/latency meter; `ScriptedLLM` for tests | shared |
 | `app.py` | Streamlit UI | member 2 |
-| `eval/` | Fixture course, annotated scenarios, `run_eval.py` | member 2 |
+| `coursepilot/replay.py` | Replays a finished session's wrong answers through several strategies (Agent Lab "This session · 3 ways") | shared |
+| `eval/` | Evaluation: runners at the top (`harness.py`, `simulate_learners.py`, `class_sim.py`), `builders/`, `tasks/`, `fixtures/`, `annotation/`, `reports/` (index: [eval/README.md](eval/README.md)) | member 2 |
+| `docs/` | `STORY.md`: problem → agent → evidence, slide outline, demo script | shared |
+| `scripts/` | `smoke_session_replay.py`: one PDF → full session → three-way replay | shared |
 | `tests/` | Offline unit + end-to-end workflow tests | shared |
 
 ## Practice loop
@@ -63,43 +83,37 @@ Topic status (`state.topic_status`) never makes a firm call from one answer: 1 c
 
 ## Evaluation
 
-`eval/scenarios.json` holds scenarios annotated in advance with `expected_weak_topics`, `acceptable_actions` and `preferred_action`. `run_eval.py` runs both strategies on the same state and reports:
+Index of the folder: [eval/README.md](eval/README.md). All results, confidence intervals and caveats: [eval/reports/RESULTS.md](eval/reports/RESULTS.md).
 
-- action acceptable / preferred
-- weak-topic exact match
-- citations on topic
-- model calls and seconds per loop
-- grading sanity check
+**Strategies compared** (all see the same state and use the same fixed action set):
+- **Rule-based baseline** (`RuleBasedPolicy`): always explain, then reinforce.
+- **History rule** (`HistoryRulePolicy`): a strong non-agentic baseline; a state machine over the follow-ups already given and the right/wrong record. No model call, no reading of text.
+- **Pure-LLM tutor** (`LLMTutorPolicy`): one large call per wrong answer decides and writes the explanation and the next question.
+- **Single-call Agent** (`AgentPolicy`): one call picks the action with a fixed precedence.
+- **Hybrid Agent** (`HybridAgentPolicy`, the app's "Agent"):
+  1. counts in code;
+  2. one call proposes a confusion from the question and options;
+  3. one call verifies it against 2–3 slides and writes a contrast probe with a trap option;
+  4. the student's answer to the probe confirms or rules out the confusion;
+  5. a learner model and a (question, option) cache remember what was verified.
+- Ablations: `hybrid_nocount`, `hybrid_noverify`, `hybrid_noprobe`, `hybrid_nomemory`.
 
-`eval/fixture_course.json` is a small placeholder course used by the tests. The real-course evaluation uses `eval/cv_course.json` (built by `eval/build_course_fixture.py`; stores hashes, not lecture text) and the 20 scenarios in `eval/cv_scenarios.json`:
-
-```bash
-python eval/run_eval.py --scenarios eval/cv_scenarios.json --llm openai --repeats 3
-python eval/audit.py make            # human audit sheet of questions + explanations (eval/audit/, gitignored)
-python eval/audit.py score eval/audit/<file>.csv
-```
-
-Current results and threats to validity: [eval/RESULTS.md](eval/RESULTS.md).
-
-### Take-home harness (`tasks.jsonl`)
-
-`eval/tasks.jsonl` holds 50 tasks in the Week 6 take-home format (`id`, `type`, `question`, `expected_call` / `expected` / `rubric`). It includes the 20 scenarios above (t01–t20), 22 new scenario tasks, 5 edge cases (flagged question, long session, repeated question, prompt injection in the material, follow-up cap) and 3 unanswerable tasks (concepts absent from the lectures). `eval/build_tasks.py` generates the file and derives every label from the written annotation rules; edit it, not the JSONL.
-
-`eval/harness.py` runs one full follow-up loop per task (`QuizController.answer`: policy decision, then the explanation and/or next question) for the baseline and the Agent. It reports accuracy, average turns (model calls), average and p95 latency, average tokens, pass@k / pass^k over repeated Agent runs, the tasks that flip, and every failure. A trace of every model call goes to `eval/results/*_traces.jsonl`.
+**Task sets** (`eval/tasks/`, labels from the written rules in `eval/annotation.py`):
+- **`tasks_heldout3.jsonl`**: the main test. 228 tasks over 13 English courses, built only from items that 3 independent annotators labelled unanimously (9 annotator agents in all, Fleiss' κ = 0.82). 114 confusions are paired with 114 plain mistakes.
+- **`tasks.jsonl`**: 50 tasks on the CV course (repeated misses, follow-up cap, prompt injection, unanswerable questions). Its confusion labels come from an independent 3-annotator re-annotation (κ = 0.85).
 
 ```bash
-python eval/build_tasks.py                      # regenerate eval/tasks.jsonl
-python eval/harness.py                          # offline dry run (stub LLM)
-python eval/harness.py --llm openai --runs 3    # baseline once, Agent 3 times (needs test_slide_docs/ and a key)
-python eval/build_multi_tasks.py                # 60 tasks over six more courses (eval/courses/*.json)
-python eval/harness.py --tasks eval/tasks_multi.jsonl --llm openai --runs 3
-python eval/build_multi_tasks.py --set ocw      # 80 tasks over eight MIT OCW intro courses (CC BY-NC-SA)
-python eval/harness.py --tasks eval/tasks_ocw.jsonl --llm openai --runs 3
+python eval/harness.py --tasks eval/tasks/tasks_heldout3.jsonl --strategies rule,history,llm_tutor,agent,hybrid --llm openai --runs 2
+python eval/harness.py --tasks eval/tasks/tasks.jsonl --strategies rule,history,llm_tutor,agent,hybrid,hybrid_nocount --llm openai --runs 2
+python eval/simulate_learners.py --llm openai --limit 60          # closed loop: misconception vs slip learners, with ablations
+python eval/class_sim.py --llm openai --n-tasks 30 --students 5   # class-scale tokens with the (question, option) cache
+python eval/builders/build_cost_summary.py                        # eval/reports/cost_summary.json (with bootstrap CIs) for the Agent Lab
+python eval/builders/aggregate_annotations.py                     # annotator agreement, consensus, held-out set 3, CV re-annotation
+python eval/builders/build_tasks.py                               # regenerate tasks.jsonl from the scenarios and the CV consensus
+python eval/annotation.py check                                   # the written rules reproduce the scenario labels
 ```
 
-A task may name its own course fixture (`"course": "eval/courses/<slug>.json"`). The harness then loads each course once and adds a per-course table to the report. The extra fixtures are built with `eval/build_course_fixture.py` (`--basic` asks for introductory-level questions; used for the OCW courses) from slides in `test_slide_docs/<slug>/`, which stay out of git.
-
-Both strategies name weak topics: the baseline applies the status rule in `state.py`; the Agent returns `weak_topics` judged from the raw answer record. The Agent's list is advisory and never changes topic status.
+Task sets that were used during development (held-out sets 1 and 2, template sets on 14 courses, the 20-scenario runner) were retired; their history is summarised in RESULTS.md and kept in git history.
 
 ## Frontend Architecture and Interface Documentation
 
@@ -113,7 +127,7 @@ Run `streamlit run app.py` from the repository root after the Setup steps. The t
 | Materials | Upload up to five PDF/PPTX files, inspect skipped pages and errors, select a file and page in Extraction Preview, inspect usable locations under Files, then start practice. To switch courses, use New session in the desk toolbar, which clears the current course. |
 | Practice | Answer one queued question, inspect its stored key, explanation and sources, then continue to the generated follow-up or reassessment. The review shows one answer note (plus the materials explanation only when it differs) and one Sources expander. Before the first answer the right column is a single note. Completion shows the handwritten score comment, review references, Open analytics and a restart control. |
 | Analytics | Inspect current-session score, topic outcomes (filterable in place), activity mix, and history filtered by topic. Download the JSON report. Unanswered topics have no evidence. |
-| Agent Lab | Select a recorded decision, replay its evidence, compare strategies on paired scenarios, inspect or download a local evaluation CSV. Viewing reports performs no model calls. |
+| Agent Lab | Shows the **current session**. A new upload, a new practice session or the sample starts it empty. Tabs:<br>• **This session · 3 ways**: every wrong answer of this session is replayed, from the state at that moment, through the rule-based baseline, a pure LLM and the Agent. New wrong answers are compared automatically when the tab opens; a toggle switches this off, and answers already compared are not replayed again. It shows a tally per strategy, charts of model calls, retrieval searches, tokens and seconds per wrong answer, what each strategy would do, and the replay CSV. Each session's CSV is saved under `data/sessions/` (gitignored) and listed under *Earlier sessions*.<br>• **This session · cost**: live model calls, tokens and searches of the whole session (topic extraction and question generation included), with tokens per purpose.<br>• **Decision trace**: replay one recorded decision with its evidence.<br>• **Offline benchmark**: the fixed evaluation summary (`eval/reports/cost_summary.json`), labelled as not this upload's data. |
 
 There is no sidebar. A masthead at the top holds the brand and the five sections as folder-divider tabs. Low-priority status and tools are not in the page flow. A floating desk toolbar (key desk_tools, fixed to the bottom-right corner; a full-width bar on phones) shows the connection mode, the file count, a "Sample · not graded" stamp for offline sessions, the Settings popover and New session. The tab numbers (01–05) come from a CSS counter on the native Streamlit buttons, so the tabs stay keyboard accessible. On narrow screens the tabs scroll sideways on their own row, the active tab is scrolled into view, and Settings and New session become icon buttons. The responsive layout places each question before its grading table. The visual system is a marked exam paper (see "Visual system" below). Every page renders inside a container keyed by view (and, on Practice, by question step), so switching pages replays a short page-turn animation (fade, lift, slight tilt, blur-in, about 0.55 s), and sheets cascade in after it. CSS animations also draw the red-pen marks, highlighter fills and recorded trace steps. Marks are styled in their final state, and animations only supply the starting frame, so reduced-motion users (all animation disabled) still see every mark.
 
@@ -146,7 +160,7 @@ Question carries question_id, topic, purpose, prompt, options, correct_option, e
 | ui/components.py · pen_circle(text) → str, pen_miss(text, note='asked again') → str, sticky_note(text, title='Note'), teacher_comment(correct, answered, show_score=True) | Hand-drawn extras. pen_circle wraps words in a 5 px red loop that fully encloses them, closes with an overshoot, and draws on load (cover headline). pen_miss underlines a word with a red squiggle and writes a small handwritten margin note beside it (below it on phones); the cover slogan uses it on "miss". sticky_note renders a taped yellow note with one short tip in handwriting (Practice before the first answer, the upload page). teacher_comment writes the score and a handwritten comment in red: ≥80 % "Excellent work…", ≥50 % "Good effort…", otherwise "Let's go over these pages again." It is labelled "one session, not a grade" and appears on Practice completion and the Report card; the Report card passes show_score=False because its Score sheet already circles the fraction. |
 | ui/components.py · accuracy_ring(attempts), attempt_trail(ctl), initial_progress(ctl) | Render the score as a red-pen circled fraction with no repeated text line (grey dashed circle before any answer), a grade table of the last 10 questions with red ✓/✗ marks, and a bubble row for the initial pass with the queue length. Names are unchanged for compatibility. |
 | ui/components.py · topic_chart(ctl, topics=None), material_chart(chunks), activity_chart(activities), activity_timeline(activities) | Highlighter-stroke bars for per-topic correct counts and per-file usable pages. Topic status renders as a rubber stamp: needs practice → solid red, review recommended → dashed red, possibly mastered → blue, other → pencil grey. Plus a bordered action stack (explain blue, diagnose red, reinforce graphite, reassess yellow) and numbered lab entries. None of these renderers have callbacks. |
-| ui/demo.py · create_demo(strategy) | Returns a session initialization dictionary backed by eval/fixture_course.json, ScriptedLLM and keyword retrieval. The fixed question bank can run out of follow-ups. |
+| ui/demo.py · create_demo(strategy) | Returns a session initialization dictionary backed by eval/fixtures/fixture_course.json, ScriptedLLM and keyword retrieval. The fixed question bank can run out of follow-ups. |
 | ui/research.py · agent_lab(ctl, snapshots), decision_trace(ctl, snapshots), comparison_chart(stats) | Accept an optional controller and question-ID-to-Feedback snapshot mapping. The page is titled "Lab notebook", and each tab renders inside a sheet (sheet_trace, sheet_compare, sheet_results). comparison_chart turns the per-strategy means into an Altair chart of grouped horizontal bars: Agent in blue ink, baseline in pencil grey, % axis, full metric names. Selectors change the event, report or scenario. Trace steps render as numbered entries (`data-step`), and Replay changes a UI revision to restart their animation. With no CSV under eval/results/, both the Strategy Comparison and Evaluation Results tabs show an empty-state message. |
 
 Streamlit session_state owns chunks/report after upload and index/topics/controller after generation. Each successful answer stores feedback and a deep copy under snapshots[question_id] before rerendering. This freezes the status and queued follow-up as observed at that time. Replay shows the grading evidence, retrieved excerpts where captured, available actions, recorded policy reason, execution result and temporary status. A queued question is distinct from a graded attempt. The backend records agent→fallback when its validation or model call falls back. A workflow reassessment can also generate an activity. Navigation and replay only read existing results. Refreshing the browser or starting a new session can discard in-memory data. The UI has no longitudinal session archive.
@@ -218,6 +232,6 @@ This revision changes presentation only. No backend module, data shape, session_
 
 ### Research data and validation
 
-Run `python eval/run_eval.py --no-embeddings` to create a labelled stub report under eval/results/. Run `python eval/run_eval.py --llm openai` with a configured key for model measurements. Each comparison uses one selected CSV and only scenario IDs having exactly one rule and one agent row. Each row records scenario, strategy, action, policy_used, reason, action_acceptable, action_preferred, weak_topics_exact, weak_topic_recall, citations_present, citations_on_topic, model_calls and seconds. New reports also include grading_correct, the run-wide deterministic grading check repeated for each row. Older reports omit that measurement. The results tab exposes raw rows. Latency measures one decision; weak-topic identification uses the shared state rule. Stub runs demonstrate the harness.
+The Agent Lab reads two kinds of data. The first is the current session: decision snapshots, plus the three-way replay (`coursepilot/replay.py`), which makes model calls when you press its button. The second is `eval/reports/cost_summary.json`, built from the gitignored runs under eval/results/; the Evaluation runs tab lists those raw CSVs for inspection and download.
 
 Run `python -m pytest -q` for backend regressions and `python -m compileall -q app.py ui coursepilot eval` for compilation. For an offline UI check, choose Try the sample, miss one question, inspect Agent Lab, return to Practice, finish the session and inspect Analytics. With long documents, optional embedding downloads and live generation may increase preparation time.

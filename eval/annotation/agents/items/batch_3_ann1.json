@@ -1,0 +1,1752 @@
+[
+ {
+  "item_id": "i0192",
+  "subject": "history",
+  "topic": "Global worlds in seventeenth-century art and exploration",
+  "question": "Which work is associated with Samuel Champlain’s exploration and mapping of “New France”?",
+  "options": {
+   "A": "Officer and Laughing Girl",
+   "B": "The Procuress",
+   "C": "Carte géographique de la nouvelle France (1612)",
+   "D": "View of Delft"
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0300",
+  "subject": "em",
+  "topic": "Plane-wave propagation and polarization",
+  "question": "Which condition produces circular polarization for a plane-wave electric field?",
+  "options": {
+   "A": "The x- and y-components have equal magnitudes and a phase difference of ±90°",
+   "B": "Only the x-component is nonzero",
+   "C": "The x- and y-components have unequal magnitudes and zero phase difference",
+   "D": "The electric field oscillates in the direction of propagation"
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0164",
+  "subject": "signals",
+  "topic": "Systems, interconnections, and system properties",
+  "question": "Which discrete-time system is causal?",
+  "options": {
+   "A": "y[n] = (1/3){x[n−1] + x[n] + x[n+1]}",
+   "B": "y[n] = x[n+2]",
+   "C": "y[n] = x[n] + x[n+1]",
+   "D": "y[n] = (1/3){x[n−2] + x[n−1] + x[n]}"
+  },
+  "correct": "D",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0372",
+  "subject": "chem",
+  "topic": "Nuclear atom and atomic structure",
+  "question": "What name was given to the negatively charged particle discovered in cathode-ray tube experiments?",
+  "options": {
+   "A": "Neutron",
+   "B": "Proton",
+   "C": "Electron",
+   "D": "Nucleus"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0356",
+  "subject": "em",
+  "topic": "Conductors, dielectrics, and capacitance",
+  "question": "For a perfect dielectric with conductivity σ = 0, what is the current density J when an electric field is applied?",
+  "options": {
+   "A": "J = 0 regardless of the electric field",
+   "B": "J becomes infinite",
+   "C": "J is always equal to the electric field E",
+   "D": "J depends only on the charge density, not on the electric field"
+  },
+  "correct": "A",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0089",
+  "subject": "microelectronics",
+  "topic": "Dynamic MOS logic circuits",
+  "question": "In a dynamic MOS logic circuit, where are signal voltages primarily stored during operation?",
+  "options": {
+   "A": "On parasitic capacitances at selected circuit nodes",
+   "B": "In a permanent charge-trap memory cell",
+   "C": "In a dedicated inductive storage element",
+   "D": "In the threshold-voltage shifts of the transistors"
+  },
+  "correct": "A",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0059",
+  "subject": "stats",
+  "topic": "Expectation and discrete distributions",
+  "question": "If X follows a geometric distribution with success probability p and counts the number of failures before the first success, what is E[X]?",
+  "options": {
+   "A": "(1-p)/p",
+   "B": "p/(1-p)",
+   "C": "p",
+   "D": "1-p"
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0028",
+  "subject": "psych",
+  "topic": "Localization of brain function",
+  "question": "According to the lecture, how are the brain’s two hemispheres connected?",
+  "options": {
+   "A": "By the pyramidal tracts",
+   "B": "By phrenological organs",
+   "C": "By orbital frontal cortex",
+   "D": "By commissures"
+  },
+  "correct": "D",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0199",
+  "subject": "econ",
+  "topic": "Demand Curves and Elasticity",
+  "question": "What is the difference between a movement along a demand curve and a shift of the demand curve?",
+  "options": {
+   "A": "A movement along the curve results from a change in preferences, while a shift results from a change in income.",
+   "B": "A movement along the curve results from a change in income, while a shift results from a change in the good’s price holding income constant.",
+   "C": "Both a movement along the curve and a shift result only from changes in the good’s price.",
+   "D": "A movement along the curve results from a change in the good’s price, while a shift results from a change in income holding prices constant."
+  },
+  "correct": "D",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0267",
+  "subject": "power",
+  "topic": "Magnetic circuits and inductors",
+  "question": "For a coil operating under linear magnetic conditions, what does its inductance depend on?",
+  "options": {
+   "A": "The instantaneous current only",
+   "B": "The rate of change of current only",
+   "C": "The induced voltage only",
+   "D": "The magnetic circuit only"
+  },
+  "correct": "D",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0027",
+  "subject": "psych",
+  "topic": "Localization of brain function",
+  "question": "According to the lecture, how are the brain’s two hemispheres connected?",
+  "options": {
+   "A": "By the pyramidal tracts",
+   "B": "By phrenological organs",
+   "C": "By orbital frontal cortex",
+   "D": "By commissures"
+  },
+  "correct": "D",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0379",
+  "subject": "psych",
+  "topic": "Classical conditioning",
+  "question": "In Pavlovian classical conditioning, what does a bell come to signal after it has been paired with food?",
+  "options": {
+   "A": "That the bell itself provides nourishment",
+   "B": "That the dog should stop salivating",
+   "C": "That food is likely nearby",
+   "D": "That digestion has already finished"
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0177",
+  "subject": "power",
+  "topic": "Power electronics applications",
+  "question": "In a Tesla Model S electric vehicle, what is a primary function of the power electronics system during propulsion?",
+  "options": {
+   "A": "Convert the motor’s AC output directly into grid-frequency AC for the garage",
+   "B": "Maintain the battery voltage at a fixed level while the motor operates at one speed",
+   "C": "Convert the DC battery voltage into variable-voltage, variable-frequency AC for the motor",
+   "D": "Convert the vehicle’s mechanical braking energy into gasoline for the engine"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0214",
+  "subject": "microelectronics",
+  "topic": "Discrete MOS amplifiers",
+  "question": "Which set of characteristics best describes a MOS source-follower (common-drain) amplifier?",
+  "options": {
+   "A": "Approximately unity voltage gain, low input resistance, and high output resistance",
+   "B": "Approximately unity voltage gain, high input resistance, and low output resistance",
+   "C": "High voltage gain, low input resistance, and high output resistance",
+   "D": "Approximately zero voltage gain, high input resistance, and high output resistance"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0341",
+  "subject": "signals",
+  "topic": "Signal energy, power, and properties",
+  "question": "Which condition defines a power signal?",
+  "options": {
+   "A": "Its total energy is finite, so E∞ < ∞.",
+   "B": "Its total energy and average power are both zero.",
+   "C": "Its average power satisfies 0 < P∞ < ∞.",
+   "D": "Its average power is infinite, so P∞ = ∞."
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0355",
+  "subject": "em",
+  "topic": "Conductors, dielectrics, and capacitance",
+  "question": "For a perfect dielectric with conductivity σ = 0, what is the current density J when an electric field is applied?",
+  "options": {
+   "A": "J = 0 regardless of the electric field",
+   "B": "J becomes infinite",
+   "C": "J is always equal to the electric field E",
+   "D": "J depends only on the charge density, not on the electric field"
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0258",
+  "subject": "psych",
+  "topic": "Language lateralization and split-brain research",
+  "question": "What is a typical finding in patients who have undergone a callosotomy (split-brain surgery)?",
+  "options": {
+   "A": "Both hemispheres always become completely unaware of all sensory information",
+   "B": "Information presented to the left visual field may be unavailable for verbal report",
+   "C": "Speech production is usually controlled only by the right hemisphere",
+   "D": "The corpus callosum increases communication between the hemispheres"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0060",
+  "subject": "stats",
+  "topic": "Expectation and discrete distributions",
+  "question": "If X follows a geometric distribution with success probability p and counts the number of failures before the first success, what is E[X]?",
+  "options": {
+   "A": "(1-p)/p",
+   "B": "p/(1-p)",
+   "C": "p",
+   "D": "1-p"
+  },
+  "correct": "A",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0248",
+  "subject": "ling",
+  "topic": "Word Classes, Morphological Typology, and Universals",
+  "question": "According to the lecture, how can a noun be identified in a sentence?",
+  "options": {
+   "A": "It is a word that must contain more than one morpheme.",
+   "B": "It is a word that must always describe an action.",
+   "C": "It is a word that can grammatically complete “We are talking about the ___.”",
+   "D": "It is a word that can only appear at the beginning of a sentence."
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0134",
+  "subject": "psych",
+  "topic": "Neural organization of vision",
+  "question": "What does orientation selectivity in neurons of primary visual cortex (V1) mean?",
+  "options": {
+   "A": "V1 neurons respond only to sounds from particular directions",
+   "B": "V1 neurons control the orientation of the eyes",
+   "C": "V1 neurons change their firing rate depending on the orientation of a visual stimulus",
+   "D": "V1 neurons respond equally to every visual stimulus regardless of orientation"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0206",
+  "subject": "digital",
+  "topic": "Processor Organization and Registers",
+  "question": "Which register holds the current instruction fetched from memory?",
+  "options": {
+   "A": "Program Counter (PC)",
+   "B": "Accumulator (AC)",
+   "C": "Instruction Register (IR)",
+   "D": "Memory Data Register (MDR)"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0231",
+  "subject": "geo",
+  "topic": "Metamorphic processes and Earth’s heat",
+  "question": "What is the most important source of heat produced by Earth?",
+  "options": {
+   "A": "Leftover heat from accretion of hot gases and dust",
+   "B": "Heat released by radioactive elements, mostly potassium, uranium, and thorium",
+   "C": "Heat released by gravitational density sorting during core formation",
+   "D": "Latent heat from crystallization of the inner core"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0283",
+  "subject": "digital",
+  "topic": "SystemVerilog ALU Implementation",
+  "question": "When implementing an ALU with an always_comb block containing a case statement, what is required to avoid inferring latches?",
+  "options": {
+   "A": "Assign every output within each case",
+   "B": "Use a sensitivity list containing every input",
+   "C": "Assign outputs only in the default case",
+   "D": "Declare all outputs as signed"
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0275",
+  "subject": "history",
+  "topic": "Global worlds in seventeenth-century art and exploration",
+  "question": "Who painted *View of Delft* (ca. 1659–60)?",
+  "options": {
+   "A": "Rembrandt van Rijn",
+   "B": "Samuel Champlain",
+   "C": "Timothy Brook",
+   "D": "Jan Vermeer"
+  },
+  "correct": "D",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0367",
+  "subject": "chem",
+  "topic": "Schrödinger equation and quantum states",
+  "question": "What does the wavefunction (Ψ) describe in the Schrödinger equation?",
+  "options": {
+   "A": "The temperature of the system",
+   "B": "The binding energy only",
+   "C": "The particle’s behavior or state",
+   "D": "The particle’s mass"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0374",
+  "subject": "chem",
+  "topic": "Nuclear atom and atomic structure",
+  "question": "What name was given to the negatively charged particle discovered in cathode-ray tube experiments?",
+  "options": {
+   "A": "Neutron",
+   "B": "Proton",
+   "C": "Electron",
+   "D": "Nucleus"
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0387",
+  "subject": "stats",
+  "topic": "Counting principles",
+  "question": "A DNA sequence has 3 positions, and each position can contain one of 4 nucleotides: A, C, G, or T. How many different DNA sequences of length 3 are possible?",
+  "options": {
+   "A": "12",
+   "B": "24",
+   "C": "81",
+   "D": "64"
+  },
+  "correct": "D",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0159",
+  "subject": "signals",
+  "topic": "Systems, interconnections, and system properties",
+  "question": "Which statement correctly characterizes an invertible system?",
+  "options": {
+   "A": "The output depends only on present and past inputs.",
+   "B": "Every bounded input produces a bounded output.",
+   "C": "The system satisfies superposition and scaling.",
+   "D": "Distinct inputs lead to distinct outputs."
+  },
+  "correct": "D",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0208",
+  "subject": "digital",
+  "topic": "Processor Organization and Registers",
+  "question": "Which register holds the current instruction fetched from memory?",
+  "options": {
+   "A": "Program Counter (PC)",
+   "B": "Accumulator (AC)",
+   "C": "Instruction Register (IR)",
+   "D": "Memory Data Register (MDR)"
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0006",
+  "subject": "history",
+  "topic": "Mongol expansion and Eurasian connections",
+  "question": "In which century did the major Mongol expansion described in the lecture take place?",
+  "options": {
+   "A": "The 15th century",
+   "B": "The 12th century",
+   "C": "The 10th century",
+   "D": "The 13th century"
+  },
+  "correct": "D",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0129",
+  "subject": "stats",
+  "topic": "Continuous random variables",
+  "question": "For a continuous random variable with probability density function f(x), how is the probability P(c ≤ X ≤ d) determined?",
+  "options": {
+   "A": "By evaluating the area under f(x) from c to d",
+   "B": "By evaluating f(c) + f(d)",
+   "C": "By counting the number of possible values between c and d",
+   "D": "By evaluating the maximum value of f(x) on [c,d]"
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0310",
+  "subject": "econ",
+  "topic": "Returns to Scale",
+  "question": "What characterizes increasing returns to scale?",
+  "options": {
+   "A": "Increasing all inputs proportionally causes output to increase more than proportionally.",
+   "B": "Increasing all inputs proportionally causes output to increase by the same proportion.",
+   "C": "Increasing all inputs proportionally causes output to increase less than proportionally.",
+   "D": "Increasing one input while holding all other inputs fixed causes output to increase."
+  },
+  "correct": "A",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0021",
+  "subject": "microelectronics",
+  "topic": "MOS amplifier configurations",
+  "question": "In a common-gate (CG) MOS amplifier, where is the signal input applied?",
+  "options": {
+   "A": "Between the source and gate",
+   "B": "Between the gate and source",
+   "C": "Between the gate and drain",
+   "D": "Between the drain and source"
+  },
+  "correct": "A",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0223",
+  "subject": "power",
+  "topic": "Advanced DC-DC converter topologies and control",
+  "question": "In PWM regulation of a DC-DC converter, under what condition does the power-switch transistor turn ON?",
+  "options": {
+   "A": "When the output voltage equals the reference voltage",
+   "B": "When the ramp voltage exceeds the control voltage",
+   "C": "When the control voltage exceeds the ramp voltage",
+   "D": "When the duty ratio reaches 50%"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0207",
+  "subject": "digital",
+  "topic": "Processor Organization and Registers",
+  "question": "Which register holds the current instruction fetched from memory?",
+  "options": {
+   "A": "Program Counter (PC)",
+   "B": "Accumulator (AC)",
+   "C": "Instruction Register (IR)",
+   "D": "Memory Data Register (MDR)"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0224",
+  "subject": "power",
+  "topic": "Advanced DC-DC converter topologies and control",
+  "question": "In PWM regulation of a DC-DC converter, under what condition does the power-switch transistor turn ON?",
+  "options": {
+   "A": "When the output voltage equals the reference voltage",
+   "B": "When the ramp voltage exceeds the control voltage",
+   "C": "When the control voltage exceeds the ramp voltage",
+   "D": "When the duty ratio reaches 50%"
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0033",
+  "subject": "music",
+  "topic": "Musical elements and texture",
+  "question": "Which musical element concerns the large-scale organization of repeated, varied, or contrasting units?",
+  "options": {
+   "A": "Dynamics",
+   "B": "Timbre",
+   "C": "Form",
+   "D": "Rhythm"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0007",
+  "subject": "history",
+  "topic": "Mongol expansion and Eurasian connections",
+  "question": "In which century did the major Mongol expansion described in the lecture take place?",
+  "options": {
+   "A": "The 15th century",
+   "B": "The 12th century",
+   "C": "The 10th century",
+   "D": "The 13th century"
+  },
+  "correct": "D",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0045",
+  "subject": "stats",
+  "topic": "Independence and Bayes theorem",
+  "question": "Which condition is equivalent to events A and B being independent?",
+  "options": {
+   "A": "P(A ∩ B) = P(A)P(B)",
+   "B": "P(A | B) = P(B | A)",
+   "C": "P(A ∪ B) = P(A)P(B)",
+   "D": "P(A ∩ B) = P(A) + P(B)"
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0019",
+  "subject": "microelectronics",
+  "topic": "MOS amplifier configurations",
+  "question": "In a common-gate (CG) MOS amplifier, where is the signal input applied?",
+  "options": {
+   "A": "Between the source and gate",
+   "B": "Between the gate and source",
+   "C": "Between the gate and drain",
+   "D": "Between the drain and source"
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0276",
+  "subject": "history",
+  "topic": "Global worlds in seventeenth-century art and exploration",
+  "question": "Who painted *View of Delft* (ca. 1659–60)?",
+  "options": {
+   "A": "Rembrandt van Rijn",
+   "B": "Samuel Champlain",
+   "C": "Timothy Brook",
+   "D": "Jan Vermeer"
+  },
+  "correct": "D",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0357",
+  "subject": "em",
+  "topic": "Conductors, dielectrics, and capacitance",
+  "question": "For a perfect dielectric with conductivity σ = 0, what is the current density J when an electric field is applied?",
+  "options": {
+   "A": "J = 0 regardless of the electric field",
+   "B": "J becomes infinite",
+   "C": "J is always equal to the electric field E",
+   "D": "J depends only on the charge density, not on the electric field"
+  },
+  "correct": "A",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0026",
+  "subject": "psych",
+  "topic": "Localization of brain function",
+  "question": "According to the lecture, how are the brain’s two hemispheres connected?",
+  "options": {
+   "A": "By the pyramidal tracts",
+   "B": "By phrenological organs",
+   "C": "By orbital frontal cortex",
+   "D": "By commissures"
+  },
+  "correct": "D",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0311",
+  "subject": "econ",
+  "topic": "Returns to Scale",
+  "question": "What characterizes increasing returns to scale?",
+  "options": {
+   "A": "Increasing all inputs proportionally causes output to increase more than proportionally.",
+   "B": "Increasing all inputs proportionally causes output to increase by the same proportion.",
+   "C": "Increasing all inputs proportionally causes output to increase less than proportionally.",
+   "D": "Increasing one input while holding all other inputs fixed causes output to increase."
+  },
+  "correct": "A",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0213",
+  "subject": "microelectronics",
+  "topic": "Discrete MOS amplifiers",
+  "question": "Which set of characteristics best describes a MOS source-follower (common-drain) amplifier?",
+  "options": {
+   "A": "Approximately unity voltage gain, low input resistance, and high output resistance",
+   "B": "Approximately unity voltage gain, high input resistance, and low output resistance",
+   "C": "High voltage gain, low input resistance, and high output resistance",
+   "D": "Approximately zero voltage gain, high input resistance, and high output resistance"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0013",
+  "subject": "econ",
+  "topic": "Budget Constraints and Consumer Choice",
+  "question": "What does a consumer’s budget constraint represent?",
+  "options": {
+   "A": "The combination of goods that provides the consumer with maximum utility regardless of income",
+   "B": "The combinations of goods the consumer can afford given income and prices",
+   "C": "The amount of one good the consumer must consume to obtain any utility",
+   "D": "The rate at which the consumer’s preferences change between two goods"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0347",
+  "subject": "history",
+  "topic": "Iberian expansion in the Americas",
+  "question": "Which city is identified in the lecture material as the site of a major capture during Iberian expansion in the Americas?",
+  "options": {
+   "A": "Havana",
+   "B": "Tenochtitlan",
+   "C": "Cartagena",
+   "D": "Cuzco"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0136",
+  "subject": "psych",
+  "topic": "Neural organization of vision",
+  "question": "What does orientation selectivity in neurons of primary visual cortex (V1) mean?",
+  "options": {
+   "A": "V1 neurons respond only to sounds from particular directions",
+   "B": "V1 neurons control the orientation of the eyes",
+   "C": "V1 neurons change their firing rate depending on the orientation of a visual stimulus",
+   "D": "V1 neurons respond equally to every visual stimulus regardless of orientation"
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0034",
+  "subject": "music",
+  "topic": "Musical elements and texture",
+  "question": "Which musical element concerns the large-scale organization of repeated, varied, or contrasting units?",
+  "options": {
+   "A": "Dynamics",
+   "B": "Timbre",
+   "C": "Form",
+   "D": "Rhythm"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0301",
+  "subject": "em",
+  "topic": "Plane-wave propagation and polarization",
+  "question": "Which condition produces circular polarization for a plane-wave electric field?",
+  "options": {
+   "A": "The x- and y-components have equal magnitudes and a phase difference of ±90°",
+   "B": "Only the x-component is nonzero",
+   "C": "The x- and y-components have unequal magnitudes and zero phase difference",
+   "D": "The electric field oscillates in the direction of propagation"
+  },
+  "correct": "A",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0185",
+  "subject": "digital",
+  "topic": "Instruction Classes and Fetch-Execute Cycles",
+  "question": "Which instruction class requires fetching two bytes and then accessing memory to read data, taking a total of 6 clock cycles?",
+  "options": {
+   "A": "Class 1: instructions with no argument",
+   "B": "Class 4: instructions with an address argument and memory write",
+   "C": "Class 2: instructions with a value argument",
+   "D": "Class 3: instructions with an address argument and memory read"
+  },
+  "correct": "D",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0005",
+  "subject": "history",
+  "topic": "Mongol expansion and Eurasian connections",
+  "question": "In which century did the major Mongol expansion described in the lecture take place?",
+  "options": {
+   "A": "The 15th century",
+   "B": "The 12th century",
+   "C": "The 10th century",
+   "D": "The 13th century"
+  },
+  "correct": "D",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0165",
+  "subject": "signals",
+  "topic": "Systems, interconnections, and system properties",
+  "question": "Which discrete-time system is causal?",
+  "options": {
+   "A": "y[n] = (1/3){x[n−1] + x[n] + x[n+1]}",
+   "B": "y[n] = x[n+2]",
+   "C": "y[n] = x[n] + x[n+1]",
+   "D": "y[n] = (1/3){x[n−2] + x[n−1] + x[n]}"
+  },
+  "correct": "D",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0101",
+  "subject": "stats",
+  "topic": "Probability spaces and events",
+  "question": "For one toss of a fair coin, what is the sample space?",
+  "options": {
+   "A": "{Heads only}",
+   "B": "{H, T, HT}",
+   "C": "{H, T}",
+   "D": "{1, 2}"
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0152",
+  "subject": "music",
+  "topic": "Medieval polyphony and rhythmic organization",
+  "question": "What is isorhythm?",
+  "options": {
+   "A": "Using different languages in the voices of a motet",
+   "B": "Setting a single melody without any rhythmic repetition",
+   "C": "Combining chant and organum in alternating sections",
+   "D": "Creating cycles of sound through repetitive rhythms without a repeating melody"
+  },
+  "correct": "D",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0096",
+  "subject": "econ",
+  "topic": "Production Functions and Isoquants",
+  "question": "In the short run, which statement about a firm's inputs is correct?",
+  "options": {
+   "A": "Output cannot change when inputs change.",
+   "B": "All inputs are fixed.",
+   "C": "All inputs are variable.",
+   "D": "At least one input is fixed."
+  },
+  "correct": "D",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0187",
+  "subject": "digital",
+  "topic": "Instruction Classes and Fetch-Execute Cycles",
+  "question": "Which instruction class requires fetching two bytes and then accessing memory to read data, taking a total of 6 clock cycles?",
+  "options": {
+   "A": "Class 1: instructions with no argument",
+   "B": "Class 4: instructions with an address argument and memory write",
+   "C": "Class 2: instructions with a value argument",
+   "D": "Class 3: instructions with an address argument and memory read"
+  },
+  "correct": "D",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0284",
+  "subject": "digital",
+  "topic": "SystemVerilog ALU Implementation",
+  "question": "When implementing an ALU with an always_comb block containing a case statement, what is required to avoid inferring latches?",
+  "options": {
+   "A": "Assign every output within each case",
+   "B": "Use a sensitivity list containing every input",
+   "C": "Assign outputs only in the default case",
+   "D": "Declare all outputs as signed"
+  },
+  "correct": "A",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0094",
+  "subject": "econ",
+  "topic": "Production Functions and Isoquants",
+  "question": "In the short run, which statement about a firm's inputs is correct?",
+  "options": {
+   "A": "Output cannot change when inputs change.",
+   "B": "All inputs are fixed.",
+   "C": "All inputs are variable.",
+   "D": "At least one input is fixed."
+  },
+  "correct": "D",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0042",
+  "subject": "stats",
+  "topic": "Variance and standard deviation",
+  "question": "Which statement correctly describes the relationship between variance and standard deviation for a random variable X?",
+  "options": {
+   "A": "Standard deviation is the square of the variance.",
+   "B": "Variance and standard deviation are always equal.",
+   "C": "Variance is the square root of the standard deviation.",
+   "D": "Standard deviation is the square root of the variance."
+  },
+  "correct": "D",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0191",
+  "subject": "history",
+  "topic": "Global worlds in seventeenth-century art and exploration",
+  "question": "Which work is associated with Samuel Champlain’s exploration and mapping of “New France”?",
+  "options": {
+   "A": "Officer and Laughing Girl",
+   "B": "The Procuress",
+   "C": "Carte géographique de la nouvelle France (1612)",
+   "D": "View of Delft"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0166",
+  "subject": "signals",
+  "topic": "Systems, interconnections, and system properties",
+  "question": "Which discrete-time system is causal?",
+  "options": {
+   "A": "y[n] = (1/3){x[n−1] + x[n] + x[n+1]}",
+   "B": "y[n] = x[n+2]",
+   "C": "y[n] = x[n] + x[n+1]",
+   "D": "y[n] = (1/3){x[n−2] + x[n−1] + x[n]}"
+  },
+  "correct": "D",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0061",
+  "subject": "stats",
+  "topic": "Expectation and discrete distributions",
+  "question": "If X follows a geometric distribution with success probability p and counts the number of failures before the first success, what is E[X]?",
+  "options": {
+   "A": "(1-p)/p",
+   "B": "p/(1-p)",
+   "C": "p",
+   "D": "1-p"
+  },
+  "correct": "A",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0046",
+  "subject": "stats",
+  "topic": "Independence and Bayes theorem",
+  "question": "Which condition is equivalent to events A and B being independent?",
+  "options": {
+   "A": "P(A ∩ B) = P(A)P(B)",
+   "B": "P(A | B) = P(B | A)",
+   "C": "P(A ∪ B) = P(A)P(B)",
+   "D": "P(A ∩ B) = P(A) + P(B)"
+  },
+  "correct": "A",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0259",
+  "subject": "psych",
+  "topic": "Language lateralization and split-brain research",
+  "question": "What is a typical finding in patients who have undergone a callosotomy (split-brain surgery)?",
+  "options": {
+   "A": "Both hemispheres always become completely unaware of all sensory information",
+   "B": "Information presented to the left visual field may be unavailable for verbal report",
+   "C": "Speech production is usually controlled only by the right hemisphere",
+   "D": "The corpus callosum increases communication between the hemispheres"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0116",
+  "subject": "music",
+  "topic": "Classical forms and symphonic structure",
+  "question": "Which sequence correctly describes the typical movement scheme of a Classical symphony?",
+  "options": {
+   "A": "First movement: sonata-allegro; second movement: slow; third movement: minuet or scherzo with trio; fourth movement: rondo or sonata-rondo",
+   "B": "First movement: variation form; second movement: sonata-allegro; third movement: rondo; fourth movement: minuet or scherzo",
+   "C": "First movement: slow; second movement: rondo; third movement: sonata-allegro; fourth movement: variation form",
+   "D": "First movement: minuet or scherzo; second movement: sonata-allegro; third movement: slow; fourth movement: binary form"
+  },
+  "correct": "A",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0386",
+  "subject": "stats",
+  "topic": "Counting principles",
+  "question": "A DNA sequence has 3 positions, and each position can contain one of 4 nucleotides: A, C, G, or T. How many different DNA sequences of length 3 are possible?",
+  "options": {
+   "A": "12",
+   "B": "24",
+   "C": "81",
+   "D": "64"
+  },
+  "correct": "D",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0171",
+  "subject": "history",
+  "topic": "Japan, China, and political-cultural exchange",
+  "question": "What was a notable feature of Matteo Ricci’s world map produced for a Chinese audience in the early 1600s?",
+  "options": {
+   "A": "It depicted only Japan",
+   "B": "It was created during the Tokugawa unification of Japan",
+   "C": "It contained an engraving of Confucius",
+   "D": "It used Chinese labels"
+  },
+  "correct": "D",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0186",
+  "subject": "digital",
+  "topic": "Instruction Classes and Fetch-Execute Cycles",
+  "question": "Which instruction class requires fetching two bytes and then accessing memory to read data, taking a total of 6 clock cycles?",
+  "options": {
+   "A": "Class 1: instructions with no argument",
+   "B": "Class 4: instructions with an address argument and memory write",
+   "C": "Class 2: instructions with a value argument",
+   "D": "Class 3: instructions with an address argument and memory read"
+  },
+  "correct": "D",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0035",
+  "subject": "music",
+  "topic": "Musical elements and texture",
+  "question": "Which musical element concerns the large-scale organization of repeated, varied, or contrasting units?",
+  "options": {
+   "A": "Dynamics",
+   "B": "Timbre",
+   "C": "Form",
+   "D": "Rhythm"
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0260",
+  "subject": "psych",
+  "topic": "Language lateralization and split-brain research",
+  "question": "What is a typical finding in patients who have undergone a callosotomy (split-brain surgery)?",
+  "options": {
+   "A": "Both hemispheres always become completely unaware of all sensory information",
+   "B": "Information presented to the left visual field may be unavailable for verbal report",
+   "C": "Speech production is usually controlled only by the right hemisphere",
+   "D": "The corpus callosum increases communication between the hemispheres"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0266",
+  "subject": "power",
+  "topic": "Magnetic circuits and inductors",
+  "question": "For a coil operating under linear magnetic conditions, what does its inductance depend on?",
+  "options": {
+   "A": "The instantaneous current only",
+   "B": "The rate of change of current only",
+   "C": "The induced voltage only",
+   "D": "The magnetic circuit only"
+  },
+  "correct": "D",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0215",
+  "subject": "microelectronics",
+  "topic": "Discrete MOS amplifiers",
+  "question": "Which set of characteristics best describes a MOS source-follower (common-drain) amplifier?",
+  "options": {
+   "A": "Approximately unity voltage gain, low input resistance, and high output resistance",
+   "B": "Approximately unity voltage gain, high input resistance, and low output resistance",
+   "C": "High voltage gain, low input resistance, and high output resistance",
+   "D": "Approximately zero voltage gain, high input resistance, and high output resistance"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0318",
+  "subject": "stats",
+  "topic": "Expectation and discrete distributions",
+  "question": "A discrete random variable X takes values x₁, x₂, ... with probabilities p(x₁), p(x₂), .... Which formula gives its expected value?",
+  "options": {
+   "A": "E[X] = the most probable value of X",
+   "B": "E[X] = ∑ p(xᵢ) / xᵢ",
+   "C": "E[X] = ∑ xᵢp(xᵢ)",
+   "D": "E[X] = ∑ xᵢ + p(xᵢ)"
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0395",
+  "subject": "history",
+  "topic": "Japan, China, and political-cultural exchange",
+  "question": "Under which political regime was Japan unified, according to the lecture?",
+  "options": {
+   "A": "The Jesuit mission",
+   "B": "The Tokugawa Shogunate",
+   "C": "The Tang Dynasty",
+   "D": "The Ming Dynasty"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0302",
+  "subject": "em",
+  "topic": "Plane-wave propagation and polarization",
+  "question": "Which condition produces circular polarization for a plane-wave electric field?",
+  "options": {
+   "A": "The x- and y-components have equal magnitudes and a phase difference of ±90°",
+   "B": "Only the x-component is nonzero",
+   "C": "The x- and y-components have unequal magnitudes and zero phase difference",
+   "D": "The electric field oscillates in the direction of propagation"
+  },
+  "correct": "A",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0178",
+  "subject": "power",
+  "topic": "Power electronics applications",
+  "question": "In a Tesla Model S electric vehicle, what is a primary function of the power electronics system during propulsion?",
+  "options": {
+   "A": "Convert the motor’s AC output directly into grid-frequency AC for the garage",
+   "B": "Maintain the battery voltage at a fixed level while the motor operates at one speed",
+   "C": "Convert the DC battery voltage into variable-voltage, variable-frequency AC for the motor",
+   "D": "Convert the vehicle’s mechanical braking energy into gasoline for the engine"
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0233",
+  "subject": "geo",
+  "topic": "Metamorphic processes and Earth’s heat",
+  "question": "What is the most important source of heat produced by Earth?",
+  "options": {
+   "A": "Leftover heat from accretion of hot gases and dust",
+   "B": "Heat released by radioactive elements, mostly potassium, uranium, and thorium",
+   "C": "Heat released by gravitational density sorting during core formation",
+   "D": "Latent heat from crystallization of the inner core"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0145",
+  "subject": "ling",
+  "topic": "Syntactic Constituency and Structure",
+  "question": "Which phrase can be moved to the beginning of the sentence as a unit in the lecture examples?",
+  "options": {
+   "A": "looked up in “Mary looked up the reference”",
+   "B": "the reference in “Mary looked up the reference”",
+   "C": "up the stairs in “John walked up the stairs”",
+   "D": "up the reference in “Mary looked up the reference”"
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0082",
+  "subject": "chem",
+  "topic": "Schrödinger equation and quantum states",
+  "question": "What key feature does the Schrödinger equation predict for the binding energies of an electron in a hydrogen atom?",
+  "options": {
+   "A": "They can have only specific, quantized values",
+   "B": "They depend only on the electron’s speed",
+   "C": "They vary continuously with no restrictions",
+   "D": "They are always equal to zero"
+  },
+  "correct": "A",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0232",
+  "subject": "geo",
+  "topic": "Metamorphic processes and Earth’s heat",
+  "question": "What is the most important source of heat produced by Earth?",
+  "options": {
+   "A": "Leftover heat from accretion of hot gases and dust",
+   "B": "Heat released by radioactive elements, mostly potassium, uranium, and thorium",
+   "C": "Heat released by gravitational density sorting during core formation",
+   "D": "Latent heat from crystallization of the inner core"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0373",
+  "subject": "chem",
+  "topic": "Nuclear atom and atomic structure",
+  "question": "What name was given to the negatively charged particle discovered in cathode-ray tube experiments?",
+  "options": {
+   "A": "Neutron",
+   "B": "Proton",
+   "C": "Electron",
+   "D": "Nucleus"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0333",
+  "subject": "digital",
+  "topic": "Instruction Fetch and Interrupts",
+  "question": "What is the primary role of the program counter (PC) during instruction fetch?",
+  "options": {
+   "A": "It stores the data produced by the current instruction",
+   "B": "It performs arithmetic operations on instruction operands",
+   "C": "It holds the address of the next instruction to be fetched",
+   "D": "It identifies the type of interrupt requested by a device"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0326",
+  "subject": "microelectronics",
+  "topic": "Dynamic MOS logic circuits",
+  "question": "Which statement best describes the fundamental operating principle of dynamic MOS logic circuits?",
+  "options": {
+   "A": "They use only resistors to store logic values and therefore do not require charge refresh.",
+   "B": "They generate logic values exclusively through static current paths and do not depend on node capacitance.",
+   "C": "They rely on stored signal voltages on parasitic capacitances and require a clock with a specified minimum frequency to refresh the charge.",
+   "D": "They operate without clocks by continuously maintaining output levels with a complementary pull-up network."
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0265",
+  "subject": "power",
+  "topic": "Magnetic circuits and inductors",
+  "question": "For a coil operating under linear magnetic conditions, what does its inductance depend on?",
+  "options": {
+   "A": "The instantaneous current only",
+   "B": "The rate of change of current only",
+   "C": "The induced voltage only",
+   "D": "The magnetic circuit only"
+  },
+  "correct": "D",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0396",
+  "subject": "history",
+  "topic": "Japan, China, and political-cultural exchange",
+  "question": "Under which political regime was Japan unified, according to the lecture?",
+  "options": {
+   "A": "The Jesuit mission",
+   "B": "The Tokugawa Shogunate",
+   "C": "The Tang Dynasty",
+   "D": "The Ming Dynasty"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0143",
+  "subject": "ling",
+  "topic": "Syntactic Constituency and Structure",
+  "question": "Which phrase can be moved to the beginning of the sentence as a unit in the lecture examples?",
+  "options": {
+   "A": "looked up in “Mary looked up the reference”",
+   "B": "the reference in “Mary looked up the reference”",
+   "C": "up the stairs in “John walked up the stairs”",
+   "D": "up the reference in “Mary looked up the reference”"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0346",
+  "subject": "history",
+  "topic": "Iberian expansion in the Americas",
+  "question": "Which city is identified in the lecture material as the site of a major capture during Iberian expansion in the Americas?",
+  "options": {
+   "A": "Havana",
+   "B": "Tenochtitlan",
+   "C": "Cartagena",
+   "D": "Cuzco"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0014",
+  "subject": "econ",
+  "topic": "Budget Constraints and Consumer Choice",
+  "question": "What does a consumer’s budget constraint represent?",
+  "options": {
+   "A": "The combination of goods that provides the consumer with maximum utility regardless of income",
+   "B": "The combinations of goods the consumer can afford given income and prices",
+   "C": "The amount of one good the consumer must consume to obtain any utility",
+   "D": "The rate at which the consumer’s preferences change between two goods"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0153",
+  "subject": "music",
+  "topic": "Medieval polyphony and rhythmic organization",
+  "question": "What is isorhythm?",
+  "options": {
+   "A": "Using different languages in the voices of a motet",
+   "B": "Setting a single melody without any rhythmic repetition",
+   "C": "Combining chant and organum in alternating sections",
+   "D": "Creating cycles of sound through repetitive rhythms without a repeating melody"
+  },
+  "correct": "D",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0253",
+  "subject": "psych",
+  "topic": "Operant conditioning and limits of learning",
+  "question": "Which of the following is an example of a secondary reinforcer in operant conditioning?",
+  "options": {
+   "A": "Money",
+   "B": "Relief from pain",
+   "C": "Water when thirsty",
+   "D": "Food"
+  },
+  "correct": "A",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0297",
+  "subject": "history",
+  "topic": "Religious reformations and Christianity in East Asia",
+  "question": "What significant event involving Christians took place in Nagasaki in 1597?",
+  "options": {
+   "A": "The crucifixion of 26 Christian martyrs",
+   "B": "The arrival of the first Jesuits in Japan",
+   "C": "The Shimabara Rebellion",
+   "D": "The publication of Kirishitan Monogatori"
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0076",
+  "subject": "ling",
+  "topic": "Vowel Space and English Vowels",
+  "question": "In the lecture’s English vowel space, which vowel is classified as a high back rounded vowel?",
+  "options": {
+   "A": "[e]",
+   "B": "[æ]",
+   "C": "[u]",
+   "D": "[i]"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0012",
+  "subject": "econ",
+  "topic": "Budget Constraints and Consumer Choice",
+  "question": "What does a consumer’s budget constraint represent?",
+  "options": {
+   "A": "The combination of goods that provides the consumer with maximum utility regardless of income",
+   "B": "The combinations of goods the consumer can afford given income and prices",
+   "C": "The amount of one good the consumer must consume to obtain any utility",
+   "D": "The rate at which the consumer’s preferences change between two goods"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0075",
+  "subject": "ling",
+  "topic": "Vowel Space and English Vowels",
+  "question": "In the lecture’s English vowel space, which vowel is classified as a high back rounded vowel?",
+  "options": {
+   "A": "[e]",
+   "B": "[æ]",
+   "C": "[u]",
+   "D": "[i]"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0274",
+  "subject": "history",
+  "topic": "Global worlds in seventeenth-century art and exploration",
+  "question": "Who painted *View of Delft* (ca. 1659–60)?",
+  "options": {
+   "A": "Rembrandt van Rijn",
+   "B": "Samuel Champlain",
+   "C": "Timothy Brook",
+   "D": "Jan Vermeer"
+  },
+  "correct": "D",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0222",
+  "subject": "power",
+  "topic": "Advanced DC-DC converter topologies and control",
+  "question": "In PWM regulation of a DC-DC converter, under what condition does the power-switch transistor turn ON?",
+  "options": {
+   "A": "When the output voltage equals the reference voltage",
+   "B": "When the ramp voltage exceeds the control voltage",
+   "C": "When the control voltage exceeds the ramp voltage",
+   "D": "When the duty ratio reaches 50%"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0362",
+  "subject": "ling",
+  "topic": "Core Linguistic Domains and Themes",
+  "question": "What does phonology study?",
+  "options": {
+   "A": "How sentences are put together",
+   "B": "Speech sounds",
+   "C": "How words are put together",
+   "D": "How meanings are put together"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0285",
+  "subject": "digital",
+  "topic": "SystemVerilog ALU Implementation",
+  "question": "When implementing an ALU with an always_comb block containing a case statement, what is required to avoid inferring latches?",
+  "options": {
+   "A": "Assign every output within each case",
+   "B": "Use a sensitivity list containing every input",
+   "C": "Assign outputs only in the default case",
+   "D": "Declare all outputs as signed"
+  },
+  "correct": "A",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0309",
+  "subject": "econ",
+  "topic": "Returns to Scale",
+  "question": "What characterizes increasing returns to scale?",
+  "options": {
+   "A": "Increasing all inputs proportionally causes output to increase more than proportionally.",
+   "B": "Increasing all inputs proportionally causes output to increase by the same proportion.",
+   "C": "Increasing all inputs proportionally causes output to increase less than proportionally.",
+   "D": "Increasing one input while holding all other inputs fixed causes output to increase."
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0117",
+  "subject": "music",
+  "topic": "Classical forms and symphonic structure",
+  "question": "Which sequence correctly describes the typical movement scheme of a Classical symphony?",
+  "options": {
+   "A": "First movement: sonata-allegro; second movement: slow; third movement: minuet or scherzo with trio; fourth movement: rondo or sonata-rondo",
+   "B": "First movement: variation form; second movement: sonata-allegro; third movement: rondo; fourth movement: minuet or scherzo",
+   "C": "First movement: slow; second movement: rondo; third movement: sonata-allegro; fourth movement: variation form",
+   "D": "First movement: minuet or scherzo; second movement: sonata-allegro; third movement: slow; fourth movement: binary form"
+  },
+  "correct": "A",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0238",
+  "subject": "stats",
+  "topic": "Permutations and combinations",
+  "question": "Which statement correctly distinguishes a permutation from a combination?",
+  "options": {
+   "A": "A permutation is an ordered list, while a combination is a subset in which order does not matter.",
+   "B": "Both permutations and combinations are ordered lists.",
+   "C": "Both permutations and combinations are subsets in which order does not matter.",
+   "D": "A permutation is a subset, while a combination is an ordered list."
+  },
+  "correct": "A",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0135",
+  "subject": "psych",
+  "topic": "Neural organization of vision",
+  "question": "What does orientation selectivity in neurons of primary visual cortex (V1) mean?",
+  "options": {
+   "A": "V1 neurons respond only to sounds from particular directions",
+   "B": "V1 neurons control the orientation of the eyes",
+   "C": "V1 neurons change their firing rate depending on the orientation of a visual stimulus",
+   "D": "V1 neurons respond equally to every visual stimulus regardless of orientation"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0144",
+  "subject": "ling",
+  "topic": "Syntactic Constituency and Structure",
+  "question": "Which phrase can be moved to the beginning of the sentence as a unit in the lecture examples?",
+  "options": {
+   "A": "looked up in “Mary looked up the reference”",
+   "B": "the reference in “Mary looked up the reference”",
+   "C": "up the stairs in “John walked up the stairs”",
+   "D": "up the reference in “Mary looked up the reference”"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0068",
+  "subject": "microelectronics",
+  "topic": "Latches and flip-flops",
+  "question": "What is the state of a D flip-flop while the clock is low?",
+  "options": {
+   "A": "It continuously follows changes on the D input",
+   "B": "It is in the memory or rest state, so changes on D have no effect",
+   "C": "It is forced to logic 0",
+   "D": "It is forced to logic 1"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0243",
+  "subject": "signals",
+  "topic": "LTI impulse-response criteria",
+  "question": "Which condition on the impulse response guarantees that a discrete-time LTI system is causal?",
+  "options": {
+   "A": "The impulse response is absolutely summable",
+   "B": "h[n] = 0 for n < 0",
+   "C": "h[n] = kδ[n]",
+   "D": "h[n] = 0 for n > 0"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0190",
+  "subject": "history",
+  "topic": "Global worlds in seventeenth-century art and exploration",
+  "question": "Which work is associated with Samuel Champlain’s exploration and mapping of “New France”?",
+  "options": {
+   "A": "Officer and Laughing Girl",
+   "B": "The Procuress",
+   "C": "Carte géographique de la nouvelle France (1612)",
+   "D": "View of Delft"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0327",
+  "subject": "microelectronics",
+  "topic": "Dynamic MOS logic circuits",
+  "question": "Which statement best describes the fundamental operating principle of dynamic MOS logic circuits?",
+  "options": {
+   "A": "They use only resistors to store logic values and therefore do not require charge refresh.",
+   "B": "They generate logic values exclusively through static current paths and do not depend on node capacitance.",
+   "C": "They rely on stored signal voltages on parasitic capacitances and require a clock with a specified minimum frequency to refresh the charge.",
+   "D": "They operate without clocks by continuously maintaining output levels with a complementary pull-up network."
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0176",
+  "subject": "power",
+  "topic": "Power electronics applications",
+  "question": "In a Tesla Model S electric vehicle, what is a primary function of the power electronics system during propulsion?",
+  "options": {
+   "A": "Convert the motor’s AC output directly into grid-frequency AC for the garage",
+   "B": "Maintain the battery voltage at a fixed level while the motor operates at one speed",
+   "C": "Convert the DC battery voltage into variable-voltage, variable-frequency AC for the motor",
+   "D": "Convert the vehicle’s mechanical braking energy into gasoline for the engine"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0020",
+  "subject": "microelectronics",
+  "topic": "MOS amplifier configurations",
+  "question": "In a common-gate (CG) MOS amplifier, where is the signal input applied?",
+  "options": {
+   "A": "Between the source and gate",
+   "B": "Between the gate and source",
+   "C": "Between the gate and drain",
+   "D": "Between the drain and source"
+  },
+  "correct": "A",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0397",
+  "subject": "history",
+  "topic": "Japan, China, and political-cultural exchange",
+  "question": "Under which political regime was Japan unified, according to the lecture?",
+  "options": {
+   "A": "The Jesuit mission",
+   "B": "The Tokugawa Shogunate",
+   "C": "The Tang Dynasty",
+   "D": "The Ming Dynasty"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0388",
+  "subject": "stats",
+  "topic": "Counting principles",
+  "question": "A DNA sequence has 3 positions, and each position can contain one of 4 nucleotides: A, C, G, or T. How many different DNA sequences of length 3 are possible?",
+  "options": {
+   "A": "12",
+   "B": "24",
+   "C": "81",
+   "D": "64"
+  },
+  "correct": "D",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0077",
+  "subject": "ling",
+  "topic": "Vowel Space and English Vowels",
+  "question": "In the lecture’s English vowel space, which vowel is classified as a high back rounded vowel?",
+  "options": {
+   "A": "[e]",
+   "B": "[æ]",
+   "C": "[u]",
+   "D": "[i]"
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0332",
+  "subject": "digital",
+  "topic": "Instruction Fetch and Interrupts",
+  "question": "What is the primary role of the program counter (PC) during instruction fetch?",
+  "options": {
+   "A": "It stores the data produced by the current instruction",
+   "B": "It performs arithmetic operations on instruction operands",
+   "C": "It holds the address of the next instruction to be fetched",
+   "D": "It identifies the type of interrupt requested by a device"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0095",
+  "subject": "econ",
+  "topic": "Production Functions and Isoquants",
+  "question": "In the short run, which statement about a firm's inputs is correct?",
+  "options": {
+   "A": "Output cannot change when inputs change.",
+   "B": "All inputs are fixed.",
+   "C": "All inputs are variable.",
+   "D": "At least one input is fixed."
+  },
+  "correct": "D",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0334",
+  "subject": "digital",
+  "topic": "Instruction Fetch and Interrupts",
+  "question": "What is the primary role of the program counter (PC) during instruction fetch?",
+  "options": {
+   "A": "It stores the data produced by the current instruction",
+   "B": "It performs arithmetic operations on instruction operands",
+   "C": "It holds the address of the next instruction to be fetched",
+   "D": "It identifies the type of interrupt requested by a device"
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0124",
+  "subject": "em",
+  "topic": "Transmission-line fundamentals",
+  "question": "For a fixed source frequency, how does the wavelength of an electromagnetic wave in a semiconductor compare with its wavelength in air, according to the lecture material?",
+  "options": {
+   "A": "It is unchanged because wavelength depends only on frequency",
+   "B": "It is shorter because the wave velocity is lower in the semiconductor",
+   "C": "It becomes zero because the wave cannot propagate in a semiconductor",
+   "D": "It is longer because the semiconductor increases wave velocity"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0108",
+  "subject": "ling",
+  "topic": "Allomorphy, Underlying Forms, and Rule Ordering",
+  "question": "Why does the Lardil form for “story” surface as ngalu rather than ngala?",
+  "options": {
+   "A": "The underlying form of “story” is ngala.",
+   "B": "Final u never changes to a in Lardil.",
+   "C": "The rule deleting final k applies before the rule changing final u to a.",
+   "D": "The rule changing final u to a applies before the rule deleting final k."
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0047",
+  "subject": "stats",
+  "topic": "Independence and Bayes theorem",
+  "question": "Which condition is equivalent to events A and B being independent?",
+  "options": {
+   "A": "P(A ∩ B) = P(A)P(B)",
+   "B": "P(A | B) = P(B | A)",
+   "C": "P(A ∪ B) = P(A)P(B)",
+   "D": "P(A ∩ B) = P(A) + P(B)"
+  },
+  "correct": "A",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0325",
+  "subject": "microelectronics",
+  "topic": "Dynamic MOS logic circuits",
+  "question": "Which statement best describes the fundamental operating principle of dynamic MOS logic circuits?",
+  "options": {
+   "A": "They use only resistors to store logic values and therefore do not require charge refresh.",
+   "B": "They generate logic values exclusively through static current paths and do not depend on node capacitance.",
+   "C": "They rely on stored signal voltages on parasitic capacitances and require a clock with a specified minimum frequency to refresh the charge.",
+   "D": "They operate without clocks by continuously maintaining output levels with a complementary pull-up network."
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0154",
+  "subject": "music",
+  "topic": "Medieval polyphony and rhythmic organization",
+  "question": "What is isorhythm?",
+  "options": {
+   "A": "Using different languages in the voices of a motet",
+   "B": "Setting a single melody without any rhythmic repetition",
+   "C": "Combining chant and organum in alternating sections",
+   "D": "Creating cycles of sound through repetitive rhythms without a repeating melody"
+  },
+  "correct": "D",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0292",
+  "subject": "stats",
+  "topic": "Conditional probability and total probability",
+  "question": "Which formula correctly defines the conditional probability of event A given event B, assuming P(B) ≠ 0?",
+  "options": {
+   "A": "P(A|B) = P(A) / P(B)",
+   "B": "P(A|B) = P(A ∩ B) / P(B)",
+   "C": "P(A|B) = P(A) + P(B)",
+   "D": "P(A|B) = P(A ∩ B) / P(A)"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0054",
+  "subject": "econ",
+  "topic": "Microeconomics and Market Economies",
+  "question": "Which statement best describes microeconomics?",
+  "options": {
+   "A": "The study of how prices are fixed without considering trade-offs",
+   "B": "The study of how governments control national production",
+   "C": "The study of how individuals and firms make choices under scarcity",
+   "D": "The study of how societies eliminate opportunity costs"
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0115",
+  "subject": "music",
+  "topic": "Classical forms and symphonic structure",
+  "question": "Which sequence correctly describes the typical movement scheme of a Classical symphony?",
+  "options": {
+   "A": "First movement: sonata-allegro; second movement: slow; third movement: minuet or scherzo with trio; fourth movement: rondo or sonata-rondo",
+   "B": "First movement: variation form; second movement: sonata-allegro; third movement: rondo; fourth movement: minuet or scherzo",
+   "C": "First movement: slow; second movement: rondo; third movement: sonata-allegro; fourth movement: variation form",
+   "D": "First movement: minuet or scherzo; second movement: sonata-allegro; third movement: slow; fourth movement: binary form"
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0348",
+  "subject": "history",
+  "topic": "Iberian expansion in the Americas",
+  "question": "Which city is identified in the lecture material as the site of a major capture during Iberian expansion in the Americas?",
+  "options": {
+   "A": "Havana",
+   "B": "Tenochtitlan",
+   "C": "Cartagena",
+   "D": "Cuzco"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ }
+]

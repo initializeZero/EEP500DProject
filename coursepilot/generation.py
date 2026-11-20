@@ -56,6 +56,9 @@ def validate_question(raw: dict, allowed_ids: set[str], chunks_by_id: dict[str, 
     ids = [i for i in raw.get("source_chunk_ids", []) if i in allowed_ids]
     clean = {"prompt": raw["prompt"].strip(), "options": [str(o).strip() for o in opts], "correct_option": correct,
              "explanation": str(raw.get("explanation", "")).strip(), "source_chunk_ids": ids}
+    trap = str(raw.get("trap_option", "") or "").strip().upper()[:1]
+    if trap in OPTION_LETTERS and trap != correct:      # the distractor a student with the suspected confusion picks
+        clean["trap_option"] = trap
     if not ids:
         return clean, "no valid source chunk cited"
     src = " ".join(chunks_by_id[i].text for i in ids)
@@ -108,15 +111,22 @@ def shuffle_options(clean: dict, seed: str) -> dict:
     if any(_POSITIONAL.search(o) for o in clean["options"]):
         return clean
     right = clean["options"][OPTION_LETTERS.index(clean["correct_option"])]
+    trap = clean["options"][OPTION_LETTERS.index(clean["trap_option"])] if clean.get("trap_option") else None
     opts = list(clean["options"])
     random.Random(seed).shuffle(opts)
-    return {**clean, "options": opts, "correct_option": OPTION_LETTERS[opts.index(right)]}
+    out = {**clean, "options": opts, "correct_option": OPTION_LETTERS[opts.index(right)]}
+    if trap is not None:
+        out["trap_option"] = OPTION_LETTERS[opts.index(trap)]
+    return out
 
 
 def generate_questions(topic: str, chunk_ids: list[str], index: RetrievalIndex, llm: BaseLLM,
                        purpose: str = "initial", n: int = 1, avoid: list[str] | None = None,
-                       keep_flagged: bool = True, anchor: Question | None = None, guidance: str = "") -> list[Question]:
+                       keep_flagged: bool = True, anchor: Question | None = None, guidance: str = "",
+                       extra_chunk_ids: list[str] | None = None, probes: str = "") -> list[Question]:
     chunks = select_chunks(topic, chunk_ids, index, anchor=anchor, offset=len(avoid or []))
+    have = {c.chunk_id for c in chunks}
+    chunks += [c for c in index.get(extra_chunk_ids or []) if c.chunk_id not in have]   # e.g. the confused concept's slide
     if not chunks:
         return []
     data = llm.json_call(prompts.QUESTION_SYSTEM,
@@ -129,12 +139,16 @@ def generate_questions(topic: str, chunk_ids: list[str], index: RetrievalIndex, 
         if clean is None or (flag and not keep_flagged):
             continue
         qid = f"q_{uuid.uuid4().hex[:8]}"
-        out.append(Question(question_id=qid, topic=topic, purpose=purpose,
-                            flagged=bool(flag), flag_reason=flag, **shuffle_options(clean, qid)))
+        shuffled = shuffle_options(clean, qid)
+        if not probes:
+            shuffled.pop("trap_option", None)
+        out.append(Question(question_id=qid, topic=topic, purpose=purpose, probes=probes if shuffled.get("trap_option") else "",
+                            flagged=bool(flag), flag_reason=flag, **shuffled))
     return out
 
 
-def explain(topic: str, question: Question, index: RetrievalIndex, llm: BaseLLM, k: int = 3) -> dict:
+def explain(topic: str, question: Question, index: RetrievalIndex, llm: BaseLLM, k: int = 3,
+            contrast: str = "", chosen_text: str = "", extra_chunk_ids: list[str] | None = None) -> dict:
     """Grounded explanation. Never invents: returns supported=False when retrieval finds nothing."""
     chunks = index.get(question.source_chunk_ids)
     seen = {c.chunk_id for c in chunks}
@@ -142,11 +156,16 @@ def explain(topic: str, question: Question, index: RetrievalIndex, llm: BaseLLM,
         if c.chunk_id not in seen:
             chunks.append(c)
             seen.add(c.chunk_id)
+    for c in index.get(extra_chunk_ids or []):
+        if c.chunk_id not in seen:
+            chunks.append(c)
+            seen.add(c.chunk_id)
     if not chunks:
         return {"explanation": "The uploaded materials do not contain enough to explain this.", "source_chunk_ids": [],
                 "supported": False}
+    focus = prompts.contrast_explain(chosen_text, contrast) if contrast else ""
     user = (f"Topic: {topic}\nQuestion: {question.prompt}\nCorrect answer: "
-            f"{question.options[OPTION_LETTERS.index(question.correct_option)]}\n\n{prompts.format_chunks(chunks)}")
+            f"{question.options[OPTION_LETTERS.index(question.correct_option)]}\n{focus}\n{prompts.format_chunks(chunks)}")
     data = llm.json_call(prompts.EXPLAIN_SYSTEM, user, purpose="explain")
     ids = [i for i in data.get("source_chunk_ids", []) if i in seen]
     return {"explanation": str(data.get("explanation", "")), "source_chunk_ids": ids,

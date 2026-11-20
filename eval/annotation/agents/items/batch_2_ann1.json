@@ -1,0 +1,2004 @@
+[
+ {
+  "item_id": "i0053",
+  "subject": "signals",
+  "topic": "LTI systems and convolution",
+  "question": "For a continuous-time LTI system in zero state, which information and operation are sufficient to determine the output?",
+  "options": {
+   "A": "Only the system’s differential equation, without the input",
+   "B": "The initial conditions and multiplication of the input by the impulse response",
+   "C": "The step response and differentiation of the input",
+   "D": "The impulse response and convolution with the input"
+  },
+  "correct": "D",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0235",
+  "subject": "em",
+  "topic": "Reflection and standing waves",
+  "question": "For a transmission line terminated in a matched load, where ZL = Z0, what is the voltage reflection coefficient Γ?",
+  "options": {
+   "A": "Γ = 0",
+   "B": "Γ = 1",
+   "C": "Γ = j",
+   "D": "Γ = -1"
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0127",
+  "subject": "power",
+  "topic": "Diode rectifiers and power quality",
+  "question": "For a nonlinear load, what happens to the ratio of actual power factor (PF) to displacement power factor (DPF) as total harmonic distortion (THD) increases?",
+  "options": {
+   "A": "It decreases",
+   "B": "It remains equal to 1",
+   "C": "It becomes equal to the DPF",
+   "D": "It increases toward 1"
+  },
+  "correct": "A",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0142",
+  "subject": "stats",
+  "topic": "Discrete random variables",
+  "question": "For a random variable X, what does the cumulative distribution function F(a) represent?",
+  "options": {
+   "A": "The average value of X",
+   "B": "The probability that X is less than or equal to a",
+   "C": "The probability that X is exactly equal to a",
+   "D": "The probability that X is greater than a"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0359",
+  "subject": "stats",
+  "topic": "Variance and standard deviation",
+  "question": "If a discrete random variable X has Var(X) = 0, what must be true?",
+  "options": {
+   "A": "X takes at least two different values",
+   "B": "X is constant",
+   "C": "X has standard deviation 1",
+   "D": "X has mean 0"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0182",
+  "subject": "em",
+  "topic": "Inductance and magnetic energy",
+  "question": "For the very long solenoid described in the lecture, what two quantities are requested in the energy problem?",
+  "options": {
+   "A": "Resistance per meter and power dissipated per meter",
+   "B": "Self-inductance per meter and magnetic energy stored per meter",
+   "C": "Capacitance per meter and electric energy stored per meter",
+   "D": "Magnetic field strength and mutual inductance"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0282",
+  "subject": "psych",
+  "topic": "Perception, memory, and cognitive biases",
+  "question": "For a group of 30 people, what is the approximate probability that at least two people share the exact same birthday?",
+  "options": {
+   "A": "50%",
+   "B": "70%",
+   "C": "90%",
+   "D": "30%"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0203",
+  "subject": "geo",
+  "topic": "Earth formation and planetary habitability",
+  "question": "Which description best characterizes the terrestrial planets in our Solar System?",
+  "options": {
+   "A": "They formed only from volatile materials in the outer disk.",
+   "B": "They are composed almost entirely of hydrogen and helium.",
+   "C": "They have metallic cores and rocky exteriors.",
+   "D": "They have rocky cores and massive gaseous exteriors."
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0236",
+  "subject": "em",
+  "topic": "Reflection and standing waves",
+  "question": "For a transmission line terminated in a matched load, where ZL = Z0, what is the voltage reflection coefficient Γ?",
+  "options": {
+   "A": "Γ = 0",
+   "B": "Γ = 1",
+   "C": "Γ = j",
+   "D": "Γ = -1"
+  },
+  "correct": "A",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0056",
+  "subject": "ling",
+  "topic": "Morphological Analysis Across Languages",
+  "question": "In the Swahili examples, which morpheme marks past tense?",
+  "options": {
+   "A": "ki-",
+   "B": "li-",
+   "C": "ta-",
+   "D": "ni-"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0141",
+  "subject": "stats",
+  "topic": "Discrete random variables",
+  "question": "For a random variable X, what does the cumulative distribution function F(a) represent?",
+  "options": {
+   "A": "The average value of X",
+   "B": "The probability that X is less than or equal to a",
+   "C": "The probability that X is exactly equal to a",
+   "D": "The probability that X is greater than a"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0339",
+  "subject": "geo",
+  "topic": "Metamorphic processes and Earth’s heat",
+  "question": "What does metamorphism describe?",
+  "options": {
+   "A": "The changes a rock undergoes with changing pressure, temperature, and composition",
+   "B": "The emission of heat from Earth’s interior into space",
+   "C": "The formation of Earth’s core through density sorting",
+   "D": "The breakdown of rocks exclusively through surface weathering"
+  },
+  "correct": "A",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0157",
+  "subject": "psych",
+  "topic": "Attention and consciousness",
+  "question": "Why is naming the color of printed words more difficult when the word itself conflicts with the print color?",
+  "options": {
+   "A": "Because people cannot attend to visual information and language at the same time",
+   "B": "Because automatic reading interferes with the controlled process of naming the print color",
+   "C": "Because color perception stops working when a word is present",
+   "D": "Because the print color is processed unconsciously and cannot reach awareness"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0366",
+  "subject": "digital",
+  "topic": "Instruction Representation and Addressing",
+  "question": "In register indirect addressing, what does the register contain?",
+  "options": {
+   "A": "The memory address where the data is stored",
+   "B": "The opcode for the operation",
+   "C": "The data value used directly by the operation",
+   "D": "The number of bits used to represent the data"
+  },
+  "correct": "A",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0168",
+  "subject": "econ",
+  "topic": "Consumer Preferences and Utility",
+  "question": "What does the principle of diminishing marginal utility state?",
+  "options": {
+   "A": "Consumers can never compare two different consumption bundles.",
+   "B": "Consumers receive less additional utility from each successive unit of a good they consume.",
+   "C": "Consumers always prefer a lower indifference curve to a higher one.",
+   "D": "Consumers receive the same amount of utility from every unit of a good."
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0290",
+  "subject": "digital",
+  "topic": "Memory Technologies and Timing",
+  "question": "Why is pipelined synchronous SRAM (SSRAM) well suited for high-speed systems?",
+  "options": {
+   "A": "It can erase and rewrite an entire block at a time",
+   "B": "It registers the data output, allowing memory access in one cycle and data use in the next",
+   "C": "It stores data without power and requires no clock",
+   "D": "It uses a 1-transistor/1-capacitor cell that must be refreshed"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0051",
+  "subject": "signals",
+  "topic": "LTI systems and convolution",
+  "question": "For a continuous-time LTI system in zero state, which information and operation are sufficient to determine the output?",
+  "options": {
+   "A": "Only the system’s differential equation, without the input",
+   "B": "The initial conditions and multiplication of the input by the impulse response",
+   "C": "The step response and differentiation of the input",
+   "D": "The impulse response and convolution with the input"
+  },
+  "correct": "D",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0393",
+  "subject": "signals",
+  "topic": "LTI impulse-response criteria",
+  "question": "Which condition on the impulse response guarantees that a continuous-time LTI system is stable?",
+  "options": {
+   "A": "h(t) is zero for all t < 0",
+   "B": "h(t) is absolutely integrable over all time",
+   "C": "h(t) equals k\u0003b4(t) for some constant k",
+   "D": "There exists h₁(t) such that h(t) * h₁(t) = \u0003b4(t)"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0122",
+  "subject": "geo",
+  "topic": "Mineral identification and physical properties",
+  "question": "What does a mineral’s streak describe?",
+  "options": {
+   "A": "Its general appearance in reflected light",
+   "B": "Its color in finely powdered form",
+   "C": "Its tendency to break along parallel planes",
+   "D": "Its resistance to being scratched"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0204",
+  "subject": "geo",
+  "topic": "Earth formation and planetary habitability",
+  "question": "Which description best characterizes the terrestrial planets in our Solar System?",
+  "options": {
+   "A": "They formed only from volatile materials in the outer disk.",
+   "B": "They are composed almost entirely of hydrogen and helium.",
+   "C": "They have metallic cores and rocky exteriors.",
+   "D": "They have rocky cores and massive gaseous exteriors."
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0112",
+  "subject": "digital",
+  "topic": "Processor Verification and Lab Implementation",
+  "question": "In the processor testing interface, what does setting Mode = 1 indicate?",
+  "options": {
+   "A": "Testing is disabled",
+   "B": "The processor is reset with an active-high reset",
+   "C": "Testing is enabled",
+   "D": "The RAM is configured as a two-port module"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0370",
+  "subject": "em",
+  "topic": "Transmission-line impedance and power",
+  "question": "A lossless transmission line has characteristic impedance Z0 = 50 Ω and is terminated with a load ZL = 100 Ω. What is the input impedance when the line length is λ/4?",
+  "options": {
+   "A": "200 Ω",
+   "B": "25 Ω",
+   "C": "12.5 Ω",
+   "D": "50 Ω"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0323",
+  "subject": "signals",
+  "topic": "Continuous-time Fourier transform and applications",
+  "question": "If x(t) has Fourier transform X(jω), what is the Fourier transform of the time-shifted signal x(t−t₀)?",
+  "options": {
+   "A": "e^{-jωt₀}X(jω)",
+   "B": "X(j(ω−t₀))",
+   "C": "X(jω−t₀)",
+   "D": "e^{jωt₀}X(jω)"
+  },
+  "correct": "A",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0257",
+  "subject": "digital",
+  "topic": "Memory Technologies and Timing",
+  "question": "Why must DRAM cells be refreshed periodically?",
+  "options": {
+   "A": "DRAM outputs are combinational functions of the address",
+   "B": "DRAM cells cannot be accessed unless the address is decoded twice",
+   "C": "The charge on each cell's capacitor decays over time",
+   "D": "DRAM stores data only on clock edges"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0106",
+  "subject": "ling",
+  "topic": "Phonetic Articulation and Consonant Classification",
+  "question": "What is the place of articulation for the sounds [k], [g], and [ŋ]?",
+  "options": {
+   "A": "Alveolar",
+   "B": "Interdental",
+   "C": "Velar",
+   "D": "Bilabial"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0162",
+  "subject": "psych",
+  "topic": "Attention and consciousness",
+  "question": "Which statement best reflects the relationship between attention and conscious awareness?",
+  "options": {
+   "A": "We often attend to more or less than we realize.",
+   "B": "Attention and consciousness are completely unrelated.",
+   "C": "We can attend only to information that we consciously notice.",
+   "D": "We always consciously realize everything we attend to."
+  },
+  "correct": "A",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0338",
+  "subject": "geo",
+  "topic": "Metamorphic processes and Earth’s heat",
+  "question": "What does metamorphism describe?",
+  "options": {
+   "A": "The changes a rock undergoes with changing pressure, temperature, and composition",
+   "B": "The emission of heat from Earth’s interior into space",
+   "C": "The formation of Earth’s core through density sorting",
+   "D": "The breakdown of rocks exclusively through surface weathering"
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0221",
+  "subject": "em",
+  "topic": "Electromagnetics foundations and units",
+  "question": "Under what condition does a charged particle experience a magnetic force in a magnetic flux density field?",
+  "options": {
+   "A": "When the charge is moving with a velocity that is not parallel or antiparallel to the magnetic field",
+   "B": "Only when the charge is stationary",
+   "C": "Only when the charge is moving parallel to the magnetic field",
+   "D": "Whenever the charge is present, regardless of its motion"
+  },
+  "correct": "A",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0067",
+  "subject": "stats",
+  "topic": "Conditional probability and total probability",
+  "question": "If B₁, B₂, and B₃ partition the sample space, which expression gives the total probability of event A?",
+  "options": {
+   "A": "P(A) = P(B₁|A)P(B₁) + P(B₂|A)P(B₂) + P(B₃|A)P(B₃)",
+   "B": "P(A) = P(A|B₁)P(B₁) + P(A|B₂)P(B₂) + P(A|B₃)P(B₃)",
+   "C": "P(A) = P(A∩B₁)P(A∩B₂)P(A∩B₃)",
+   "D": "P(A) = P(A|B₁) + P(A|B₂) + P(A|B₃)"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0308",
+  "subject": "chem",
+  "topic": "Hydrogen energy levels and spectra",
+  "question": "Which transition produces a visible spectral line in the hydrogen atom’s Balmer series?",
+  "options": {
+   "A": "An electron transition ending at n = 3",
+   "B": "An electron transition ending at n = 4",
+   "C": "An electron transition ending at n = 2",
+   "D": "An electron transition ending at n = 1"
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0072",
+  "subject": "microelectronics",
+  "topic": "Pseudo-NMOS logic circuits",
+  "question": "Why is pseudo-NMOS logic particularly suitable for applications in which the output remains high most of the time?",
+  "options": {
+   "A": "It uses a series PMOS network to speed up high-to-low transitions",
+   "B": "It requires more transistors than standard CMOS, improving noise margins",
+   "C": "It dissipates static power only when the output is low",
+   "D": "It eliminates all dynamic power dissipation during switching"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0189",
+  "subject": "chem",
+  "topic": "Electromagnetic waves and interference",
+  "question": "What does the frequency of an electromagnetic wave represent?",
+  "options": {
+   "A": "The maximum deviation from the average level",
+   "B": "The distance between successive maxima or minima",
+   "C": "The number of cycles completed per unit time",
+   "D": "The speed at which the wave travels through space"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0128",
+  "subject": "power",
+  "topic": "Diode rectifiers and power quality",
+  "question": "For a nonlinear load, what happens to the ratio of actual power factor (PF) to displacement power factor (DPF) as total harmonic distortion (THD) increases?",
+  "options": {
+   "A": "It decreases",
+   "B": "It remains equal to 1",
+   "C": "It becomes equal to the DPF",
+   "D": "It increases toward 1"
+  },
+  "correct": "A",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0229",
+  "subject": "psych",
+  "topic": "Perception, memory, and cognitive biases",
+  "question": "What is affective forecasting?",
+  "options": {
+   "A": "Changing one’s beliefs to match the opinions of others",
+   "B": "Predicting how future events will affect one’s happiness or emotional state",
+   "C": "Focusing attention only on emotionally meaningful information",
+   "D": "Remembering emotional reactions to events from the distant past"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0065",
+  "subject": "stats",
+  "topic": "Conditional probability and total probability",
+  "question": "If B₁, B₂, and B₃ partition the sample space, which expression gives the total probability of event A?",
+  "options": {
+   "A": "P(A) = P(B₁|A)P(B₁) + P(B₂|A)P(B₂) + P(B₃|A)P(B₃)",
+   "B": "P(A) = P(A|B₁)P(B₁) + P(A|B₂)P(B₂) + P(A|B₃)P(B₃)",
+   "C": "P(A) = P(A∩B₁)P(A∩B₂)P(A∩B₃)",
+   "D": "P(A) = P(A|B₁) + P(A|B₂) + P(A|B₃)"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0073",
+  "subject": "microelectronics",
+  "topic": "Pseudo-NMOS logic circuits",
+  "question": "Why is pseudo-NMOS logic particularly suitable for applications in which the output remains high most of the time?",
+  "options": {
+   "A": "It uses a series PMOS network to speed up high-to-low transitions",
+   "B": "It requires more transistors than standard CMOS, improving noise margins",
+   "C": "It dissipates static power only when the output is low",
+   "D": "It eliminates all dynamic power dissipation during switching"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0079",
+  "subject": "chem",
+  "topic": "Electromagnetic waves and interference",
+  "question": "What occurs when two light waves are in phase and overlap?",
+  "options": {
+   "A": "Constructive interference, producing an increased intensity",
+   "B": "Constructive interference, producing zero intensity",
+   "C": "Destructive interference, producing an increased intensity",
+   "D": "No interference occurs because light waves cannot overlap"
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0114",
+  "subject": "digital",
+  "topic": "Processor Verification and Lab Implementation",
+  "question": "In the processor testing interface, what does setting Mode = 1 indicate?",
+  "options": {
+   "A": "Testing is disabled",
+   "B": "The processor is reset with an active-high reset",
+   "C": "Testing is enabled",
+   "D": "The RAM is configured as a two-port module"
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0058",
+  "subject": "ling",
+  "topic": "Morphological Analysis Across Languages",
+  "question": "In the Swahili examples, which morpheme marks past tense?",
+  "options": {
+   "A": "ki-",
+   "B": "li-",
+   "C": "ta-",
+   "D": "ni-"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0126",
+  "subject": "power",
+  "topic": "Diode rectifiers and power quality",
+  "question": "For a nonlinear load, what happens to the ratio of actual power factor (PF) to displacement power factor (DPF) as total harmonic distortion (THD) increases?",
+  "options": {
+   "A": "It decreases",
+   "B": "It remains equal to 1",
+   "C": "It becomes equal to the DPF",
+   "D": "It increases toward 1"
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0039",
+  "subject": "history",
+  "topic": "Iberian expansion in the Americas",
+  "question": "Who met Moctezuma II on November 8, 1519, according to the lecture material?",
+  "options": {
+   "A": "Hernán Cortés and La Malinche",
+   "B": "John Smith and Pocahontas",
+   "C": "Christopher Columbus and Queen Isabella",
+   "D": "Francisco Pizarro and Atahualpa"
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0385",
+  "subject": "chem",
+  "topic": "Electromagnetic waves and interference",
+  "question": "For electromagnetic radiation, which relationship between wavelength (λ), frequency (ν), and speed of light (c) is correct?",
+  "options": {
+   "A": "c = λ/ν",
+   "B": "c = λν",
+   "C": "c = ν/λ",
+   "D": "c = λ + ν"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0264",
+  "subject": "em",
+  "topic": "Electric boundary conditions",
+  "question": "At the interface between two dielectric media, which component of the electric field is always continuous?",
+  "options": {
+   "A": "The tangential component of electric field",
+   "B": "The normal component of electric flux density",
+   "C": "The magnitude of electric field",
+   "D": "The normal component of electric field"
+  },
+  "correct": "A",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0299",
+  "subject": "chem",
+  "topic": "Photoelectric effect and photon energy",
+  "question": "For light shining on a metal above its threshold frequency, what effect does increasing the light’s intensity have?",
+  "options": {
+   "A": "It increases the kinetic energy of each emitted electron.",
+   "B": "It decreases the threshold frequency of the metal.",
+   "C": "It increases the energy of each photon.",
+   "D": "It increases the number of photons arriving per second and therefore the number of electrons emitted per second."
+  },
+  "correct": "D",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0247",
+  "subject": "signals",
+  "topic": "Continuous-time Fourier transform and applications",
+  "question": "If a periodic signal has the Fourier series representation x_T(t)=∑_{k=-∞}^{∞} a_k e^{jkω₀t}, what is its continuous-time Fourier transform?",
+  "options": {
+   "A": "X(jω)=∑_{k=-∞}^{∞} a_k e^{jkω₀ω}",
+   "B": "X(jω)=2π∑_{k=-∞}^{∞} a_k δ(ω−k)",
+   "C": "X(jω)=2π∑_{k=-∞}^{∞} a_k δ(ω−kω₀)",
+   "D": "X(jω)=∑_{k=-∞}^{∞} a_k δ(ω−kω₀)"
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0296",
+  "subject": "geo",
+  "topic": "Mineral identification and physical properties",
+  "question": "What is cleavage in a mineral?",
+  "options": {
+   "A": "The general appearance of a mineral in reflected light",
+   "B": "The resistance of a mineral to being abraded",
+   "C": "The tendency to break along regular, parallel planes",
+   "D": "The color of a mineral in powdered form"
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0353",
+  "subject": "psych",
+  "topic": "Visual perception and perceptual organization",
+  "question": "According to the Gestalt view, how are percepts best understood?",
+  "options": {
+   "A": "As exact copies of the physical world",
+   "B": "As conscious decisions made independently of sensory input",
+   "C": "As experiences evoked by the world but shaped by the brain’s neural structures",
+   "D": "As random sensations unrelated to the world"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0394",
+  "subject": "signals",
+  "topic": "LTI impulse-response criteria",
+  "question": "Which condition on the impulse response guarantees that a continuous-time LTI system is stable?",
+  "options": {
+   "A": "h(t) is zero for all t < 0",
+   "B": "h(t) is absolutely integrable over all time",
+   "C": "h(t) equals k\u0003b4(t) for some constant k",
+   "D": "There exists h₁(t) such that h(t) * h₁(t) = \u0003b4(t)"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0040",
+  "subject": "history",
+  "topic": "Iberian expansion in the Americas",
+  "question": "Who met Moctezuma II on November 8, 1519, according to the lecture material?",
+  "options": {
+   "A": "Hernán Cortés and La Malinche",
+   "B": "John Smith and Pocahontas",
+   "C": "Christopher Columbus and Queen Isabella",
+   "D": "Francisco Pizarro and Atahualpa"
+  },
+  "correct": "A",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0352",
+  "subject": "psych",
+  "topic": "Visual perception and perceptual organization",
+  "question": "According to the Gestalt view, how are percepts best understood?",
+  "options": {
+   "A": "As exact copies of the physical world",
+   "B": "As conscious decisions made independently of sensory input",
+   "C": "As experiences evoked by the world but shaped by the brain’s neural structures",
+   "D": "As random sensations unrelated to the world"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0378",
+  "subject": "ling",
+  "topic": "Phonological Alternations and Rules",
+  "question": "What issue do the examples such as “cat/cats,” “dog/dogs,” “dove/doves,” and “reef/reefs” introduce in the lecture?",
+  "options": {
+   "A": "Whether nouns can have plural meanings",
+   "B": "Whether phonology studies written spelling",
+   "C": "Whether cats and dogs are different kinds of animals",
+   "D": "Whether the plural forms follow a pronunciation rule"
+  },
+  "correct": "D",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0271",
+  "subject": "econ",
+  "topic": "Demand Curves and Elasticity",
+  "question": "Which statement correctly describes perfectly inelastic demand?",
+  "options": {
+   "A": "Quantity demanded always increases when the price increases.",
+   "B": "Quantity demanded falls to zero whenever the price changes at all.",
+   "C": "Quantity demanded changes by the same percentage as price.",
+   "D": "Quantity demanded does not change when the price changes."
+  },
+  "correct": "D",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0009",
+  "subject": "signals",
+  "topic": "Continuous-time Fourier transform and applications",
+  "question": "If x(t) has Fourier transform X(jω), what is the Fourier transform of x(t)e^{jω₀t}?",
+  "options": {
+   "A": "X(jω−ω₀)",
+   "B": "X(j(ω−ω₀))",
+   "C": "e^{jω₀}X(jω)",
+   "D": "X(j(ω+ω₀))"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0131",
+  "subject": "history",
+  "topic": "Japan, China, and political-cultural exchange",
+  "question": "Which leader is associated with the unification of Japan under the Tokugawa Shogunate?",
+  "options": {
+   "A": "Tokugawa Ieyasu",
+   "B": "Matteo Ricci",
+   "C": "Xu Guangxi",
+   "D": "Confucius"
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0322",
+  "subject": "signals",
+  "topic": "Continuous-time Fourier transform and applications",
+  "question": "If x(t) has Fourier transform X(jω), what is the Fourier transform of the time-shifted signal x(t−t₀)?",
+  "options": {
+   "A": "e^{-jωt₀}X(jω)",
+   "B": "X(j(ω−t₀))",
+   "C": "X(jω−t₀)",
+   "D": "e^{jωt₀}X(jω)"
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0161",
+  "subject": "psych",
+  "topic": "Attention and consciousness",
+  "question": "Which statement best reflects the relationship between attention and conscious awareness?",
+  "options": {
+   "A": "We often attend to more or less than we realize.",
+   "B": "Attention and consciousness are completely unrelated.",
+   "C": "We can attend only to information that we consciously notice.",
+   "D": "We always consciously realize everything we attend to."
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0240",
+  "subject": "signals",
+  "topic": "LTI systems and convolution",
+  "question": "For a discrete-time LTI system, how is the output y[n] expressed in terms of the input x[k] and impulse response h[n]?",
+  "options": {
+   "A": "y[n] = ∑ₖ x[k]h[k + n]",
+   "B": "y[n] = ∑ₖ x[n]h[k − n]",
+   "C": "y[n] = ∑ₖ x[k]h[n − k]",
+   "D": "y[n] = x[n]h[n]"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0074",
+  "subject": "microelectronics",
+  "topic": "Pseudo-NMOS logic circuits",
+  "question": "Why is pseudo-NMOS logic particularly suitable for applications in which the output remains high most of the time?",
+  "options": {
+   "A": "It uses a series PMOS network to speed up high-to-low transitions",
+   "B": "It requires more transistors than standard CMOS, improving noise margins",
+   "C": "It dissipates static power only when the output is low",
+   "D": "It eliminates all dynamic power dissipation during switching"
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0175",
+  "subject": "econ",
+  "topic": "Production Functions and Isoquants",
+  "question": "What does an isoquant represent?",
+  "options": {
+   "A": "The maximum output possible when at least one input is fixed",
+   "B": "All combinations of labor and capital that produce the same level of output",
+   "C": "All combinations of labor and capital that have the same total cost",
+   "D": "The additional output produced by one more unit of labor"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0092",
+  "subject": "music",
+  "topic": "Classical forms and symphonic structure",
+  "question": "Which formal pattern is most commonly associated with the first movement of a classical symphony?",
+  "options": {
+   "A": "Minuet-trio form",
+   "B": "Sonata form (sonata allegro)",
+   "C": "Rondo form",
+   "D": "Variation form"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0392",
+  "subject": "signals",
+  "topic": "LTI impulse-response criteria",
+  "question": "Which condition on the impulse response guarantees that a continuous-time LTI system is stable?",
+  "options": {
+   "A": "h(t) is zero for all t < 0",
+   "B": "h(t) is absolutely integrable over all time",
+   "C": "h(t) equals k\u0003b4(t) for some constant k",
+   "D": "There exists h₁(t) such that h(t) * h₁(t) = \u0003b4(t)"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0306",
+  "subject": "chem",
+  "topic": "Hydrogen energy levels and spectra",
+  "question": "Which transition produces a visible spectral line in the hydrogen atom’s Balmer series?",
+  "options": {
+   "A": "An electron transition ending at n = 3",
+   "B": "An electron transition ending at n = 4",
+   "C": "An electron transition ending at n = 2",
+   "D": "An electron transition ending at n = 1"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0086",
+  "subject": "em",
+  "topic": "Transmission-line impedance and power",
+  "question": "For a lossless transmission line with an incident average power of 100 mW and a load reflection coefficient magnitude |Γ| = 0.4, what is the average reflected power?",
+  "options": {
+   "A": "40 mW",
+   "B": "60 mW",
+   "C": "16 mW",
+   "D": "4 mW"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0156",
+  "subject": "psych",
+  "topic": "Attention and consciousness",
+  "question": "Why is naming the color of printed words more difficult when the word itself conflicts with the print color?",
+  "options": {
+   "A": "Because people cannot attend to visual information and language at the same time",
+   "B": "Because automatic reading interferes with the controlled process of naming the print color",
+   "C": "Because color perception stops working when a word is present",
+   "D": "Because the print color is processed unconsciously and cannot reach awareness"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0041",
+  "subject": "history",
+  "topic": "Iberian expansion in the Americas",
+  "question": "Who met Moctezuma II on November 8, 1519, according to the lecture material?",
+  "options": {
+   "A": "Hernán Cortés and La Malinche",
+   "B": "John Smith and Pocahontas",
+   "C": "Christopher Columbus and Queen Isabella",
+   "D": "Francisco Pizarro and Atahualpa"
+  },
+  "correct": "A",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0123",
+  "subject": "geo",
+  "topic": "Mineral identification and physical properties",
+  "question": "What does a mineral’s streak describe?",
+  "options": {
+   "A": "Its general appearance in reflected light",
+   "B": "Its color in finely powdered form",
+   "C": "Its tendency to break along parallel planes",
+   "D": "Its resistance to being scratched"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0066",
+  "subject": "stats",
+  "topic": "Conditional probability and total probability",
+  "question": "If B₁, B₂, and B₃ partition the sample space, which expression gives the total probability of event A?",
+  "options": {
+   "A": "P(A) = P(B₁|A)P(B₁) + P(B₂|A)P(B₂) + P(B₃|A)P(B₃)",
+   "B": "P(A) = P(A|B₁)P(B₁) + P(A|B₂)P(B₂) + P(A|B₃)P(B₃)",
+   "C": "P(A) = P(A∩B₁)P(A∩B₂)P(A∩B₃)",
+   "D": "P(A) = P(A|B₁) + P(A|B₂) + P(A|B₃)"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0088",
+  "subject": "em",
+  "topic": "Transmission-line impedance and power",
+  "question": "For a lossless transmission line with an incident average power of 100 mW and a load reflection coefficient magnitude |Γ| = 0.4, what is the average reflected power?",
+  "options": {
+   "A": "40 mW",
+   "B": "60 mW",
+   "C": "16 mW",
+   "D": "4 mW"
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0289",
+  "subject": "digital",
+  "topic": "Memory Technologies and Timing",
+  "question": "Why is pipelined synchronous SRAM (SSRAM) well suited for high-speed systems?",
+  "options": {
+   "A": "It can erase and rewrite an entire block at a time",
+   "B": "It registers the data output, allowing memory access in one cycle and data use in the next",
+   "C": "It stores data without power and requires no clock",
+   "D": "It uses a 1-transistor/1-capacitor cell that must be refreshed"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0087",
+  "subject": "em",
+  "topic": "Transmission-line impedance and power",
+  "question": "For a lossless transmission line with an incident average power of 100 mW and a load reflection coefficient magnitude |Γ| = 0.4, what is the average reflected power?",
+  "options": {
+   "A": "40 mW",
+   "B": "60 mW",
+   "C": "16 mW",
+   "D": "4 mW"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0170",
+  "subject": "econ",
+  "topic": "Consumer Preferences and Utility",
+  "question": "What does the principle of diminishing marginal utility state?",
+  "options": {
+   "A": "Consumers can never compare two different consumption bundles.",
+   "B": "Consumers receive less additional utility from each successive unit of a good they consume.",
+   "C": "Consumers always prefer a lower indifference curve to a higher one.",
+   "D": "Consumers receive the same amount of utility from every unit of a good."
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0150",
+  "subject": "power",
+  "topic": "DC-DC discontinuous conduction and average models",
+  "question": "At the boundary between continuous conduction mode (CCM) and discontinuous conduction mode (DCM), what happens to the inductor current by the time the transistor turns back on?",
+  "options": {
+   "A": "It reverses direction and becomes negative",
+   "B": "It has decreased to zero after releasing all stored energy",
+   "C": "It remains constant at its average value",
+   "D": "It has increased to its maximum value"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0252",
+  "subject": "history",
+  "topic": "Global worlds in seventeenth-century art and exploration",
+  "question": "What subject is shown in the images from Samuel Champlain’s 1612 *Carte géographique de la nouvelle France*?",
+  "options": {
+   "A": "Scenes from Vermeer’s domestic interiors",
+   "B": "The construction of seventeenth-century ships",
+   "C": "Dutch merchants in Amsterdam",
+   "D": "Peoples and plants of “New France”"
+  },
+  "correct": "D",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0281",
+  "subject": "psych",
+  "topic": "Perception, memory, and cognitive biases",
+  "question": "For a group of 30 people, what is the approximate probability that at least two people share the exact same birthday?",
+  "options": {
+   "A": "50%",
+   "B": "70%",
+   "C": "90%",
+   "D": "30%"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0010",
+  "subject": "signals",
+  "topic": "Continuous-time Fourier transform and applications",
+  "question": "If x(t) has Fourier transform X(jω), what is the Fourier transform of x(t)e^{jω₀t}?",
+  "options": {
+   "A": "X(jω−ω₀)",
+   "B": "X(j(ω−ω₀))",
+   "C": "e^{jω₀}X(jω)",
+   "D": "X(j(ω+ω₀))"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0230",
+  "subject": "psych",
+  "topic": "Perception, memory, and cognitive biases",
+  "question": "What is affective forecasting?",
+  "options": {
+   "A": "Changing one’s beliefs to match the opinions of others",
+   "B": "Predicting how future events will affect one’s happiness or emotional state",
+   "C": "Focusing attention only on emotionally meaningful information",
+   "D": "Remembering emotional reactions to events from the distant past"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0198",
+  "subject": "econ",
+  "topic": "Returns to Scale",
+  "question": "What characterizes constant returns to scale?",
+  "options": {
+   "A": "Increasing all inputs proportionally causes output to increase by the same proportion.",
+   "B": "Increasing all inputs proportionally causes output to increase by a smaller proportion.",
+   "C": "Increasing all inputs proportionally causes output to increase by a greater proportion.",
+   "D": "Increasing one input while holding all other inputs fixed causes output to remain unchanged."
+  },
+  "correct": "A",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0023",
+  "subject": "music",
+  "topic": "Musical elements and texture",
+  "question": "What does musical texture describe?",
+  "options": {
+   "A": "The large-scale organization of repeated or contrasting sections",
+   "B": "How the various musical parts intertwine",
+   "C": "The speed at which a piece is performed",
+   "D": "The volume of a musical performance"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0016",
+  "subject": "chem",
+  "topic": "Photoelectric effect and photon energy",
+  "question": "What condition must be met for a photon to eject an electron from a metal surface?",
+  "options": {
+   "A": "The photon’s energy must be less than the metal’s work function",
+   "B": "The photon must have zero kinetic energy",
+   "C": "The photon’s energy must be equal to or greater than the metal’s work function",
+   "D": "The light must have a high intensity regardless of photon energy"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0025",
+  "subject": "music",
+  "topic": "Musical elements and texture",
+  "question": "What does musical texture describe?",
+  "options": {
+   "A": "The large-scale organization of repeated or contrasting sections",
+   "B": "How the various musical parts intertwine",
+   "C": "The speed at which a piece is performed",
+   "D": "The volume of a musical performance"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0032",
+  "subject": "econ",
+  "topic": "Production Functions and Isoquants",
+  "question": "What does a production function describe?",
+  "options": {
+   "A": "The combinations of inputs that always have the same price",
+   "B": "The total cost of producing each level of output",
+   "C": "The amount of profit earned from selling output",
+   "D": "The technologically feasible relationship between inputs and output"
+  },
+  "correct": "D",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0360",
+  "subject": "stats",
+  "topic": "Variance and standard deviation",
+  "question": "If a discrete random variable X has Var(X) = 0, what must be true?",
+  "options": {
+   "A": "X takes at least two different values",
+   "B": "X is constant",
+   "C": "X has standard deviation 1",
+   "D": "X has mean 0"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0316",
+  "subject": "microelectronics",
+  "topic": "Discrete MOS amplifiers",
+  "question": "In a discrete MOS source-follower amplifier, which terminal serves as the common terminal between the input and output when the drain is bypassed to ground by a capacitor?",
+  "options": {
+   "A": "The body",
+   "B": "The gate",
+   "C": "The drain",
+   "D": "The source"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0093",
+  "subject": "music",
+  "topic": "Classical forms and symphonic structure",
+  "question": "Which formal pattern is most commonly associated with the first movement of a classical symphony?",
+  "options": {
+   "A": "Minuet-trio form",
+   "B": "Sonata form (sonata allegro)",
+   "C": "Rondo form",
+   "D": "Variation form"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0017",
+  "subject": "chem",
+  "topic": "Photoelectric effect and photon energy",
+  "question": "What condition must be met for a photon to eject an electron from a metal surface?",
+  "options": {
+   "A": "The photon’s energy must be less than the metal’s work function",
+   "B": "The photon must have zero kinetic energy",
+   "C": "The photon’s energy must be equal to or greater than the metal’s work function",
+   "D": "The light must have a high intensity regardless of photon energy"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0324",
+  "subject": "signals",
+  "topic": "Continuous-time Fourier transform and applications",
+  "question": "If x(t) has Fourier transform X(jω), what is the Fourier transform of the time-shifted signal x(t−t₀)?",
+  "options": {
+   "A": "e^{-jωt₀}X(jω)",
+   "B": "X(j(ω−t₀))",
+   "C": "X(jω−t₀)",
+   "D": "e^{jωt₀}X(jω)"
+  },
+  "correct": "A",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0307",
+  "subject": "chem",
+  "topic": "Hydrogen energy levels and spectra",
+  "question": "Which transition produces a visible spectral line in the hydrogen atom’s Balmer series?",
+  "options": {
+   "A": "An electron transition ending at n = 3",
+   "B": "An electron transition ending at n = 4",
+   "C": "An electron transition ending at n = 2",
+   "D": "An electron transition ending at n = 1"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0295",
+  "subject": "geo",
+  "topic": "Mineral identification and physical properties",
+  "question": "What is cleavage in a mineral?",
+  "options": {
+   "A": "The general appearance of a mineral in reflected light",
+   "B": "The resistance of a mineral to being abraded",
+   "C": "The tendency to break along regular, parallel planes",
+   "D": "The color of a mineral in powdered form"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0345",
+  "subject": "signals",
+  "topic": "Systems, interconnections, and system properties",
+  "question": "What is a system in the context of signals and systems?",
+  "options": {
+   "A": "A physical device, process, or computer algorithm that transforms input signals into output signals",
+   "B": "A device that produces outputs without receiving any inputs",
+   "C": "A signal that remains unchanged over time",
+   "D": "A mathematical expression used only to represent CT signals"
+  },
+  "correct": "A",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0105",
+  "subject": "ling",
+  "topic": "Phonetic Articulation and Consonant Classification",
+  "question": "What is the place of articulation for the sounds [k], [g], and [ŋ]?",
+  "options": {
+   "A": "Alveolar",
+   "B": "Interdental",
+   "C": "Velar",
+   "D": "Bilabial"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0354",
+  "subject": "psych",
+  "topic": "Visual perception and perceptual organization",
+  "question": "According to the Gestalt view, how are percepts best understood?",
+  "options": {
+   "A": "As exact copies of the physical world",
+   "B": "As conscious decisions made independently of sensory input",
+   "C": "As experiences evoked by the world but shaped by the brain’s neural structures",
+   "D": "As random sensations unrelated to the world"
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0133",
+  "subject": "history",
+  "topic": "Japan, China, and political-cultural exchange",
+  "question": "Which leader is associated with the unification of Japan under the Tokugawa Shogunate?",
+  "options": {
+   "A": "Tokugawa Ieyasu",
+   "B": "Matteo Ricci",
+   "C": "Xu Guangxi",
+   "D": "Confucius"
+  },
+  "correct": "A",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0081",
+  "subject": "chem",
+  "topic": "Electromagnetic waves and interference",
+  "question": "What occurs when two light waves are in phase and overlap?",
+  "options": {
+   "A": "Constructive interference, producing an increased intensity",
+   "B": "Constructive interference, producing zero intensity",
+   "C": "Destructive interference, producing an increased intensity",
+   "D": "No interference occurs because light waves cannot overlap"
+  },
+  "correct": "A",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0197",
+  "subject": "econ",
+  "topic": "Returns to Scale",
+  "question": "What characterizes constant returns to scale?",
+  "options": {
+   "A": "Increasing all inputs proportionally causes output to increase by the same proportion.",
+   "B": "Increasing all inputs proportionally causes output to increase by a smaller proportion.",
+   "C": "Increasing all inputs proportionally causes output to increase by a greater proportion.",
+   "D": "Increasing one input while holding all other inputs fixed causes output to remain unchanged."
+  },
+  "correct": "A",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0011",
+  "subject": "signals",
+  "topic": "Continuous-time Fourier transform and applications",
+  "question": "If x(t) has Fourier transform X(jω), what is the Fourier transform of x(t)e^{jω₀t}?",
+  "options": {
+   "A": "X(jω−ω₀)",
+   "B": "X(j(ω−ω₀))",
+   "C": "e^{jω₀}X(jω)",
+   "D": "X(j(ω+ω₀))"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0237",
+  "subject": "em",
+  "topic": "Reflection and standing waves",
+  "question": "For a transmission line terminated in a matched load, where ZL = Z0, what is the voltage reflection coefficient Γ?",
+  "options": {
+   "A": "Γ = 0",
+   "B": "Γ = 1",
+   "C": "Γ = j",
+   "D": "Γ = -1"
+  },
+  "correct": "A",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0107",
+  "subject": "ling",
+  "topic": "Phonetic Articulation and Consonant Classification",
+  "question": "What is the place of articulation for the sounds [k], [g], and [ŋ]?",
+  "options": {
+   "A": "Alveolar",
+   "B": "Interdental",
+   "C": "Velar",
+   "D": "Bilabial"
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0340",
+  "subject": "geo",
+  "topic": "Metamorphic processes and Earth’s heat",
+  "question": "What does metamorphism describe?",
+  "options": {
+   "A": "The changes a rock undergoes with changing pressure, temperature, and composition",
+   "B": "The emission of heat from Earth’s interior into space",
+   "C": "The formation of Earth’s core through density sorting",
+   "D": "The breakdown of rocks exclusively through surface weathering"
+  },
+  "correct": "A",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0151",
+  "subject": "power",
+  "topic": "DC-DC discontinuous conduction and average models",
+  "question": "At the boundary between continuous conduction mode (CCM) and discontinuous conduction mode (DCM), what happens to the inductor current by the time the transistor turns back on?",
+  "options": {
+   "A": "It reverses direction and becomes negative",
+   "B": "It has decreased to zero after releasing all stored energy",
+   "C": "It remains constant at its average value",
+   "D": "It has increased to its maximum value"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0315",
+  "subject": "microelectronics",
+  "topic": "Discrete MOS amplifiers",
+  "question": "In a discrete MOS source-follower amplifier, which terminal serves as the common terminal between the input and output when the drain is bypassed to ground by a capacitor?",
+  "options": {
+   "A": "The body",
+   "B": "The gate",
+   "C": "The drain",
+   "D": "The source"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0228",
+  "subject": "psych",
+  "topic": "Perception, memory, and cognitive biases",
+  "question": "What is affective forecasting?",
+  "options": {
+   "A": "Changing one’s beliefs to match the opinions of others",
+   "B": "Predicting how future events will affect one’s happiness or emotional state",
+   "C": "Focusing attention only on emotionally meaningful information",
+   "D": "Remembering emotional reactions to events from the distant past"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0371",
+  "subject": "em",
+  "topic": "Transmission-line impedance and power",
+  "question": "A lossless transmission line has characteristic impedance Z0 = 50 Ω and is terminated with a load ZL = 100 Ω. What is the input impedance when the line length is λ/4?",
+  "options": {
+   "A": "200 Ω",
+   "B": "25 Ω",
+   "C": "12.5 Ω",
+   "D": "50 Ω"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0205",
+  "subject": "geo",
+  "topic": "Earth formation and planetary habitability",
+  "question": "Which description best characterizes the terrestrial planets in our Solar System?",
+  "options": {
+   "A": "They formed only from volatile materials in the outer disk.",
+   "B": "They are composed almost entirely of hydrogen and helium.",
+   "C": "They have metallic cores and rocky exteriors.",
+   "D": "They have rocky cores and massive gaseous exteriors."
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0080",
+  "subject": "chem",
+  "topic": "Electromagnetic waves and interference",
+  "question": "What occurs when two light waves are in phase and overlap?",
+  "options": {
+   "A": "Constructive interference, producing an increased intensity",
+   "B": "Constructive interference, producing zero intensity",
+   "C": "Destructive interference, producing an increased intensity",
+   "D": "No interference occurs because light waves cannot overlap"
+  },
+  "correct": "A",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0294",
+  "subject": "geo",
+  "topic": "Mineral identification and physical properties",
+  "question": "What is cleavage in a mineral?",
+  "options": {
+   "A": "The general appearance of a mineral in reflected light",
+   "B": "The resistance of a mineral to being abraded",
+   "C": "The tendency to break along regular, parallel planes",
+   "D": "The color of a mineral in powdered form"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0184",
+  "subject": "em",
+  "topic": "Inductance and magnetic energy",
+  "question": "For the very long solenoid described in the lecture, what two quantities are requested in the energy problem?",
+  "options": {
+   "A": "Resistance per meter and power dissipated per meter",
+   "B": "Self-inductance per meter and magnetic energy stored per meter",
+   "C": "Capacitance per meter and electric energy stored per meter",
+   "D": "Magnetic field strength and mutual inductance"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0098",
+  "subject": "geo",
+  "topic": "Mantle melting and magma generation",
+  "question": "Which set lists the three mechanisms of mantle melting discussed in the lecture?",
+  "options": {
+   "A": "Decompression, heating, and flux melting",
+   "B": "Weathering, compaction, and burial",
+   "C": "Cooling, crystallization, and erosion",
+   "D": "Convection, sedimentation, and oxidation"
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0018",
+  "subject": "chem",
+  "topic": "Photoelectric effect and photon energy",
+  "question": "What condition must be met for a photon to eject an electron from a metal surface?",
+  "options": {
+   "A": "The photon’s energy must be less than the metal’s work function",
+   "B": "The photon must have zero kinetic energy",
+   "C": "The photon’s energy must be equal to or greater than the metal’s work function",
+   "D": "The light must have a high intensity regardless of photon energy"
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0242",
+  "subject": "signals",
+  "topic": "LTI systems and convolution",
+  "question": "For a discrete-time LTI system, how is the output y[n] expressed in terms of the input x[k] and impulse response h[n]?",
+  "options": {
+   "A": "y[n] = ∑ₖ x[k]h[k + n]",
+   "B": "y[n] = ∑ₖ x[n]h[k − n]",
+   "C": "y[n] = ∑ₖ x[k]h[n − k]",
+   "D": "y[n] = x[n]h[n]"
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0384",
+  "subject": "chem",
+  "topic": "Electromagnetic waves and interference",
+  "question": "For electromagnetic radiation, which relationship between wavelength (λ), frequency (ν), and speed of light (c) is correct?",
+  "options": {
+   "A": "c = λ/ν",
+   "B": "c = λν",
+   "C": "c = ν/λ",
+   "D": "c = λ + ν"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0317",
+  "subject": "microelectronics",
+  "topic": "Discrete MOS amplifiers",
+  "question": "In a discrete MOS source-follower amplifier, which terminal serves as the common terminal between the input and output when the drain is bypassed to ground by a capacitor?",
+  "options": {
+   "A": "The body",
+   "B": "The gate",
+   "C": "The drain",
+   "D": "The source"
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0369",
+  "subject": "em",
+  "topic": "Transmission-line impedance and power",
+  "question": "A lossless transmission line has characteristic impedance Z0 = 50 Ω and is terminated with a load ZL = 100 Ω. What is the input impedance when the line length is λ/4?",
+  "options": {
+   "A": "200 Ω",
+   "B": "25 Ω",
+   "C": "12.5 Ω",
+   "D": "50 Ω"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0273",
+  "subject": "econ",
+  "topic": "Demand Curves and Elasticity",
+  "question": "Which statement correctly describes perfectly inelastic demand?",
+  "options": {
+   "A": "Quantity demanded always increases when the price increases.",
+   "B": "Quantity demanded falls to zero whenever the price changes at all.",
+   "C": "Quantity demanded changes by the same percentage as price.",
+   "D": "Quantity demanded does not change when the price changes."
+  },
+  "correct": "D",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0044",
+  "subject": "digital",
+  "topic": "Processor Organization and Registers",
+  "question": "Which register holds the address of the memory location to be accessed?",
+  "options": {
+   "A": "Memory Address Register (MAR)",
+   "B": "Memory Data Register (MDR)",
+   "C": "Instruction Register (IR)",
+   "D": "Program Counter (PC)"
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0057",
+  "subject": "ling",
+  "topic": "Morphological Analysis Across Languages",
+  "question": "In the Swahili examples, which morpheme marks past tense?",
+  "options": {
+   "A": "ki-",
+   "B": "li-",
+   "C": "ta-",
+   "D": "ni-"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0140",
+  "subject": "stats",
+  "topic": "Discrete random variables",
+  "question": "For a random variable X, what does the cumulative distribution function F(a) represent?",
+  "options": {
+   "A": "The average value of X",
+   "B": "The probability that X is less than or equal to a",
+   "C": "The probability that X is exactly equal to a",
+   "D": "The probability that X is greater than a"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0113",
+  "subject": "digital",
+  "topic": "Processor Verification and Lab Implementation",
+  "question": "In the processor testing interface, what does setting Mode = 1 indicate?",
+  "options": {
+   "A": "Testing is disabled",
+   "B": "The processor is reset with an active-high reset",
+   "C": "Testing is enabled",
+   "D": "The RAM is configured as a two-port module"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0212",
+  "subject": "history",
+  "topic": "Silver and the first global economy",
+  "question": "What was Potosí best known for during the silver-driven global trade of the sixteenth and seventeenth centuries?",
+  "options": {
+   "A": "Being a major silver-producing center in Bolivia",
+   "B": "Producing mercury for Japan’s economy",
+   "C": "Becoming Spain’s largest shipbuilding port",
+   "D": "Serving as China’s main producer of porcelain"
+  },
+  "correct": "A",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0121",
+  "subject": "geo",
+  "topic": "Mineral identification and physical properties",
+  "question": "What does a mineral’s streak describe?",
+  "options": {
+   "A": "Its general appearance in reflected light",
+   "B": "Its color in finely powdered form",
+   "C": "Its tendency to break along parallel planes",
+   "D": "Its resistance to being scratched"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0004",
+  "subject": "ling",
+  "topic": "Core Linguistic Domains and Themes",
+  "question": "Which linguistic domain studies how words are put together?",
+  "options": {
+   "A": "Morphology",
+   "B": "Phonology",
+   "C": "Semantics",
+   "D": "Syntax"
+  },
+  "correct": "A",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0132",
+  "subject": "history",
+  "topic": "Japan, China, and political-cultural exchange",
+  "question": "Which leader is associated with the unification of Japan under the Tokugawa Shogunate?",
+  "options": {
+   "A": "Tokugawa Ieyasu",
+   "B": "Matteo Ricci",
+   "C": "Xu Guangxi",
+   "D": "Confucius"
+  },
+  "correct": "A",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0241",
+  "subject": "signals",
+  "topic": "LTI systems and convolution",
+  "question": "For a discrete-time LTI system, how is the output y[n] expressed in terms of the input x[k] and impulse response h[n]?",
+  "options": {
+   "A": "y[n] = ∑ₖ x[k]h[k + n]",
+   "B": "y[n] = ∑ₖ x[n]h[k − n]",
+   "C": "y[n] = ∑ₖ x[k]h[n − k]",
+   "D": "y[n] = x[n]h[n]"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0272",
+  "subject": "econ",
+  "topic": "Demand Curves and Elasticity",
+  "question": "Which statement correctly describes perfectly inelastic demand?",
+  "options": {
+   "A": "Quantity demanded always increases when the price increases.",
+   "B": "Quantity demanded falls to zero whenever the price changes at all.",
+   "C": "Quantity demanded changes by the same percentage as price.",
+   "D": "Quantity demanded does not change when the price changes."
+  },
+  "correct": "D",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0169",
+  "subject": "econ",
+  "topic": "Consumer Preferences and Utility",
+  "question": "What does the principle of diminishing marginal utility state?",
+  "options": {
+   "A": "Consumers can never compare two different consumption bundles.",
+   "B": "Consumers receive less additional utility from each successive unit of a good they consume.",
+   "C": "Consumers always prefer a lower indifference curve to a higher one.",
+   "D": "Consumers receive the same amount of utility from every unit of a good."
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0245",
+  "subject": "signals",
+  "topic": "Continuous-time Fourier transform and applications",
+  "question": "If a periodic signal has the Fourier series representation x_T(t)=∑_{k=-∞}^{∞} a_k e^{jkω₀t}, what is its continuous-time Fourier transform?",
+  "options": {
+   "A": "X(jω)=∑_{k=-∞}^{∞} a_k e^{jkω₀ω}",
+   "B": "X(jω)=2π∑_{k=-∞}^{∞} a_k δ(ω−k)",
+   "C": "X(jω)=2π∑_{k=-∞}^{∞} a_k δ(ω−kω₀)",
+   "D": "X(jω)=∑_{k=-∞}^{∞} a_k δ(ω−kω₀)"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0291",
+  "subject": "digital",
+  "topic": "Memory Technologies and Timing",
+  "question": "Why is pipelined synchronous SRAM (SSRAM) well suited for high-speed systems?",
+  "options": {
+   "A": "It can erase and rewrite an entire block at a time",
+   "B": "It registers the data output, allowing memory access in one cycle and data use in the next",
+   "C": "It stores data without power and requires no clock",
+   "D": "It uses a 1-transistor/1-capacitor cell that must be refreshed"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0091",
+  "subject": "music",
+  "topic": "Classical forms and symphonic structure",
+  "question": "Which formal pattern is most commonly associated with the first movement of a classical symphony?",
+  "options": {
+   "A": "Minuet-trio form",
+   "B": "Sonata form (sonata allegro)",
+   "C": "Rondo form",
+   "D": "Variation form"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0149",
+  "subject": "power",
+  "topic": "DC-DC discontinuous conduction and average models",
+  "question": "At the boundary between continuous conduction mode (CCM) and discontinuous conduction mode (DCM), what happens to the inductor current by the time the transistor turns back on?",
+  "options": {
+   "A": "It reverses direction and becomes negative",
+   "B": "It has decreased to zero after releasing all stored energy",
+   "C": "It remains constant at its average value",
+   "D": "It has increased to its maximum value"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0099",
+  "subject": "geo",
+  "topic": "Mantle melting and magma generation",
+  "question": "Which set lists the three mechanisms of mantle melting discussed in the lecture?",
+  "options": {
+   "A": "Decompression, heating, and flux melting",
+   "B": "Weathering, compaction, and burial",
+   "C": "Cooling, crystallization, and erosion",
+   "D": "Convection, sedimentation, and oxidation"
+  },
+  "correct": "A",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0183",
+  "subject": "em",
+  "topic": "Inductance and magnetic energy",
+  "question": "For the very long solenoid described in the lecture, what two quantities are requested in the energy problem?",
+  "options": {
+   "A": "Resistance per meter and power dissipated per meter",
+   "B": "Self-inductance per meter and magnetic energy stored per meter",
+   "C": "Capacitance per meter and electric energy stored per meter",
+   "D": "Magnetic field strength and mutual inductance"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0219",
+  "subject": "em",
+  "topic": "Electromagnetics foundations and units",
+  "question": "Under what condition does a charged particle experience a magnetic force in a magnetic flux density field?",
+  "options": {
+   "A": "When the charge is moving with a velocity that is not parallel or antiparallel to the magnetic field",
+   "B": "Only when the charge is stationary",
+   "C": "Only when the charge is moving parallel to the magnetic field",
+   "D": "Whenever the charge is present, regardless of its motion"
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0246",
+  "subject": "signals",
+  "topic": "Continuous-time Fourier transform and applications",
+  "question": "If a periodic signal has the Fourier series representation x_T(t)=∑_{k=-∞}^{∞} a_k e^{jkω₀t}, what is its continuous-time Fourier transform?",
+  "options": {
+   "A": "X(jω)=∑_{k=-∞}^{∞} a_k e^{jkω₀ω}",
+   "B": "X(jω)=2π∑_{k=-∞}^{∞} a_k δ(ω−k)",
+   "C": "X(jω)=2π∑_{k=-∞}^{∞} a_k δ(ω−kω₀)",
+   "D": "X(jω)=∑_{k=-∞}^{∞} a_k δ(ω−kω₀)"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0052",
+  "subject": "signals",
+  "topic": "LTI systems and convolution",
+  "question": "For a continuous-time LTI system in zero state, which information and operation are sufficient to determine the output?",
+  "options": {
+   "A": "Only the system’s differential equation, without the input",
+   "B": "The initial conditions and multiplication of the input by the impulse response",
+   "C": "The step response and differentiation of the input",
+   "D": "The impulse response and convolution with the input"
+  },
+  "correct": "D",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0158",
+  "subject": "psych",
+  "topic": "Attention and consciousness",
+  "question": "Why is naming the color of printed words more difficult when the word itself conflicts with the print color?",
+  "options": {
+   "A": "Because people cannot attend to visual information and language at the same time",
+   "B": "Because automatic reading interferes with the controlled process of naming the print color",
+   "C": "Because color perception stops working when a word is present",
+   "D": "Because the print color is processed unconsciously and cannot reach awareness"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0361",
+  "subject": "stats",
+  "topic": "Variance and standard deviation",
+  "question": "If a discrete random variable X has Var(X) = 0, what must be true?",
+  "options": {
+   "A": "X takes at least two different values",
+   "B": "X is constant",
+   "C": "X has standard deviation 1",
+   "D": "X has mean 0"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0220",
+  "subject": "em",
+  "topic": "Electromagnetics foundations and units",
+  "question": "Under what condition does a charged particle experience a magnetic force in a magnetic flux density field?",
+  "options": {
+   "A": "When the charge is moving with a velocity that is not parallel or antiparallel to the magnetic field",
+   "B": "Only when the charge is stationary",
+   "C": "Only when the charge is moving parallel to the magnetic field",
+   "D": "Whenever the charge is present, regardless of its motion"
+  },
+  "correct": "A",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0196",
+  "subject": "econ",
+  "topic": "Returns to Scale",
+  "question": "What characterizes constant returns to scale?",
+  "options": {
+   "A": "Increasing all inputs proportionally causes output to increase by the same proportion.",
+   "B": "Increasing all inputs proportionally causes output to increase by a smaller proportion.",
+   "C": "Increasing all inputs proportionally causes output to increase by a greater proportion.",
+   "D": "Increasing one input while holding all other inputs fixed causes output to remain unchanged."
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0100",
+  "subject": "geo",
+  "topic": "Mantle melting and magma generation",
+  "question": "Which set lists the three mechanisms of mantle melting discussed in the lecture?",
+  "options": {
+   "A": "Decompression, heating, and flux melting",
+   "B": "Weathering, compaction, and burial",
+   "C": "Cooling, crystallization, and erosion",
+   "D": "Convection, sedimentation, and oxidation"
+  },
+  "correct": "A",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0331",
+  "subject": "em",
+  "topic": "Conductors, dielectrics, and capacitance",
+  "question": "What does the dielectric strength of a material represent?",
+  "options": {
+   "A": "The capacitance per unit area of the material",
+   "B": "The largest electric-field magnitude the material can sustain without breakdown",
+   "C": "The electric-field magnitude produced by free space",
+   "D": "The ratio of polarization to electric field in every material"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0024",
+  "subject": "music",
+  "topic": "Musical elements and texture",
+  "question": "What does musical texture describe?",
+  "options": {
+   "A": "The large-scale organization of repeated or contrasting sections",
+   "B": "How the various musical parts intertwine",
+   "C": "The speed at which a piece is performed",
+   "D": "The volume of a musical performance"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0163",
+  "subject": "psych",
+  "topic": "Attention and consciousness",
+  "question": "Which statement best reflects the relationship between attention and conscious awareness?",
+  "options": {
+   "A": "We often attend to more or less than we realize.",
+   "B": "Attention and consciousness are completely unrelated.",
+   "C": "We can attend only to information that we consciously notice.",
+   "D": "We always consciously realize everything we attend to."
+  },
+  "correct": "A",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0383",
+  "subject": "chem",
+  "topic": "Electromagnetic waves and interference",
+  "question": "For electromagnetic radiation, which relationship between wavelength (λ), frequency (ν), and speed of light (c) is correct?",
+  "options": {
+   "A": "c = λ/ν",
+   "B": "c = λν",
+   "C": "c = ν/λ",
+   "D": "c = λ + ν"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0280",
+  "subject": "psych",
+  "topic": "Perception, memory, and cognitive biases",
+  "question": "For a group of 30 people, what is the approximate probability that at least two people share the exact same birthday?",
+  "options": {
+   "A": "50%",
+   "B": "70%",
+   "C": "90%",
+   "D": "30%"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ }
+]

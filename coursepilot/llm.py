@@ -43,13 +43,17 @@ class Meter:
     tokens_in: int = 0
     tokens_out: int = 0
     by_purpose: dict[str, int] = field(default_factory=dict)
+    tokens_by_purpose: dict[str, int] = field(default_factory=dict)   # input + output tokens per call purpose
+    tokens_cached: int = 0                                           # input tokens served from the provider's prompt cache
 
-    def record(self, purpose: str, seconds: float, tokens_in: int = 0, tokens_out: int = 0):
+    def record(self, purpose: str, seconds: float, tokens_in: int = 0, tokens_out: int = 0, cached: int = 0):
         self.calls += 1
         self.seconds += seconds
         self.tokens_in += tokens_in
         self.tokens_out += tokens_out
+        self.tokens_cached += cached
         self.by_purpose[purpose] = self.by_purpose.get(purpose, 0) + 1
+        self.tokens_by_purpose[purpose] = self.tokens_by_purpose.get(purpose, 0) + tokens_in + tokens_out
 
 
 class LLMError(Exception):
@@ -82,10 +86,13 @@ class BaseLLM:
     def _raw(self, system: str, user: str) -> tuple[str, int, int]:
         raise NotImplementedError
 
+    last_cached: int = 0   # cached input tokens of the most recent call (providers that report it)
+
     def json_call(self, system: str, user: str, purpose: str = "other") -> dict:
         t0 = time.time()
+        self.last_cached = 0
         text, tin, tout = self._raw(system, user)
-        self.meter.record(purpose, time.time() - t0, tin, tout)
+        self.meter.record(purpose, time.time() - t0, tin, tout, self.last_cached)
         if self.trace is not None:   # eval harness: keep every call for failure tracing
             self.trace.append({"purpose": purpose, "user": user, "raw": text, "tokens_in": tin, "tokens_out": tout,
                                "seconds": round(time.time() - t0, 3)})
@@ -116,6 +123,8 @@ class OpenAILLM(BaseLLM):
         except Exception as e:
             raise LLMError(f"OpenAI call failed: {e}") from e
         u = getattr(resp, "usage", None)
+        details = getattr(u, "input_tokens_details", None)
+        self.last_cached = getattr(details, "cached_tokens", 0) or 0
         return resp.output_text, getattr(u, "input_tokens", 0) or 0, getattr(u, "output_tokens", 0) or 0
 
 

@@ -57,6 +57,7 @@ class SessionState:
     questions: dict[str, Question] = field(default_factory=dict)
     _attempts: list[Attempt] = field(default_factory=list)
     activities: list[ActivityRecord] = field(default_factory=list)
+    misconceptions: list[dict] = field(default_factory=list)   # learner model: suspected/confirmed/resolved confusions
 
     # -- read-only views -------------------------------------------------
     @property
@@ -91,6 +92,24 @@ class SessionState:
     def record_activity(self, rec: ActivityRecord):
         self.activities.append(rec)
 
+    def find_misconception(self, topic: str, confused_with: str) -> dict | None:
+        from .text import same_concept
+        return next((m for m in self.misconceptions
+                     if m["topic"] == topic and same_concept(m["confused_with"], confused_with)), None)
+
+    def note_misconception(self, topic: str, confused_with: str, status: str, question_id: str, event: str) -> dict:
+        """Update the learner model. status: suspected | confirmed | resolved."""
+        m = self.find_misconception(topic, confused_with)
+        if m is None:
+            m = {"topic": topic, "confused_with": confused_with, "status": status, "times_seen": 0, "history": []}
+            self.misconceptions.append(m)
+        if status in ("suspected", "confirmed"):
+            m["times_seen"] += 1
+        if not (m["status"] == "confirmed" and status == "suspected"):   # a confirmed belief is not downgraded
+            m["status"] = status
+        m["history"].append({"question_id": question_id, "event": event})
+        return m
+
     # -- summary ---------------------------------------------------------
     def summary(self, citation_of=lambda cid: cid) -> dict:
         n = len(self._attempts)
@@ -109,6 +128,7 @@ class SessionState:
             "review_topics": [t.topic for t in review],
             "review_sources": {k: sorted(v) for k, v in sources.items()},
             "activities": [r.__dict__ for r in self.activities],
+            "misconceptions": [dict(m) for m in self.misconceptions],
         }
 
     # -- persistence (prototype only; local JSON) ------------------------
@@ -116,7 +136,8 @@ class SessionState:
         return {"topics": {k: v.to_dict() for k, v in self.topics.items()},
                 "questions": {k: v.to_dict() for k, v in self.questions.items()},
                 "attempts": [a.to_dict() for a in self._attempts],
-                "activities": [r.__dict__ for r in self.activities]}
+                "activities": [r.__dict__ for r in self.activities],
+                "misconceptions": self.misconceptions}
 
     @classmethod
     def from_dict(cls, d: dict) -> "SessionState":
@@ -124,6 +145,7 @@ class SessionState:
                 questions={k: Question.from_dict(v) for k, v in d.get("questions", {}).items()})
         s._attempts = [Attempt.from_dict(a) for a in d.get("attempts", [])]
         s.activities = [ActivityRecord(**r) for r in d.get("activities", [])]
+        s.misconceptions = list(d.get("misconceptions", []))
         return s
 
     def save(self, path: str | Path):

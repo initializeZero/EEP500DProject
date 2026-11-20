@@ -1,0 +1,1850 @@
+[
+ {
+  "item_id": "i0337",
+  "subject": "ling",
+  "topic": "Vowel Space and English Vowels",
+  "question": "In the English vowel space presented in the lecture, how is [i] in “he’d” classified?",
+  "options": {
+   "A": "High back vowel",
+   "B": "Mid back vowel",
+   "C": "Low front vowel",
+   "D": "High front vowel"
+  },
+  "correct": "D",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0043",
+  "subject": "em",
+  "topic": "Inductance and magnetic energy",
+  "question": "What is the definition of the self-inductance of a conducting structure?",
+  "options": {
+   "A": "The ratio of current to magnetic flux linkage in another circuit",
+   "B": "The magnetic field strength divided by the cross-sectional area of the solenoid",
+   "C": "The total magnetic flux divided by the number of turns in a coil",
+   "D": "The ratio of magnetic flux linkage to the current flowing through the structure"
+  },
+  "correct": "D",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0172",
+  "subject": "microelectronics",
+  "topic": "Pseudo-NMOS logic circuits",
+  "question": "In a pseudo-NMOS logic gate, when does the gate dissipate static power?",
+  "options": {
+   "A": "Never, because the PMOS pull-up is permanently off",
+   "B": "Only when the output is high",
+   "C": "Only when the output is low",
+   "D": "During every input transition"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0351",
+  "subject": "microelectronics",
+  "topic": "MOS amplifier configurations",
+  "question": "Which combination of characteristics best describes a discrete common-source (CS) MOS amplifier?",
+  "options": {
+   "A": "High input resistance, negative gain, and zero output resistance",
+   "B": "Low input resistance, high gain, and moderate-to-high output resistance",
+   "C": "Low input resistance, unity gain, and zero output resistance",
+   "D": "High input resistance, high gain, and moderate-to-high output resistance"
+  },
+  "correct": "D",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0303",
+  "subject": "microelectronics",
+  "topic": "BJT amplifier biasing",
+  "question": "Which BJT amplifier biasing method uses a resistor connected from the collector to the base to provide feedback?",
+  "options": {
+   "A": "Two-power-supply version of the classical bias arrangement",
+   "B": "Collector-to-base feedback-resistor biasing",
+   "C": "Constant-current-source biasing",
+   "D": "Voltage-divider (four-resistor) biasing"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0148",
+  "subject": "signals",
+  "topic": "Elementary continuous- and discrete-time signals",
+  "question": "Under what condition is the discrete-time complex exponential x[n] = e^{j\\omega_0 n} periodic?",
+  "options": {
+   "A": "When 2\\pi/\\omega_0 is an irrational number",
+   "B": "Only when \\omega_0 = 0",
+   "C": "Only when \\omega_0 is a positive integer",
+   "D": "When 2\\pi/\\omega_0 is a rational number"
+  },
+  "correct": "D",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0368",
+  "subject": "psych",
+  "topic": "Attention and consciousness",
+  "question": "Which description best matches controlled (top-down) attention?",
+  "options": {
+   "A": "Processing that requires no allocation of attention",
+   "B": "Conscious, effortful, selective processing guided by a goal",
+   "C": "Unconscious and easy processing driven by a stimulus",
+   "D": "Automatic detection of all objects in a scene"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0130",
+  "subject": "em",
+  "topic": "Plane-wave propagation and polarization",
+  "question": "For a fixed position z, which condition ensures that the electric field of a plane wave is linearly polarized?",
+  "options": {
+   "A": "The x- and y-directed components are in phase or differ in phase by nπ",
+   "B": "The x- and y-directed components always differ in phase by π/2",
+   "C": "The electric-field amplitude must be zero in both transverse directions",
+   "D": "The wave must propagate in the x direction"
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0097",
+  "subject": "econ",
+  "topic": "Consumer Preferences and Utility",
+  "question": "Which assumption means that, when comparing any two bundles of goods, a consumer can state a preference for one bundle, prefer the other, or be indifferent between them?",
+  "options": {
+   "A": "Transitivity",
+   "B": "Diminishing marginal utility",
+   "C": "Completeness",
+   "D": "Non-satiation"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0244",
+  "subject": "chem",
+  "topic": "Nuclear atom and atomic structure",
+  "question": "What did Rutherford’s alpha-particle scattering experiment indicate about the structure of the atom?",
+  "options": {
+   "A": "Most of the atom’s mass is concentrated in a very small, positively charged nucleus.",
+   "B": "Most alpha particles bounce back because atoms are completely solid.",
+   "C": "The atom’s mass is spread uniformly throughout its entire volume.",
+   "D": "Electrons are concentrated in a small, positively charged nucleus."
+  },
+  "correct": "A",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0110",
+  "subject": "ling",
+  "topic": "Lexicon, Morphemes, and Word Structure",
+  "question": "What is morphology primarily the study of?",
+  "options": {
+   "A": "The sounds and meanings stored for individual words in the lexicon",
+   "B": "The historical changes in pronunciation across languages",
+   "C": "The classification of words as nouns, verbs, or adjectives",
+   "D": "The rules governing variability in affixes and how they combine with other parts"
+  },
+  "correct": "D",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0138",
+  "subject": "ling",
+  "topic": "Semantics and Pronoun Interpretation",
+  "question": "Which sentence places the pronoun before the named individual it may refer to?",
+  "options": {
+   "A": "After she came to MIT, Susan was happy.",
+   "B": "She thinks that Susan is smart.",
+   "C": "Susan thinks that she is smart.",
+   "D": "After Susan came to MIT, she was happy."
+  },
+  "correct": "A",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0350",
+  "subject": "microelectronics",
+  "topic": "MOS amplifier configurations",
+  "question": "Which combination of characteristics best describes a discrete common-source (CS) MOS amplifier?",
+  "options": {
+   "A": "High input resistance, negative gain, and zero output resistance",
+   "B": "Low input resistance, high gain, and moderate-to-high output resistance",
+   "C": "Low input resistance, unity gain, and zero output resistance",
+   "D": "High input resistance, high gain, and moderate-to-high output resistance"
+  },
+  "correct": "D",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0173",
+  "subject": "microelectronics",
+  "topic": "Pseudo-NMOS logic circuits",
+  "question": "In a pseudo-NMOS logic gate, when does the gate dissipate static power?",
+  "options": {
+   "A": "Never, because the PMOS pull-up is permanently off",
+   "B": "Only when the output is high",
+   "C": "Only when the output is low",
+   "D": "During every input transition"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0390",
+  "subject": "econ",
+  "topic": "Demand Curves and Elasticity",
+  "question": "What does the price elasticity of demand measure?",
+  "options": {
+   "A": "The change in utility caused by a change in price",
+   "B": "The percentage change in quantity demanded divided by the percentage change in price",
+   "C": "The percentage change in income divided by the percentage change in consumption",
+   "D": "The percentage change in price divided by the percentage change in income"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0174",
+  "subject": "microelectronics",
+  "topic": "Pseudo-NMOS logic circuits",
+  "question": "In a pseudo-NMOS logic gate, when does the gate dissipate static power?",
+  "options": {
+   "A": "Never, because the PMOS pull-up is permanently off",
+   "B": "Only when the output is high",
+   "C": "Only when the output is low",
+   "D": "During every input transition"
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0194",
+  "subject": "music",
+  "topic": "Baroque instrumental music",
+  "question": "Which feature is most characteristic of the Baroque concerto as described in the lecture?",
+  "options": {
+   "A": "Exclusive use of unaccompanied vocal melodies",
+   "B": "Alternation or contrast between solo instruments and the full ensemble (ripieno)",
+   "C": "Avoidance of recurring themes and refrains",
+   "D": "Use of only one unchanging musical texture"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0003",
+  "subject": "geo",
+  "topic": "Magma evolution and magmatic rock textures",
+  "question": "What is the basic effect of crystal fractionation on a magma?",
+  "options": {
+   "A": "The magma immediately erupts without undergoing cooling",
+   "B": "Early-formed crystals separate from the liquid, causing the remaining magma to change composition",
+   "C": "The entire magma remains chemically uniform as it cools",
+   "D": "Water is added to the magma, preventing any crystals from forming"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0109",
+  "subject": "ling",
+  "topic": "Lexicon, Morphemes, and Word Structure",
+  "question": "What is morphology primarily the study of?",
+  "options": {
+   "A": "The sounds and meanings stored for individual words in the lexicon",
+   "B": "The historical changes in pronunciation across languages",
+   "C": "The classification of words as nouns, verbs, or adjectives",
+   "D": "The rules governing variability in affixes and how they combine with other parts"
+  },
+  "correct": "D",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0216",
+  "subject": "stats",
+  "topic": "Independence and Bayes theorem",
+  "question": "What does Bayes’ theorem allow you to find?",
+  "options": {
+   "A": "The probability that two events are independent without knowing any probabilities",
+   "B": "The probability of an event without considering any conditions",
+   "C": "The conditional probability P(A|B) from P(B|A) and related probabilities",
+   "D": "The total number of possible outcomes in an experiment"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0038",
+  "subject": "stats",
+  "topic": "Probability rules and sample-space modeling",
+  "question": "If an event A has probability 0.7, what is the probability of its complement Aᶜ?",
+  "options": {
+   "A": "0.7",
+   "B": "1.7",
+   "C": "0.3",
+   "D": "1.0"
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0382",
+  "subject": "digital",
+  "topic": "Processor Microarchitecture and Control",
+  "question": "According to the processor microarchitecture, on which clock edge do processor actions such as loading registers occur?",
+  "options": {
+   "A": "Both edges simultaneously",
+   "B": "Only when RESET is asserted",
+   "C": "The falling edge",
+   "D": "The rising edge"
+  },
+  "correct": "D",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0358",
+  "subject": "digital",
+  "topic": "Processor Microarchitecture and Control",
+  "question": "According to the processor microarchitecture, when does the control unit change its control lines?",
+  "options": {
+   "A": "Whenever the ALU produces a result",
+   "B": "On the rising edge of the clock",
+   "C": "On the falling edge of the clock",
+   "D": "Only during processor reset"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0202",
+  "subject": "power",
+  "topic": "DC-DC converter fundamentals and basic topologies",
+  "question": "Which statement correctly describes the switching power-pole in a DC-DC converter?",
+  "options": {
+   "A": "The switching signal q determines only the load resistance and not the converter voltage.",
+   "B": "The switching signal q prevents the inductor current from changing.",
+   "C": "The switching signal q maintains a constant voltage across the inductor at all times.",
+   "D": "The switching signal q turns the transistor on and off, causing the voltage to change."
+  },
+  "correct": "D",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0225",
+  "subject": "power",
+  "topic": "Transformers and transformer modeling",
+  "question": "For an ideal transformer with a load connected to the secondary, how is the primary current represented?",
+  "options": {
+   "A": "As the sum of the magnetizing current and the reflected secondary load current",
+   "B": "As only the secondary current multiplied by the turns ratio",
+   "C": "As the difference between the magnetizing current and the secondary load current",
+   "D": "As the magnetizing current only, independent of the secondary load"
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0268",
+  "subject": "ling",
+  "topic": "Word Classes, Morphological Typology, and Universals",
+  "question": "How are isolating languages characterized in terms of their morphemes?",
+  "options": {
+   "A": "They require all morphemes to be suffixes",
+   "B": "They have few bound morphemes",
+   "C": "They contain only derivational morphemes",
+   "D": "They combine many morphemes into single words"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0329",
+  "subject": "power",
+  "topic": "Single-phase and three-phase diode rectifiers",
+  "question": "In a single-phase diode-bridge rectifier with a DC-link capacitor, what is the primary function of the capacitor?",
+  "options": {
+   "A": "To convert the DC output back into AC",
+   "B": "To smooth the output-voltage ripple",
+   "C": "To force all four diodes to conduct continuously",
+   "D": "To increase the AC source frequency"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0313",
+  "subject": "signals",
+  "topic": "Signal energy, power, and properties",
+  "question": "For the signal x(t) = e^{2jt}, which statement is correct?",
+  "options": {
+   "A": "It is a power signal with positive average power and infinite energy.",
+   "B": "It is an energy signal with finite energy and zero average power.",
+   "C": "It is both an energy signal and a power signal with finite energy.",
+   "D": "It is neither an energy signal nor a power signal."
+  },
+  "correct": "A",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0342",
+  "subject": "digital",
+  "topic": "Instruction Fetch and Interrupts",
+  "question": "Why do interrupts improve processor utilization during input/output operations?",
+  "options": {
+   "A": "They prevent all I/O operations from producing errors",
+   "B": "They allow the processor to avoid waiting idly for slower I/O devices",
+   "C": "They increase the speed of I/O devices to match the processor",
+   "D": "They eliminate the need for the processor to execute instructions"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0277",
+  "subject": "ling",
+  "topic": "Semantics and Pronoun Interpretation",
+  "question": "Which sentence places the pronoun after the named individual it may refer to?",
+  "options": {
+   "A": "Who did Biden ask to see him?",
+   "B": "She thinks that Susan is smart.",
+   "C": "After Susan came to MIT, she was happy.",
+   "D": "After she came to MIT, Susan was happy."
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0381",
+  "subject": "digital",
+  "topic": "Processor Microarchitecture and Control",
+  "question": "According to the processor microarchitecture, on which clock edge do processor actions such as loading registers occur?",
+  "options": {
+   "A": "Both edges simultaneously",
+   "B": "Only when RESET is asserted",
+   "C": "The falling edge",
+   "D": "The rising edge"
+  },
+  "correct": "D",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0377",
+  "subject": "power",
+  "topic": "Transformers and transformer modeling",
+  "question": "Which transformer test is used to estimate winding resistance and leakage inductance?",
+  "options": {
+   "A": "Short-circuit test",
+   "B": "No-load voltage-ratio test",
+   "C": "Polarity test",
+   "D": "Open-circuit test"
+  },
+  "correct": "A",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0071",
+  "subject": "psych",
+  "topic": "Psychology and mental-world construction",
+  "question": "What is a central objective of psychology according to the lecture?",
+  "options": {
+   "A": "The measurement of weather and environmental change",
+   "B": "The classification of all physical illnesses",
+   "C": "The study of only brain anatomy",
+   "D": "The scientific study of human nature, mind, and behavior"
+  },
+  "correct": "D",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0270",
+  "subject": "ling",
+  "topic": "Word Classes, Morphological Typology, and Universals",
+  "question": "How are isolating languages characterized in terms of their morphemes?",
+  "options": {
+   "A": "They require all morphemes to be suffixes",
+   "B": "They have few bound morphemes",
+   "C": "They contain only derivational morphemes",
+   "D": "They combine many morphemes into single words"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0365",
+  "subject": "econ",
+  "topic": "Microeconomics and Market Economies",
+  "question": "What characterizes a capitalistic market economy?",
+  "options": {
+   "A": "Consumers and producers must follow a single centrally determined price",
+   "B": "The government controls all production and allocation decisions",
+   "C": "Individuals and firms decide what to produce and consume, with limited government restrictions",
+   "D": "Individuals make economic decisions without facing scarcity"
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0070",
+  "subject": "psych",
+  "topic": "Psychology and mental-world construction",
+  "question": "What is a central objective of psychology according to the lecture?",
+  "options": {
+   "A": "The measurement of weather and environmental change",
+   "B": "The classification of all physical illnesses",
+   "C": "The study of only brain anatomy",
+   "D": "The scientific study of human nature, mind, and behavior"
+  },
+  "correct": "D",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0160",
+  "subject": "digital",
+  "topic": "Instruction Fetch and Interrupts",
+  "question": "What is the main purpose of interrupts in a processor?",
+  "options": {
+   "A": "To improve processor utilization by interrupting normal sequencing when slower I/O devices require attention",
+   "B": "To force every instruction to perform a branching operation",
+   "C": "To increment the program counter after every instruction fetch",
+   "D": "To ensure the processor always waits for an I/O device before executing another instruction"
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0022",
+  "subject": "psych",
+  "topic": "Language lateralization and split-brain research",
+  "question": "What is Broca’s aphasia?",
+  "options": {
+   "A": "An inability to understand speech despite fluent speaking ability",
+   "B": "A condition in which both hemispheres cannot communicate",
+   "C": "An inability to speak despite intact vocal mechanisms and normal comprehension",
+   "D": "A complete loss of vision in the right visual field"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0321",
+  "subject": "music",
+  "topic": "Classical style and historical context",
+  "question": "The Classical revival in the arts and architecture was primarily a reaction against which earlier style?",
+  "options": {
+   "A": "The Medieval Gothic style’s emphasis on verticality",
+   "B": "The Romantic style’s emotional intensity",
+   "C": "The Baroque style’s extravagance and exuberance",
+   "D": "The Renaissance style’s interest in ancient models"
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0139",
+  "subject": "ling",
+  "topic": "Semantics and Pronoun Interpretation",
+  "question": "Which sentence places the pronoun before the named individual it may refer to?",
+  "options": {
+   "A": "After she came to MIT, Susan was happy.",
+   "B": "She thinks that Susan is smart.",
+   "C": "Susan thinks that she is smart.",
+   "D": "After Susan came to MIT, she was happy."
+  },
+  "correct": "A",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0263",
+  "subject": "music",
+  "topic": "Medieval sacred music",
+  "question": "Why was medieval Catholic chant among the earliest Western music to be notated, collected, and preserved?",
+  "options": {
+   "A": "It was written mainly to accompany instrumental dances.",
+   "B": "It used a regular pulse that made notation easy.",
+   "C": "It was primarily performed by wandering secular minstrels.",
+   "D": "Its liturgical function within the Catholic Church encouraged its codification."
+  },
+  "correct": "D",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0048",
+  "subject": "geo",
+  "topic": "Mantle melting and magma generation",
+  "question": "What does the hydrous solidus represent in the context of mantle melting?",
+  "options": {
+   "A": "The temperature at which magma erupts at Earth’s surface",
+   "B": "The pressure at which completely molten mantle crystallizes",
+   "C": "The temperature at which water-saturated mantle begins to melt",
+   "D": "The temperature at which dry mantle becomes completely liquid"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0030",
+  "subject": "history",
+  "topic": "Religious reformations and Christianity in East Asia",
+  "question": "Which Jesuit missionary is associated with the Jesuits in Macao in 1582?",
+  "options": {
+   "A": "Martin Luther",
+   "B": "Desiderius Erasmus",
+   "C": "Albrecht Dürer",
+   "D": "Matteo Ricci"
+  },
+  "correct": "D",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0261",
+  "subject": "music",
+  "topic": "Medieval sacred music",
+  "question": "Why was medieval Catholic chant among the earliest Western music to be notated, collected, and preserved?",
+  "options": {
+   "A": "It was written mainly to accompany instrumental dances.",
+   "B": "It used a regular pulse that made notation easy.",
+   "C": "It was primarily performed by wandering secular minstrels.",
+   "D": "Its liturgical function within the Catholic Church encouraged its codification."
+  },
+  "correct": "D",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0180",
+  "subject": "em",
+  "topic": "Microstrip and lossless lines",
+  "question": "Which condition defines a lossless transmission line, and what is the resulting nature of its characteristic impedance?",
+  "options": {
+   "A": "Perfect conductors and a lossless dielectric, giving R′ = G′ = 0 and a real characteristic impedance",
+   "B": "Finite-conductivity conductors and a lossy dielectric, giving a complex characteristic impedance",
+   "C": "Finite-conductivity conductors and a lossless dielectric, giving R′ > 0 but G′ = 0 and a complex characteristic impedance",
+   "D": "Perfect conductors and a lossy dielectric, giving R′ = 0 but G′ > 0 and a purely imaginary characteristic impedance"
+  },
+  "correct": "A",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0055",
+  "subject": "microelectronics",
+  "topic": "Pass-transistor logic circuits",
+  "question": "Which transistor configurations can be used to implement the switches in pass-transistor logic circuits?",
+  "options": {
+   "A": "A single PMOS transistor only",
+   "B": "A single NMOS transistor or a complementary CMOS transmission gate",
+   "C": "A bipolar junction transistor paired with a diode",
+   "D": "Two NMOS transistors connected in parallel only"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0111",
+  "subject": "ling",
+  "topic": "Lexicon, Morphemes, and Word Structure",
+  "question": "What is morphology primarily the study of?",
+  "options": {
+   "A": "The sounds and meanings stored for individual words in the lexicon",
+   "B": "The historical changes in pronunciation across languages",
+   "C": "The classification of words as nouns, verbs, or adjectives",
+   "D": "The rules governing variability in affixes and how they combine with other parts"
+  },
+  "correct": "D",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0234",
+  "subject": "psych",
+  "topic": "Psychology and mental-world construction",
+  "question": "Which of the following is one aspect of human experience studied in introductory psychology according to the lecture?",
+  "options": {
+   "A": "How we remember",
+   "B": "How planets form",
+   "C": "How mountains erode",
+   "D": "How stars produce light"
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0147",
+  "subject": "signals",
+  "topic": "Elementary continuous- and discrete-time signals",
+  "question": "Under what condition is the discrete-time complex exponential x[n] = e^{j\\omega_0 n} periodic?",
+  "options": {
+   "A": "When 2\\pi/\\omega_0 is an irrational number",
+   "B": "Only when \\omega_0 = 0",
+   "C": "Only when \\omega_0 is a positive integer",
+   "D": "When 2\\pi/\\omega_0 is a rational number"
+  },
+  "correct": "D",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0083",
+  "subject": "digital",
+  "topic": "Memory Organization and Capacity",
+  "question": "A memory organized as 256 K × 4-bit has how many address bits and how many data bits?",
+  "options": {
+   "A": "20 address bits and 4 data bits",
+   "B": "8 address bits and 18 data bits",
+   "C": "18 address bits and 8 data bits",
+   "D": "18 address bits and 4 data bits"
+  },
+  "correct": "D",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0188",
+  "subject": "psych",
+  "topic": "Classical conditioning",
+  "question": "In Pavlov’s classical conditioning example, which pairing correctly identifies the unconditioned stimulus (UCS) and unconditioned response (UCR)?",
+  "options": {
+   "A": "Salivating is the UCS, and food is the UCR.",
+   "B": "The bell is the UCS, and food is the UCR.",
+   "C": "Food is the UCS, and salivating to food is the UCR.",
+   "D": "The bell is the UCS, and salivating to the bell is the UCR."
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0279",
+  "subject": "ling",
+  "topic": "Semantics and Pronoun Interpretation",
+  "question": "Which sentence places the pronoun after the named individual it may refer to?",
+  "options": {
+   "A": "Who did Biden ask to see him?",
+   "B": "She thinks that Susan is smart.",
+   "C": "After Susan came to MIT, she was happy.",
+   "D": "After she came to MIT, Susan was happy."
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0278",
+  "subject": "ling",
+  "topic": "Semantics and Pronoun Interpretation",
+  "question": "Which sentence places the pronoun after the named individual it may refer to?",
+  "options": {
+   "A": "Who did Biden ask to see him?",
+   "B": "She thinks that Susan is smart.",
+   "C": "After Susan came to MIT, she was happy.",
+   "D": "After she came to MIT, Susan was happy."
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0398",
+  "subject": "geo",
+  "topic": "Mineral chemistry and classification",
+  "question": "What are the principal building blocks of silicate minerals?",
+  "options": {
+   "A": "O²⁻ ions alone",
+   "B": "CO₃²⁻ triangles",
+   "C": "SiO₄⁴⁻ tetrahedra",
+   "D": "SO₄²⁻ tetrahedra"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0069",
+  "subject": "psych",
+  "topic": "Psychology and mental-world construction",
+  "question": "What is a central objective of psychology according to the lecture?",
+  "options": {
+   "A": "The measurement of weather and environmental change",
+   "B": "The classification of all physical illnesses",
+   "C": "The study of only brain anatomy",
+   "D": "The scientific study of human nature, mind, and behavior"
+  },
+  "correct": "D",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0287",
+  "subject": "chem",
+  "topic": "Photoelectric effect and photon energy",
+  "question": "According to Einstein’s explanation of the photoelectric effect, what is the energy of a photon?",
+  "options": {
+   "A": "E = hν",
+   "B": "E = h + ν",
+   "C": "E = h/ν",
+   "D": "E = ν/h"
+  },
+  "correct": "A",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0335",
+  "subject": "ling",
+  "topic": "Vowel Space and English Vowels",
+  "question": "In the English vowel space presented in the lecture, how is [i] in “he’d” classified?",
+  "options": {
+   "A": "High back vowel",
+   "B": "Mid back vowel",
+   "C": "Low front vowel",
+   "D": "High front vowel"
+  },
+  "correct": "D",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0254",
+  "subject": "history",
+  "topic": "Iberian expansion in the Americas",
+  "question": "The lecture characterizes Iberian contact and conflict in the Americas as taking place primarily during which century?",
+  "options": {
+   "A": "The 18th century",
+   "B": "The 16th century",
+   "C": "The 15th century",
+   "D": "The 14th century"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0255",
+  "subject": "history",
+  "topic": "Iberian expansion in the Americas",
+  "question": "The lecture characterizes Iberian contact and conflict in the Americas as taking place primarily during which century?",
+  "options": {
+   "A": "The 18th century",
+   "B": "The 16th century",
+   "C": "The 15th century",
+   "D": "The 14th century"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0256",
+  "subject": "history",
+  "topic": "Iberian expansion in the Americas",
+  "question": "The lecture characterizes Iberian contact and conflict in the Americas as taking place primarily during which century?",
+  "options": {
+   "A": "The 18th century",
+   "B": "The 16th century",
+   "C": "The 15th century",
+   "D": "The 14th century"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0031",
+  "subject": "history",
+  "topic": "Religious reformations and Christianity in East Asia",
+  "question": "Which Jesuit missionary is associated with the Jesuits in Macao in 1582?",
+  "options": {
+   "A": "Martin Luther",
+   "B": "Desiderius Erasmus",
+   "C": "Albrecht Dürer",
+   "D": "Matteo Ricci"
+  },
+  "correct": "D",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0286",
+  "subject": "chem",
+  "topic": "Photoelectric effect and photon energy",
+  "question": "According to Einstein’s explanation of the photoelectric effect, what is the energy of a photon?",
+  "options": {
+   "A": "E = hν",
+   "B": "E = h + ν",
+   "C": "E = h/ν",
+   "D": "E = ν/h"
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0008",
+  "subject": "psych",
+  "topic": "Neural organization of vision",
+  "question": "Which part of the visual cortex primarily receives information from the left visual field?",
+  "options": {
+   "A": "Both visual cortices equally",
+   "B": "The parietal cortex only",
+   "C": "The right (contralateral) visual cortex",
+   "D": "The left (ipsilateral) visual cortex"
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0015",
+  "subject": "stats",
+  "topic": "Discrete random variables",
+  "question": "For a discrete random variable X, what does its probability mass function p(a) represent?",
+  "options": {
+   "A": "The probability that X equals a",
+   "B": "The cumulative probability of all possible values of X",
+   "C": "The probability that X is less than or equal to a",
+   "D": "The numerical value assigned to each outcome by X"
+  },
+  "correct": "A",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0251",
+  "subject": "em",
+  "topic": "Gauss law and electric potential",
+  "question": "According to Gauss’s law, what does the total electric flux through a closed surface equal?",
+  "options": {
+   "A": "The electric potential at the center of the surface",
+   "B": "The charge enclosed by the surface",
+   "C": "The volume charge density at every point on the surface",
+   "D": "The total charge outside the surface"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0218",
+  "subject": "stats",
+  "topic": "Independence and Bayes theorem",
+  "question": "What does Bayes’ theorem allow you to find?",
+  "options": {
+   "A": "The probability that two events are independent without knowing any probabilities",
+   "B": "The probability of an event without considering any conditions",
+   "C": "The conditional probability P(A|B) from P(B|A) and related probabilities",
+   "D": "The total number of possible outcomes in an experiment"
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0400",
+  "subject": "geo",
+  "topic": "Mineral chemistry and classification",
+  "question": "What are the principal building blocks of silicate minerals?",
+  "options": {
+   "A": "O²⁻ ions alone",
+   "B": "CO₃²⁻ triangles",
+   "C": "SiO₄⁴⁻ tetrahedra",
+   "D": "SO₄²⁻ tetrahedra"
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0062",
+  "subject": "microelectronics",
+  "topic": "Discrete BJT amplifiers",
+  "question": "Which BJT amplifier configuration is also called the emitter follower?",
+  "options": {
+   "A": "Voltage-divider amplifier",
+   "B": "Common-collector (CC) amplifier",
+   "C": "Common-emitter (CE) amplifier",
+   "D": "Common-base (CB) amplifier"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0050",
+  "subject": "geo",
+  "topic": "Mantle melting and magma generation",
+  "question": "What does the hydrous solidus represent in the context of mantle melting?",
+  "options": {
+   "A": "The temperature at which magma erupts at Earth’s surface",
+   "B": "The pressure at which completely molten mantle crystallizes",
+   "C": "The temperature at which water-saturated mantle begins to melt",
+   "D": "The temperature at which dry mantle becomes completely liquid"
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0064",
+  "subject": "microelectronics",
+  "topic": "Discrete BJT amplifiers",
+  "question": "Which BJT amplifier configuration is also called the emitter follower?",
+  "options": {
+   "A": "Voltage-divider amplifier",
+   "B": "Common-collector (CC) amplifier",
+   "C": "Common-emitter (CE) amplifier",
+   "D": "Common-base (CB) amplifier"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0137",
+  "subject": "ling",
+  "topic": "Semantics and Pronoun Interpretation",
+  "question": "Which sentence places the pronoun before the named individual it may refer to?",
+  "options": {
+   "A": "After she came to MIT, Susan was happy.",
+   "B": "She thinks that Susan is smart.",
+   "C": "Susan thinks that she is smart.",
+   "D": "After Susan came to MIT, she was happy."
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0078",
+  "subject": "chem",
+  "topic": "Schrödinger equation and quantum states",
+  "question": "What does solving the Schrödinger equation allow scientists to determine for an electron in an atom?",
+  "options": {
+   "A": "The number of protons in the nucleus",
+   "B": "Its wavefunction or orbital and its binding energy",
+   "C": "Only the temperature of the atom",
+   "D": "Its exact classical trajectory and velocity at every moment"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0102",
+  "subject": "econ",
+  "topic": "Budget Constraints and Consumer Choice",
+  "question": "What is the consumer’s objective in a constrained choice problem?",
+  "options": {
+   "A": "To maximize income regardless of preferences",
+   "B": "To minimize the prices of both goods",
+   "C": "To consume equal amounts of the two goods",
+   "D": "To maximize utility subject to the budget constraint"
+  },
+  "correct": "D",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0391",
+  "subject": "econ",
+  "topic": "Demand Curves and Elasticity",
+  "question": "What does the price elasticity of demand measure?",
+  "options": {
+   "A": "The change in utility caused by a change in price",
+   "B": "The percentage change in quantity demanded divided by the percentage change in price",
+   "C": "The percentage change in income divided by the percentage change in consumption",
+   "D": "The percentage change in price divided by the percentage change in income"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0249",
+  "subject": "em",
+  "topic": "Gauss law and electric potential",
+  "question": "According to Gauss’s law, what does the total electric flux through a closed surface equal?",
+  "options": {
+   "A": "The electric potential at the center of the surface",
+   "B": "The charge enclosed by the surface",
+   "C": "The volume charge density at every point on the surface",
+   "D": "The total charge outside the surface"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0146",
+  "subject": "signals",
+  "topic": "Elementary continuous- and discrete-time signals",
+  "question": "Under what condition is the discrete-time complex exponential x[n] = e^{j\\omega_0 n} periodic?",
+  "options": {
+   "A": "When 2\\pi/\\omega_0 is an irrational number",
+   "B": "Only when \\omega_0 = 0",
+   "C": "Only when \\omega_0 is a positive integer",
+   "D": "When 2\\pi/\\omega_0 is a rational number"
+  },
+  "correct": "D",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0336",
+  "subject": "ling",
+  "topic": "Vowel Space and English Vowels",
+  "question": "In the English vowel space presented in the lecture, how is [i] in “he’d” classified?",
+  "options": {
+   "A": "High back vowel",
+   "B": "Mid back vowel",
+   "C": "Low front vowel",
+   "D": "High front vowel"
+  },
+  "correct": "D",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0118",
+  "subject": "stats",
+  "topic": "Exponential distribution",
+  "question": "Which statement correctly describes an exponential random variable with rate parameter λ?",
+  "options": {
+   "A": "It has density f(x) = λe^{-λx} for all real x and models only discrete outcomes.",
+   "B": "It can take only integer values and is used to model the number of trials until success.",
+   "C": "It has density f(x) = λe^{-λx} for x ≥ 0 and is commonly used to model waiting times.",
+   "D": "It has a constant density on the interval [0, λ]."
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0319",
+  "subject": "music",
+  "topic": "Classical style and historical context",
+  "question": "The Classical revival in the arts and architecture was primarily a reaction against which earlier style?",
+  "options": {
+   "A": "The Medieval Gothic style’s emphasis on verticality",
+   "B": "The Romantic style’s emotional intensity",
+   "C": "The Baroque style’s extravagance and exuberance",
+   "D": "The Renaissance style’s interest in ancient models"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0226",
+  "subject": "power",
+  "topic": "Transformers and transformer modeling",
+  "question": "For an ideal transformer with a load connected to the secondary, how is the primary current represented?",
+  "options": {
+   "A": "As the sum of the magnetizing current and the reflected secondary load current",
+   "B": "As only the secondary current multiplied by the turns ratio",
+   "C": "As the difference between the magnetizing current and the secondary load current",
+   "D": "As the magnetizing current only, independent of the secondary load"
+  },
+  "correct": "A",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0312",
+  "subject": "signals",
+  "topic": "Signal energy, power, and properties",
+  "question": "For the signal x(t) = e^{2jt}, which statement is correct?",
+  "options": {
+   "A": "It is a power signal with positive average power and infinite energy.",
+   "B": "It is an energy signal with finite energy and zero average power.",
+   "C": "It is both an energy signal and a power signal with finite energy.",
+   "D": "It is neither an energy signal nor a power signal."
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0090",
+  "subject": "psych",
+  "topic": "Localization of brain function",
+  "question": "What did the case of Phineas Gage demonstrate about brain function?",
+  "options": {
+   "A": "Brain injury can produce major changes in personality and behavior",
+   "B": "The brain has no role in planning or decision-making",
+   "C": "All brain injuries cause immediate death",
+   "D": "Personality is unaffected by damage to the brain"
+  },
+  "correct": "A",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0084",
+  "subject": "digital",
+  "topic": "Memory Organization and Capacity",
+  "question": "A memory organized as 256 K × 4-bit has how many address bits and how many data bits?",
+  "options": {
+   "A": "20 address bits and 4 data bits",
+   "B": "8 address bits and 18 data bits",
+   "C": "18 address bits and 8 data bits",
+   "D": "18 address bits and 4 data bits"
+  },
+  "correct": "D",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0376",
+  "subject": "power",
+  "topic": "Transformers and transformer modeling",
+  "question": "Which transformer test is used to estimate winding resistance and leakage inductance?",
+  "options": {
+   "A": "Short-circuit test",
+   "B": "No-load voltage-ratio test",
+   "C": "Polarity test",
+   "D": "Open-circuit test"
+  },
+  "correct": "A",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0217",
+  "subject": "stats",
+  "topic": "Independence and Bayes theorem",
+  "question": "What does Bayes’ theorem allow you to find?",
+  "options": {
+   "A": "The probability that two events are independent without knowing any probabilities",
+   "B": "The probability of an event without considering any conditions",
+   "C": "The conditional probability P(A|B) from P(B|A) and related probabilities",
+   "D": "The total number of possible outcomes in an experiment"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0125",
+  "subject": "signals",
+  "topic": "Fourier series representations and properties",
+  "question": "Which condition is required for a periodic signal to be represented by a complex-exponential Fourier series under the stated Dirichlet conditions?",
+  "options": {
+   "A": "The signal must have no discontinuities in any interval",
+   "B": "The signal must have infinitely many maxima and minima in every period",
+   "C": "The signal must be absolutely integrable over any period",
+   "D": "The signal must be constant over each period"
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0167",
+  "subject": "em",
+  "topic": "Electric boundary conditions",
+  "question": "At a charge-free boundary separating two dielectric media, which pair of boundary conditions applies to the electric field and electric flux density?",
+  "options": {
+   "A": "Both the normal and tangential components of E are discontinuous.",
+   "B": "The normal component of E and the tangential component of D are continuous.",
+   "C": "The tangential component of E and the normal component of D are continuous.",
+   "D": "Both the normal and tangential components of D are always continuous."
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0375",
+  "subject": "power",
+  "topic": "Transformers and transformer modeling",
+  "question": "Which transformer test is used to estimate winding resistance and leakage inductance?",
+  "options": {
+   "A": "Short-circuit test",
+   "B": "No-load voltage-ratio test",
+   "C": "Polarity test",
+   "D": "Open-circuit test"
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0211",
+  "subject": "music",
+  "topic": "Renaissance music and culture",
+  "question": "What is “madrigalism,” also known as word-painting, in Renaissance music?",
+  "options": {
+   "A": "The imitation of an entire chant melody by all voices",
+   "B": "The use of instruments to accompany every vocal part",
+   "C": "The illustration of specific words through musical gestures",
+   "D": "The arrangement of a madrigal into a three-part dance form"
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0155",
+  "subject": "ling",
+  "topic": "Word Classes, Morphological Typology, and Universals",
+  "question": "What is a characteristic of agglutinative languages?",
+  "options": {
+   "A": "Words cannot contain more than one morpheme",
+   "B": "Several grammatical meanings are fused into one inseparable morpheme",
+   "C": "Morphemes are easily separable from one another",
+   "D": "Morphemes always occur as independent words"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0314",
+  "subject": "signals",
+  "topic": "Signal energy, power, and properties",
+  "question": "For the signal x(t) = e^{2jt}, which statement is correct?",
+  "options": {
+   "A": "It is a power signal with positive average power and infinite energy.",
+   "B": "It is an energy signal with finite energy and zero average power.",
+   "C": "It is both an energy signal and a power signal with finite energy.",
+   "D": "It is neither an energy signal nor a power signal."
+  },
+  "correct": "A",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0227",
+  "subject": "power",
+  "topic": "Transformers and transformer modeling",
+  "question": "For an ideal transformer with a load connected to the secondary, how is the primary current represented?",
+  "options": {
+   "A": "As the sum of the magnetizing current and the reflected secondary load current",
+   "B": "As only the secondary current multiplied by the turns ratio",
+   "C": "As the difference between the magnetizing current and the secondary load current",
+   "D": "As the magnetizing current only, independent of the secondary load"
+  },
+  "correct": "A",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0201",
+  "subject": "power",
+  "topic": "DC-DC converter fundamentals and basic topologies",
+  "question": "Which statement correctly describes the switching power-pole in a DC-DC converter?",
+  "options": {
+   "A": "The switching signal q determines only the load resistance and not the converter voltage.",
+   "B": "The switching signal q prevents the inductor current from changing.",
+   "C": "The switching signal q maintains a constant voltage across the inductor at all times.",
+   "D": "The switching signal q turns the transistor on and off, causing the voltage to change."
+  },
+  "correct": "D",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0049",
+  "subject": "geo",
+  "topic": "Mantle melting and magma generation",
+  "question": "What does the hydrous solidus represent in the context of mantle melting?",
+  "options": {
+   "A": "The temperature at which magma erupts at Earth’s surface",
+   "B": "The pressure at which completely molten mantle crystallizes",
+   "C": "The temperature at which water-saturated mantle begins to melt",
+   "D": "The temperature at which dry mantle becomes completely liquid"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0363",
+  "subject": "econ",
+  "topic": "Microeconomics and Market Economies",
+  "question": "What characterizes a capitalistic market economy?",
+  "options": {
+   "A": "Consumers and producers must follow a single centrally determined price",
+   "B": "The government controls all production and allocation decisions",
+   "C": "Individuals and firms decide what to produce and consume, with limited government restrictions",
+   "D": "Individuals make economic decisions without facing scarcity"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0001",
+  "subject": "geo",
+  "topic": "Magma evolution and magmatic rock textures",
+  "question": "What is the basic effect of crystal fractionation on a magma?",
+  "options": {
+   "A": "The magma immediately erupts without undergoing cooling",
+   "B": "Early-formed crystals separate from the liquid, causing the remaining magma to change composition",
+   "C": "The entire magma remains chemically uniform as it cools",
+   "D": "Water is added to the magma, preventing any crystals from forming"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0320",
+  "subject": "music",
+  "topic": "Classical style and historical context",
+  "question": "The Classical revival in the arts and architecture was primarily a reaction against which earlier style?",
+  "options": {
+   "A": "The Medieval Gothic style’s emphasis on verticality",
+   "B": "The Romantic style’s emotional intensity",
+   "C": "The Baroque style’s extravagance and exuberance",
+   "D": "The Renaissance style’s interest in ancient models"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0210",
+  "subject": "music",
+  "topic": "Renaissance music and culture",
+  "question": "What is “madrigalism,” also known as word-painting, in Renaissance music?",
+  "options": {
+   "A": "The imitation of an entire chant melody by all voices",
+   "B": "The use of instruments to accompany every vocal part",
+   "C": "The illustration of specific words through musical gestures",
+   "D": "The arrangement of a madrigal into a three-part dance form"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0120",
+  "subject": "stats",
+  "topic": "Exponential distribution",
+  "question": "Which statement correctly describes an exponential random variable with rate parameter λ?",
+  "options": {
+   "A": "It has density f(x) = λe^{-λx} for all real x and models only discrete outcomes.",
+   "B": "It can take only integer values and is used to model the number of trials until success.",
+   "C": "It has density f(x) = λe^{-λx} for x ≥ 0 and is commonly used to model waiting times.",
+   "D": "It has a constant density on the interval [0, λ]."
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0002",
+  "subject": "geo",
+  "topic": "Magma evolution and magmatic rock textures",
+  "question": "What is the basic effect of crystal fractionation on a magma?",
+  "options": {
+   "A": "The magma immediately erupts without undergoing cooling",
+   "B": "Early-formed crystals separate from the liquid, causing the remaining magma to change composition",
+   "C": "The entire magma remains chemically uniform as it cools",
+   "D": "Water is added to the magma, preventing any crystals from forming"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0269",
+  "subject": "ling",
+  "topic": "Word Classes, Morphological Typology, and Universals",
+  "question": "How are isolating languages characterized in terms of their morphemes?",
+  "options": {
+   "A": "They require all morphemes to be suffixes",
+   "B": "They have few bound morphemes",
+   "C": "They contain only derivational morphemes",
+   "D": "They combine many morphemes into single words"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0399",
+  "subject": "geo",
+  "topic": "Mineral chemistry and classification",
+  "question": "What are the principal building blocks of silicate minerals?",
+  "options": {
+   "A": "O²⁻ ions alone",
+   "B": "CO₃²⁻ triangles",
+   "C": "SiO₄⁴⁻ tetrahedra",
+   "D": "SO₄²⁻ tetrahedra"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0085",
+  "subject": "digital",
+  "topic": "Memory Organization and Capacity",
+  "question": "A memory organized as 256 K × 4-bit has how many address bits and how many data bits?",
+  "options": {
+   "A": "20 address bits and 4 data bits",
+   "B": "8 address bits and 18 data bits",
+   "C": "18 address bits and 8 data bits",
+   "D": "18 address bits and 4 data bits"
+  },
+  "correct": "D",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0343",
+  "subject": "digital",
+  "topic": "Instruction Fetch and Interrupts",
+  "question": "Why do interrupts improve processor utilization during input/output operations?",
+  "options": {
+   "A": "They prevent all I/O operations from producing errors",
+   "B": "They allow the processor to avoid waiting idly for slower I/O devices",
+   "C": "They increase the speed of I/O devices to match the processor",
+   "D": "They eliminate the need for the processor to execute instructions"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0181",
+  "subject": "em",
+  "topic": "Microstrip and lossless lines",
+  "question": "Which condition defines a lossless transmission line, and what is the resulting nature of its characteristic impedance?",
+  "options": {
+   "A": "Perfect conductors and a lossless dielectric, giving R′ = G′ = 0 and a real characteristic impedance",
+   "B": "Finite-conductivity conductors and a lossy dielectric, giving a complex characteristic impedance",
+   "C": "Finite-conductivity conductors and a lossless dielectric, giving R′ > 0 but G′ = 0 and a complex characteristic impedance",
+   "D": "Perfect conductors and a lossy dielectric, giving R′ = 0 but G′ > 0 and a purely imaginary characteristic impedance"
+  },
+  "correct": "A",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0179",
+  "subject": "em",
+  "topic": "Microstrip and lossless lines",
+  "question": "Which condition defines a lossless transmission line, and what is the resulting nature of its characteristic impedance?",
+  "options": {
+   "A": "Perfect conductors and a lossless dielectric, giving R′ = G′ = 0 and a real characteristic impedance",
+   "B": "Finite-conductivity conductors and a lossy dielectric, giving a complex characteristic impedance",
+   "C": "Finite-conductivity conductors and a lossless dielectric, giving R′ > 0 but G′ = 0 and a complex characteristic impedance",
+   "D": "Perfect conductors and a lossy dielectric, giving R′ = 0 but G′ > 0 and a purely imaginary characteristic impedance"
+  },
+  "correct": "A",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0036",
+  "subject": "stats",
+  "topic": "Probability rules and sample-space modeling",
+  "question": "If an event A has probability 0.7, what is the probability of its complement Aᶜ?",
+  "options": {
+   "A": "0.7",
+   "B": "1.7",
+   "C": "0.3",
+   "D": "1.0"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0344",
+  "subject": "digital",
+  "topic": "Instruction Fetch and Interrupts",
+  "question": "Why do interrupts improve processor utilization during input/output operations?",
+  "options": {
+   "A": "They prevent all I/O operations from producing errors",
+   "B": "They allow the processor to avoid waiting idly for slower I/O devices",
+   "C": "They increase the speed of I/O devices to match the processor",
+   "D": "They eliminate the need for the processor to execute instructions"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0304",
+  "subject": "microelectronics",
+  "topic": "BJT amplifier biasing",
+  "question": "Which BJT amplifier biasing method uses a resistor connected from the collector to the base to provide feedback?",
+  "options": {
+   "A": "Two-power-supply version of the classical bias arrangement",
+   "B": "Collector-to-base feedback-resistor biasing",
+   "C": "Constant-current-source biasing",
+   "D": "Voltage-divider (four-resistor) biasing"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0250",
+  "subject": "em",
+  "topic": "Gauss law and electric potential",
+  "question": "According to Gauss’s law, what does the total electric flux through a closed surface equal?",
+  "options": {
+   "A": "The electric potential at the center of the surface",
+   "B": "The charge enclosed by the surface",
+   "C": "The volume charge density at every point on the surface",
+   "D": "The total charge outside the surface"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0063",
+  "subject": "microelectronics",
+  "topic": "Discrete BJT amplifiers",
+  "question": "Which BJT amplifier configuration is also called the emitter follower?",
+  "options": {
+   "A": "Voltage-divider amplifier",
+   "B": "Common-collector (CC) amplifier",
+   "C": "Common-emitter (CE) amplifier",
+   "D": "Common-base (CB) amplifier"
+  },
+  "correct": "B",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0195",
+  "subject": "music",
+  "topic": "Baroque instrumental music",
+  "question": "Which feature is most characteristic of the Baroque concerto as described in the lecture?",
+  "options": {
+   "A": "Exclusive use of unaccompanied vocal melodies",
+   "B": "Alternation or contrast between solo instruments and the full ensemble (ripieno)",
+   "C": "Avoidance of recurring themes and refrains",
+   "D": "Use of only one unchanging musical texture"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0288",
+  "subject": "chem",
+  "topic": "Photoelectric effect and photon energy",
+  "question": "According to Einstein’s explanation of the photoelectric effect, what is the energy of a photon?",
+  "options": {
+   "A": "E = hν",
+   "B": "E = h + ν",
+   "C": "E = h/ν",
+   "D": "E = ν/h"
+  },
+  "correct": "A",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0119",
+  "subject": "stats",
+  "topic": "Exponential distribution",
+  "question": "Which statement correctly describes an exponential random variable with rate parameter λ?",
+  "options": {
+   "A": "It has density f(x) = λe^{-λx} for all real x and models only discrete outcomes.",
+   "B": "It can take only integer values and is used to model the number of trials until success.",
+   "C": "It has density f(x) = λe^{-λx} for x ≥ 0 and is commonly used to model waiting times.",
+   "D": "It has a constant density on the interval [0, λ]."
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0209",
+  "subject": "music",
+  "topic": "Renaissance music and culture",
+  "question": "What is “madrigalism,” also known as word-painting, in Renaissance music?",
+  "options": {
+   "A": "The imitation of an entire chant melody by all voices",
+   "B": "The use of instruments to accompany every vocal part",
+   "C": "The illustration of specific words through musical gestures",
+   "D": "The arrangement of a madrigal into a three-part dance form"
+  },
+  "correct": "C",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0380",
+  "subject": "digital",
+  "topic": "Processor Microarchitecture and Control",
+  "question": "According to the processor microarchitecture, on which clock edge do processor actions such as loading registers occur?",
+  "options": {
+   "A": "Both edges simultaneously",
+   "B": "Only when RESET is asserted",
+   "C": "The falling edge",
+   "D": "The rising edge"
+  },
+  "correct": "D",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0104",
+  "subject": "econ",
+  "topic": "Budget Constraints and Consumer Choice",
+  "question": "What is the consumer’s objective in a constrained choice problem?",
+  "options": {
+   "A": "To maximize income regardless of preferences",
+   "B": "To minimize the prices of both goods",
+   "C": "To consume equal amounts of the two goods",
+   "D": "To maximize utility subject to the budget constraint"
+  },
+  "correct": "D",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0239",
+  "subject": "em",
+  "topic": "Reflection and standing waves",
+  "question": "On a transmission line with standing waves, what is the relationship between the locations of voltage and current extrema?",
+  "options": {
+   "A": "Voltage maxima and current minima occur only at the load.",
+   "B": "Voltage maxima occur at the same locations as current maxima.",
+   "C": "Voltage maxima occur at locations of current minima, and voltage minima occur at locations of current maxima.",
+   "D": "Voltage and current extrema are unrelated."
+  },
+  "correct": "C",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0305",
+  "subject": "microelectronics",
+  "topic": "BJT amplifier biasing",
+  "question": "Which BJT amplifier biasing method uses a resistor connected from the collector to the base to provide feedback?",
+  "options": {
+   "A": "Two-power-supply version of the classical bias arrangement",
+   "B": "Collector-to-base feedback-resistor biasing",
+   "C": "Constant-current-source biasing",
+   "D": "Voltage-divider (four-resistor) biasing"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0298",
+  "subject": "microelectronics",
+  "topic": "BJT amplifier configurations",
+  "question": "Which BJT amplifier configuration is also known as the emitter-follower amplifier?",
+  "options": {
+   "A": "Common-gate (CG)",
+   "B": "Common-base (CB)",
+   "C": "Common-emitter (CE)",
+   "D": "Common-collector (CC)"
+  },
+  "correct": "D",
+  "student_chose": "C"
+ },
+ {
+  "item_id": "i0328",
+  "subject": "power",
+  "topic": "Single-phase and three-phase diode rectifiers",
+  "question": "In a single-phase diode-bridge rectifier with a DC-link capacitor, what is the primary function of the capacitor?",
+  "options": {
+   "A": "To convert the DC output back into AC",
+   "B": "To smooth the output-voltage ripple",
+   "C": "To force all four diodes to conduct continuously",
+   "D": "To increase the AC source frequency"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0364",
+  "subject": "econ",
+  "topic": "Microeconomics and Market Economies",
+  "question": "What characterizes a capitalistic market economy?",
+  "options": {
+   "A": "Consumers and producers must follow a single centrally determined price",
+   "B": "The government controls all production and allocation decisions",
+   "C": "Individuals and firms decide what to produce and consume, with limited government restrictions",
+   "D": "Individuals make economic decisions without facing scarcity"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0193",
+  "subject": "music",
+  "topic": "Baroque instrumental music",
+  "question": "Which feature is most characteristic of the Baroque concerto as described in the lecture?",
+  "options": {
+   "A": "Exclusive use of unaccompanied vocal melodies",
+   "B": "Alternation or contrast between solo instruments and the full ensemble (ripieno)",
+   "C": "Avoidance of recurring themes and refrains",
+   "D": "Use of only one unchanging musical texture"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0200",
+  "subject": "power",
+  "topic": "DC-DC converter fundamentals and basic topologies",
+  "question": "Which statement correctly describes the switching power-pole in a DC-DC converter?",
+  "options": {
+   "A": "The switching signal q determines only the load resistance and not the converter voltage.",
+   "B": "The switching signal q prevents the inductor current from changing.",
+   "C": "The switching signal q maintains a constant voltage across the inductor at all times.",
+   "D": "The switching signal q turns the transistor on and off, causing the voltage to change."
+  },
+  "correct": "D",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0262",
+  "subject": "music",
+  "topic": "Medieval sacred music",
+  "question": "Why was medieval Catholic chant among the earliest Western music to be notated, collected, and preserved?",
+  "options": {
+   "A": "It was written mainly to accompany instrumental dances.",
+   "B": "It used a regular pulse that made notation easy.",
+   "C": "It was primarily performed by wandering secular minstrels.",
+   "D": "Its liturgical function within the Catholic Church encouraged its codification."
+  },
+  "correct": "D",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0029",
+  "subject": "history",
+  "topic": "Religious reformations and Christianity in East Asia",
+  "question": "Which Jesuit missionary is associated with the Jesuits in Macao in 1582?",
+  "options": {
+   "A": "Martin Luther",
+   "B": "Desiderius Erasmus",
+   "C": "Albrecht Dürer",
+   "D": "Matteo Ricci"
+  },
+  "correct": "D",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0037",
+  "subject": "stats",
+  "topic": "Probability rules and sample-space modeling",
+  "question": "If an event A has probability 0.7, what is the probability of its complement Aᶜ?",
+  "options": {
+   "A": "0.7",
+   "B": "1.7",
+   "C": "0.3",
+   "D": "1.0"
+  },
+  "correct": "C",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0389",
+  "subject": "econ",
+  "topic": "Demand Curves and Elasticity",
+  "question": "What does the price elasticity of demand measure?",
+  "options": {
+   "A": "The change in utility caused by a change in price",
+   "B": "The percentage change in quantity demanded divided by the percentage change in price",
+   "C": "The percentage change in income divided by the percentage change in consumption",
+   "D": "The percentage change in price divided by the percentage change in income"
+  },
+  "correct": "B",
+  "student_chose": "A"
+ },
+ {
+  "item_id": "i0103",
+  "subject": "econ",
+  "topic": "Budget Constraints and Consumer Choice",
+  "question": "What is the consumer’s objective in a constrained choice problem?",
+  "options": {
+   "A": "To maximize income regardless of preferences",
+   "B": "To minimize the prices of both goods",
+   "C": "To consume equal amounts of the two goods",
+   "D": "To maximize utility subject to the budget constraint"
+  },
+  "correct": "D",
+  "student_chose": "B"
+ },
+ {
+  "item_id": "i0293",
+  "subject": "em",
+  "topic": "Magnetostatics and magnetic materials",
+  "question": "A current-carrying loop is placed in a uniform magnetic field. When is the magnetic torque on the loop maximum?",
+  "options": {
+   "A": "When the current in the loop is zero",
+   "B": "When the magnetic field is parallel to the plane of the loop",
+   "C": "When the loop’s area is zero",
+   "D": "When the magnetic field is perpendicular to the plane of the loop"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0330",
+  "subject": "power",
+  "topic": "Single-phase and three-phase diode rectifiers",
+  "question": "In a single-phase diode-bridge rectifier with a DC-link capacitor, what is the primary function of the capacitor?",
+  "options": {
+   "A": "To convert the DC output back into AC",
+   "B": "To smooth the output-voltage ripple",
+   "C": "To force all four diodes to conduct continuously",
+   "D": "To increase the AC source frequency"
+  },
+  "correct": "B",
+  "student_chose": "D"
+ },
+ {
+  "item_id": "i0349",
+  "subject": "microelectronics",
+  "topic": "MOS amplifier configurations",
+  "question": "Which combination of characteristics best describes a discrete common-source (CS) MOS amplifier?",
+  "options": {
+   "A": "High input resistance, negative gain, and zero output resistance",
+   "B": "Low input resistance, high gain, and moderate-to-high output resistance",
+   "C": "Low input resistance, unity gain, and zero output resistance",
+   "D": "High input resistance, high gain, and moderate-to-high output resistance"
+  },
+  "correct": "D",
+  "student_chose": "A"
+ }
+]

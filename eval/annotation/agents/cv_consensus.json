@@ -1,0 +1,565 @@
+{
+ "t07q2|D": {
+  "labels": [
+   "plain",
+   "plain",
+   "plain"
+  ],
+  "majority": "plain",
+  "unanimous": true,
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": []
+ },
+ "t09q1|B": {
+  "labels": [
+   "plain",
+   "plain",
+   "plain"
+  ],
+  "majority": "plain",
+  "unanimous": true,
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": []
+ },
+ "t06q1|A": {
+  "labels": [
+   "confusion",
+   "confusion",
+   "confusion"
+  ],
+  "majority": "confusion",
+  "unanimous": true,
+  "confused_with": "imitation learning",
+  "asked_terms": [
+   "reinforcement learning"
+  ],
+  "confused_terms": [
+   "imitation learning",
+   "supervised learning"
+  ]
+ },
+ "t10q3|A": {
+  "labels": [
+   "confusion",
+   "confusion",
+   "confusion"
+  ],
+  "majority": "confusion",
+  "unanimous": true,
+  "confused_with": "language model (GPT) pretraining",
+  "asked_terms": [
+   "CLIP"
+  ],
+  "confused_terms": [
+   "GPT",
+   "next-word prediction"
+  ]
+ },
+ "t02q1|C": {
+  "labels": [
+   "plain",
+   "confusion",
+   "plain"
+  ],
+  "majority": "plain",
+  "unanimous": false,
+  "confused_with": "test subset",
+  "asked_terms": [
+   "validation set"
+  ],
+  "confused_terms": [
+   "test set"
+  ]
+ },
+ "t11q3|B": {
+  "labels": [
+   "confusion",
+   "plain",
+   "plain"
+  ],
+  "majority": "plain",
+  "unanimous": false,
+  "confused_with": "semantic segmentation metric",
+  "asked_terms": [
+   "keypoint detection",
+   "object keypoint similarity"
+  ],
+  "confused_terms": [
+   "pixel accuracy",
+   "semantic segmentation"
+  ]
+ },
+ "t03q1|C": {
+  "labels": [
+   "plain",
+   "plain",
+   "plain"
+  ],
+  "majority": "plain",
+  "unanimous": true,
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": []
+ },
+ "t07q3|B": {
+  "labels": [
+   "confusion",
+   "confusion",
+   "confusion"
+  ],
+  "majority": "confusion",
+  "unanimous": true,
+  "confused_with": "one-stage vs two-stage swapped",
+  "asked_terms": [
+   "one-stage",
+   "one-stage detector"
+  ],
+  "confused_terms": [
+   "two-stage",
+   "two-stage detector"
+  ]
+ },
+ "t05q3|A": {
+  "labels": [
+   "plain",
+   "plain",
+   "plain"
+  ],
+  "majority": "plain",
+  "unanimous": true,
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": []
+ },
+ "t08q2|A": {
+  "labels": [
+   "plain",
+   "plain",
+   "plain"
+  ],
+  "majority": "plain",
+  "unanimous": true,
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": []
+ },
+ "t04q3|A": {
+  "labels": [
+   "plain",
+   "plain",
+   "plain"
+  ],
+  "majority": "plain",
+  "unanimous": true,
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": []
+ },
+ "t09q3|A": {
+  "labels": [
+   "plain",
+   "plain",
+   "plain"
+  ],
+  "majority": "plain",
+  "unanimous": true,
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": []
+ },
+ "t01q1|C": {
+  "labels": [
+   "confusion",
+   "confusion",
+   "confusion"
+  ],
+  "majority": "confusion",
+  "unanimous": true,
+  "confused_with": "object detection",
+  "asked_terms": [
+   "instance segmentation"
+  ],
+  "confused_terms": [
+   "object detection"
+  ]
+ },
+ "t02q3|D": {
+  "labels": [
+   "confusion",
+   "confusion",
+   "confusion"
+  ],
+  "majority": "confusion",
+  "unanimous": true,
+  "confused_with": "generative method",
+  "asked_terms": [
+   "discriminative",
+   "discriminative model"
+  ],
+  "confused_terms": [
+   "generative",
+   "generative model"
+  ]
+ },
+ "t08q3|B": {
+  "labels": [
+   "confusion",
+   "confusion",
+   "confusion"
+  ],
+  "majority": "confusion",
+  "unanimous": true,
+  "confused_with": "MOTA / detection accuracy",
+  "asked_terms": [
+   "IDF1"
+  ],
+  "confused_terms": [
+   "MOTA"
+  ]
+ },
+ "t11q2|D": {
+  "labels": [
+   "confusion",
+   "confusion",
+   "confusion"
+  ],
+  "majority": "confusion",
+  "unanimous": true,
+  "confused_with": "HRNet vs Keypoint R-CNN losses swapped",
+  "asked_terms": [
+   "Gaussian heatmap MSE",
+   "HRNet"
+  ],
+  "confused_terms": [
+   "Keypoint R-CNN",
+   "one-hot cross-entropy"
+  ]
+ },
+ "t04q1|B": {
+  "labels": [
+   "plain",
+   "plain",
+   "plain"
+  ],
+  "majority": "plain",
+  "unanimous": true,
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": []
+ },
+ "t07q3|A": {
+  "labels": [
+   "plain",
+   "plain",
+   "plain"
+  ],
+  "majority": "plain",
+  "unanimous": true,
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": []
+ },
+ "t07q2|A": {
+  "labels": [
+   "plain",
+   "plain",
+   "plain"
+  ],
+  "majority": "plain",
+  "unanimous": true,
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": []
+ },
+ "t10q1|B": {
+  "labels": [
+   "confusion",
+   "confusion",
+   "confusion"
+  ],
+  "majority": "confusion",
+  "unanimous": true,
+  "confused_with": "language model training objective",
+  "asked_terms": [
+   "Transformer",
+   "self-attention"
+  ],
+  "confused_terms": [
+   "GPT",
+   "next-word prediction"
+  ]
+ },
+ "t05q1|D": {
+  "labels": [
+   "plain",
+   "plain",
+   "plain"
+  ],
+  "majority": "plain",
+  "unanimous": true,
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": []
+ },
+ "t06q3|C": {
+  "labels": [
+   "confusion",
+   "confusion",
+   "confusion"
+  ],
+  "majority": "confusion",
+  "unanimous": true,
+  "confused_with": "SL policy network training",
+  "asked_terms": [
+   "MCTS",
+   "policy and value networks",
+   "policy network"
+  ],
+  "confused_terms": [
+   "supervised learning",
+   "supervised learning policy network",
+   "supervised policy network"
+  ]
+ },
+ "t08q1|A": {
+  "labels": [
+   "plain",
+   "plain",
+   "plain"
+  ],
+  "majority": "plain",
+  "unanimous": true,
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": []
+ },
+ "t10q2|B": {
+  "labels": [
+   "unclear",
+   "plain",
+   "confusion"
+  ],
+  "majority": "unclear",
+  "unanimous": false,
+  "confused_with": "LiDAR/radar sensor properties",
+  "asked_terms": [
+   "camera"
+  ],
+  "confused_terms": [
+   "LiDAR",
+   "radar"
+  ]
+ },
+ "t03q2|B": {
+  "labels": [
+   "confusion",
+   "confusion",
+   "confusion"
+  ],
+  "majority": "confusion",
+  "unanimous": true,
+  "confused_with": "forward pass",
+  "asked_terms": [
+   "backward pass"
+  ],
+  "confused_terms": [
+   "forward pass"
+  ]
+ },
+ "t04q2|D": {
+  "labels": [
+   "confusion",
+   "confusion",
+   "confusion"
+  ],
+  "majority": "confusion",
+  "unanimous": true,
+  "confused_with": "average pooling",
+  "asked_terms": [
+   "max pooling"
+  ],
+  "confused_terms": [
+   "average pooling"
+  ]
+ },
+ "t02q3|A": {
+  "labels": [
+   "plain",
+   "plain",
+   "plain"
+  ],
+  "majority": "plain",
+  "unanimous": true,
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": []
+ },
+ "t10q2|D": {
+  "labels": [
+   "confusion",
+   "confusion",
+   "confusion"
+  ],
+  "majority": "confusion",
+  "unanimous": true,
+  "confused_with": "LiDAR limitations",
+  "asked_terms": [
+   "camera"
+  ],
+  "confused_terms": [
+   "LiDAR"
+  ]
+ },
+ "t11q1|C": {
+  "labels": [
+   "confusion",
+   "confusion",
+   "confusion"
+  ],
+  "majority": "confusion",
+  "unanimous": true,
+  "confused_with": "semantic segmentation",
+  "asked_terms": [
+   "human pose estimation",
+   "pose estimation"
+  ],
+  "confused_terms": [
+   "semantic segmentation"
+  ]
+ },
+ "t06q3|B": {
+  "labels": [
+   "plain",
+   "plain",
+   "plain"
+  ],
+  "majority": "plain",
+  "unanimous": true,
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": []
+ },
+ "t02q1|B": {
+  "labels": [
+   "plain",
+   "plain",
+   "plain"
+  ],
+  "majority": "plain",
+  "unanimous": true,
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": []
+ },
+ "t10q2|A": {
+  "labels": [
+   "confusion",
+   "confusion",
+   "confusion"
+  ],
+  "majority": "confusion",
+  "unanimous": true,
+  "confused_with": "LiDAR",
+  "asked_terms": [
+   "camera"
+  ],
+  "confused_terms": [
+   "LiDAR"
+  ]
+ },
+ "t09q3|C": {
+  "labels": [
+   "plain",
+   "plain",
+   "plain"
+  ],
+  "majority": "plain",
+  "unanimous": true,
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": []
+ },
+ "t05q2|C": {
+  "labels": [
+   "plain",
+   "plain",
+   "plain"
+  ],
+  "majority": "plain",
+  "unanimous": true,
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": []
+ },
+ "t05q1|A": {
+  "labels": [
+   "confusion",
+   "confusion",
+   "plain"
+  ],
+  "majority": "confusion",
+  "unanimous": false,
+  "confused_with": "freezing conv layers and retraining final layer, reversed",
+  "asked_terms": [
+   "final fully connected layer",
+   "final layer reinitialized"
+  ],
+  "confused_terms": [
+   "convolutional layers"
+  ]
+ },
+ "t01q2|C": {
+  "labels": [
+   "plain",
+   "plain",
+   "plain"
+  ],
+  "majority": "plain",
+  "unanimous": true,
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": []
+ },
+ "t06q2|B": {
+  "labels": [
+   "confusion",
+   "confusion",
+   "confusion"
+  ],
+  "majority": "confusion",
+  "unanimous": true,
+  "confused_with": "value network",
+  "asked_terms": [
+   "policy network"
+  ],
+  "confused_terms": [
+   "value network"
+  ]
+ },
+ "t08q2|B": {
+  "labels": [
+   "plain",
+   "plain",
+   "plain"
+  ],
+  "majority": "plain",
+  "unanimous": true,
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": []
+ },
+ "t07q2|C": {
+  "labels": [
+   "plain",
+   "plain",
+   "plain"
+  ],
+  "majority": "plain",
+  "unanimous": true,
+  "confused_with": "",
+  "asked_terms": [],
+  "confused_terms": []
+ }
+}
