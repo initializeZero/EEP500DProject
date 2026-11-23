@@ -540,7 +540,7 @@ def page_analytics(ctl, summary):
         else:
             st.write('No follow-up activities were needed.')
     st.download_button('Download session report',
-                       json.dumps({'summary': summary, 'state': ctl.state.to_dict(), 'mode': 'sample' if ss.get('demo') else 'live'}, indent=2),
+                       json.dumps({'summary': summary, 'state': ctl.state.export_dict(), 'mode': 'sample' if ss.get('demo') else 'live'}, indent=2),
                        file_name='coursepilot_session.json', mime='application/json', icon=':material/download:')
 
 
