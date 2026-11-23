@@ -158,6 +158,8 @@ wrong answer
 
 ## 9. Three-minute demo script
 
+> Superseded for the Nov 24 video by `docs/DEMO_SCRIPT.md` (updated numbers after the Nov 22 prompt fixes, safety results, click path and recording checklist). Kept here for the earlier version.
+
 | Time | Screen | Say / do |
 |---|---|---|
 | 0:00–0:20 | Slides 1–2 | "Two students pick the same wrong answer. One misunderstands, one slipped. A quiz tool treats them the same, but feedback only works when it targets the actual gap." |
