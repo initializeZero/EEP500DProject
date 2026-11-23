@@ -213,6 +213,8 @@ The aggregated reports printed by each run remain consistent with this summary.
 | Held-out 3: Single-call Agent | 64% [59, 70] | 62% [57, 68] |
 | Held-out 3: Pure-LLM tutor | 32% [26, 38] | 31% [25, 37] |
 | CV set: Hybrid Agent | 87% [78, 95] | 92% (2 runs: 94%, 90%) |
+| Held-out 3: Hybrid confusions caught / false alarms | 77% / 11% | 72% / 12% |
+| Held-out 3: History rule (re-run, adds latency) | 50% | 50%; 3.9 s avg, 5.6 s p95; 2,253 tokens |
 
 The intervals overlap, so the conclusions of §3–§4 stand. The before/after differences cannot be paired by task, because the earlier raw runs were deleted (§9). Two costs rose slightly: Hybrid tokens per wrong answer went from 2,435 to 2,597 (+7%) because of the extra tags, and "follow-up names both concepts" went from 64% to 61%. The §3–§4 tables keep the original numbers.
 
