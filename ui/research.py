@@ -3,6 +3,7 @@ from pathlib import Path
 from html import escape
 
 import json
+import os
 
 import altair as alt
 import pandas as pd
@@ -78,6 +79,8 @@ def _replay_llm(ctl):
     from coursepilot.llm import OpenAILLM, ScriptedLLM
     if isinstance(ctl.llm, ScriptedLLM):
         return lambda: ScriptedLLM(ctl.llm.script)
+    if hasattr(ctl.llm, 'fresh'):        # same model and same key as the session (a visitor's own key included)
+        return ctl.llm.fresh
     return lambda: OpenAILLM(model=ctl.llm.model)
 
 
@@ -96,6 +99,9 @@ def _metric_chart(frame, col, title):
 
 
 SESSIONS = Path(__file__).resolve().parents[1] / 'data' / 'sessions'   # gitignored: one replay CSV per session
+# The archive is shared by everyone using this server. Turn it off on a multi-user deployment
+# (COURSEPILOT_SESSION_ARCHIVE=0) so one user never sees another user's sessions.
+ARCHIVE_SESSIONS = os.environ.get('COURSEPILOT_SESSION_ARCHIVE', '1').strip() != '0'
 
 
 def _session_label(ctl):
@@ -161,6 +167,8 @@ def session_comparison(ctl):
 
 
 def _save_session_csv(ctl, rows):
+    if not ARCHIVE_SESSIONS:
+        return
     try:
         SESSIONS.mkdir(parents=True, exist_ok=True)
         pd.DataFrame(rows).to_csv(SESSIONS / f'{_session_id(ctl)}_three_ways.csv', index=False)
@@ -262,6 +270,8 @@ def _render_three_ways(frame, n, sid):
 
 
 def _earlier_sessions(current=None):
+    if not ARCHIVE_SESSIONS:
+        return
     files = sorted(SESSIONS.glob('*_three_ways.csv'), reverse=True) if SESSIONS.exists() else []
     files = [f for f in files if not current or not f.name.startswith(current)]
     if not files:

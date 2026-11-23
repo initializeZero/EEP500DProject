@@ -1,0 +1,28 @@
+# Secrets and local config never enter the image
+.env
+.env.*
+!.env.example
+.git
+.github
+.vscode
+.claude
+**/__pycache__
+**/*.pyc
+.pytest_cache
+
+# Course material, evaluation data and outputs are not needed at runtime
+test_slide_docs/
+submission2/
+eval/*
+!eval/fixtures
+eval/fixtures/*
+!eval/fixtures/fixture_course.json
+!eval/reports
+eval/reports/*
+!eval/reports/cost_summary.json
+data/
+scripts/
+tests/
+docs/
+*.md
+deploy/

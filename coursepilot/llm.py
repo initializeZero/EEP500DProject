@@ -33,6 +33,37 @@ def server_key_configured() -> bool:
     return bool(os.environ.get("OPENAI_API_KEY", "").strip())
 
 
+def require_user_key() -> bool:
+    """COURSEPILOT_REQUIRE_USER_KEY=1: visitors must bring their own key; the server key is never used for them."""
+    return os.environ.get("COURSEPILOT_REQUIRE_USER_KEY", "").strip() == "1"
+
+
+_KEY_LIKE = re.compile(r"sk-[A-Za-z0-9_\-*]{6,}")
+
+
+def redact(text: str, key: str | None = None) -> str:
+    """Remove an API key (and anything key-shaped) from a message before it is shown or logged."""
+    text = str(text)
+    if key:
+        text = text.replace(key, "[key]")
+    return _KEY_LIKE.sub("sk-[redacted]", text)
+
+
+def check_api_key(key: str, timeout: float = 10.0) -> str | None:
+    """Cheap validity check for a user-supplied key (lists models; no tokens spent). None if it works, else why not."""
+    key = (key or "").strip()
+    if not key or len(key) < 20 or any(c.isspace() for c in key):
+        return "That does not look like an OpenAI API key."
+    try:
+        from openai import AuthenticationError, OpenAI
+        OpenAI(api_key=key, timeout=timeout, max_retries=0).models.list()
+        return None
+    except AuthenticationError:
+        return "OpenAI rejected this key."
+    except Exception as e:  # network problems, permissions, ...
+        return f"Could not verify the key: {redact(type(e).__name__ + ': ' + str(e), key)[:160]}"
+
+
 DEFAULT_MODEL = os.environ.get("COURSEPILOT_MODEL", "gpt-5.6-luna")
 
 
@@ -107,8 +138,16 @@ class OpenAILLM(BaseLLM):
         if not api_key:
             raise LLMError("OPENAI_API_KEY is not set (export it, or put it in CoursePilotProject/.env)")
         self.client = OpenAI(api_key=api_key)
+        self._api_key = api_key          # kept only to build fresh clients with the same key (never displayed)
         self.model = model
         self.reasoning_effort = reasoning_effort
+
+    def fresh(self) -> "OpenAILLM":
+        """A new client (own meter) with the same model and key, e.g. for the Agent Lab replay."""
+        return OpenAILLM(model=self.model, api_key=self._api_key, reasoning_effort=self.reasoning_effort)
+
+    def __repr__(self):
+        return f"OpenAILLM(model={self.model!r})"
 
     def _raw(self, system: str, user: str) -> tuple[str, int, int]:
         kwargs = {
@@ -121,7 +160,7 @@ class OpenAILLM(BaseLLM):
         try:
             resp = self.client.responses.create(**kwargs)
         except Exception as e:
-            raise LLMError(f"OpenAI call failed: {e}") from e
+            raise LLMError(f"OpenAI call failed: {redact(e, self._api_key)}") from e
         u = getattr(resp, "usage", None)
         details = getattr(u, "input_tokens_details", None)
         self.last_cached = getattr(details, "cached_tokens", 0) or 0

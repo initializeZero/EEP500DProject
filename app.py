@@ -11,7 +11,7 @@ import pandas as pd
 import streamlit as st
 
 from coursepilot.generation import extract_topics
-from coursepilot.llm import DEFAULT_MODEL, LLMError, OpenAILLM, server_key_configured
+from coursepilot.llm import DEFAULT_MODEL, LLMError, OpenAILLM, check_api_key, require_user_key, server_key_configured
 from coursepilot.models import OPTION_LETTERS
 from coursepilot.parsing import MAX_FILES, ParseError, parse_files
 from coursepilot.policy import HistoryRulePolicy, HybridAgentPolicy, RuleBasedPolicy
@@ -20,12 +20,15 @@ from coursepilot.workflow import QuizController
 from ui.components import (html, brand, heading, sheet_title, desk_status, stat_cards, marked_options, verdict,
                            pen_circle, pen_miss, sticky_note, teacher_comment, accuracy_ring, attempt_trail, topic_chart,
                            initial_progress, material_chart, activity_chart, activity_timeline)
+from ui.access import GRANTED, require_access_code
 from ui.demo import create_demo
 from ui.research import agent_lab
 
 st.set_page_config(page_title="CoursePilot · Practice from your lectures", page_icon=":material/edit_note:", layout="wide")
 st.markdown(f"<style>{(Path(__file__).parent / 'ui' / 'styles.css').read_text()}</style>", unsafe_allow_html=True)
+require_access_code()   # no-op unless COURSEPILOT_ACCESS_CODE is set on the server
 ss = st.session_state
+USER_KEY = '_user_openai_key'   # a visitor's own key: this browser session only, server memory, never shown or saved
 ss.setdefault('initial_count', 5)
 
 # Navigate to the reading start only after an explicit page/answer transition.
@@ -66,8 +69,53 @@ def clear_session_data():
 
 def reset_session():
     for key in list(ss):
-        del ss[key]
+        if key not in (GRANTED, USER_KEY):   # a new practice session keeps the access code and the visitor's key
+            del ss[key]
     ss._scroll_to_top = True
+
+
+def key_ready():
+    """Is there a key this session may use: the visitor's own, or the server's when the server allows it?"""
+    return bool(ss.get(USER_KEY)) or (server_key_configured() and not require_user_key())
+
+
+def forget_user_key():
+    ss.pop(USER_KEY, None)
+
+
+def api_key_settings(active):
+    """Settings › Model: let a visitor use their own OpenAI key. The server's key is never sent to the page."""
+    if ss.get(USER_KEY):
+        st.caption('OpenAI API key: **your own key** · kept for this browser session only, never saved or shown.')
+        st.button('Forget my key', icon=':material/key_off:', on_click=forget_user_key, disabled=active,
+                  help='Locked during practice. Start a new session first.' if active else None)
+        return
+    if require_user_key():
+        st.caption('This deployment needs your own OpenAI API key.')
+    elif server_key_configured():
+        st.caption('OpenAI API key: the server\'s key is used. You can use your own instead.')
+    else:
+        st.caption('No OpenAI API key on the server. Enter your own to generate questions.')
+    with st.form('user_api_key', clear_on_submit=True, border=False):
+        st.text_input('Your OpenAI API key', type='password', placeholder='sk-…', disabled=active, key='_user_key_input',
+                      help='Used only for this browser session: kept in server memory, never written to disk, '
+                           'logs or reports, and never sent back to the page.')
+        st.form_submit_button('Use my key', disabled=active, on_click=submit_user_key)
+    if ss.get('_user_key_error'):
+        st.error(ss.pop('_user_key_error'))
+
+
+def submit_user_key():
+    """Validate the entered key, keep it server-side, and wipe the input widget's state either way."""
+    entered = (ss.get('_user_key_input') or '').strip()
+    ss['_user_key_input'] = ''
+    if not entered:
+        return
+    problem = check_api_key(entered)
+    if problem:
+        ss['_user_key_error'] = problem
+    else:
+        ss[USER_KEY] = entered
 
 
 def continue_practice():
@@ -242,17 +290,18 @@ with st.container(key='desk_tools', horizontal=True, vertical_alignment='center'
         n_initial = st.slider('Initial questions', 3, 8, key='initial_count', disabled=active)
         st.caption('Extra questions may follow a missed answer.')
         sheet_title('Model')
-        # The key stays on the server (environment or .env). Never render it, even masked:
-        # a password widget still ships its value to the browser.
-        st.caption('OpenAI API key: ' + ('configured on the server' if server_key_configured() else
-                                         'not set — add OPENAI_API_KEY to .env on the server and restart'))
+        # The server's key stays on the server (environment or .env) and is never rendered, even masked: a
+        # password widget ships its value to the browser. A visitor may enter their own key instead (empty field).
+        api_key_settings(active)
         model = st.text_input('Model', value=DEFAULT_MODEL, disabled=active)
-        st.caption('Question generation uses the server\'s API account. Grading never calls a model.')
+        st.caption('Question generation uses ' + ('your API account.' if ss.get(USER_KEY) else 'the server\'s API account.')
+                   + ' Grading never calls a model.')
     if has_materials:
         st.button('New session', icon=':material/add:', on_click=reset_session, key='new_session',
                   help='Clears this session. Download your report first to keep it.')
 
-mode = 'Offline sample' if ss.get('demo') else 'API key configured' if server_key_configured() else 'API key needed'
+mode = ('Offline sample' if ss.get('demo') else 'Your API key' if ss.get(USER_KEY)
+        else 'API key configured' if key_ready() else 'API key needed')
 label, number = sections[view]
 with info:
     session_detail = None
@@ -260,7 +309,7 @@ with info:
         session_detail = f"Strategy: {STRATEGY_NAMES.get(ss.controller.policy.name, ss.controller.policy.name)} · " + (
             'scripted responses, no API calls' if ss.get('demo') else
             f'model calls: {ss.controller.llm.meter.calls} · model time: {ss.controller.llm.meter.seconds:.1f}s')
-    desk_status(mode, bool(server_key_configured() or ss.get('demo')), sample=bool(ss.get('demo')),
+    desk_status(mode, bool(key_ready() or ss.get('demo')), sample=bool(ss.get('demo')),
                 files=len({c.file_name for c in ss.chunks}) if has_materials else None, detail=session_detail)
 
 
@@ -314,8 +363,8 @@ def page_desk():
 
 
 def start_practice():
-    if not server_key_configured():
-        st.error('No OpenAI API key on the server. Add OPENAI_API_KEY to .env and restart the app.')
+    if not key_ready():
+        st.error('Add your OpenAI API key in Settings (bottom right) first.')
         return
     if not model.strip():
         st.error('Add a model name in Settings.')
@@ -323,7 +372,7 @@ def start_practice():
     try:
         with st.status('Preparing your practice…', expanded=True) as status:
             st.write('01 · Connecting your course material')
-            llm = OpenAILLM(model=model.strip())  # key read server-side
+            llm = OpenAILLM(model=model.strip(), api_key=ss.get(USER_KEY))   # visitor's key, else the server's
             index = RetrievalIndex(ss.chunks)
             st.write('02 · Finding course topics')
             topics = extract_topics(ss.chunks, llm)

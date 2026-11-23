@@ -1,0 +1,12 @@
+# Runtime dependencies for the deployed app (pinned to the versions tested locally).
+# torch is installed separately in the Dockerfile from the CPU-only index (the default Linux wheel pulls CUDA).
+openai==3.29.0
+streamlit==1.67.0
+pymupdf==2.1
+python-pptx==1.0.2
+numpy==2.5.4
+pandas==3.1.0
+altair==6.3.0
+scikit-learn==1.9.1
+sentence-transformers==6.2.0
+transformers==5.21.0
