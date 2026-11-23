@@ -101,8 +101,8 @@ class QuizController:
         return not self.queue
 
     def answer(self, selected_option: str) -> Feedback:
-        q = self.queue.popleft()
-        attempt = grade(q, selected_option)                 # deterministic, no LLM
+        attempt = grade(self.queue[0], selected_option)     # deterministic, no LLM; invalid input raises first
+        q = self.queue.popleft()                            # so a rejected answer never loses the question
         ts = self.state.record_attempt(attempt)
         fb = Feedback(question=q, attempt=attempt, topic_state=ts)
 

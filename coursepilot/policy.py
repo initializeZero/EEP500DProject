@@ -118,8 +118,8 @@ def _record_text(ctx: PolicyContext) -> str:
 
 def agent_user_message(ctx: PolicyContext) -> str:
     q = ctx.question
-    opts = "\n".join(f"{L}. {o}" for L, o in zip(OPTION_LETTERS, q.options))
-    return (f"Topic: {q.topic}\nQuestion ({q.purpose}): {q.prompt}\n{opts}\n"
+    opts = "\n".join(f"{L}. {prompts.item(o)}" for L, o in zip(OPTION_LETTERS, q.options))
+    return (f"Topic: {q.topic}\nQuestion ({q.purpose}): {prompts.item(q.prompt)}\n{opts}\n"
             f"Student chose: {ctx.attempt.selected_option}; correct: {q.correct_option}\n\n"
             f"Answer history on this topic (oldest first):\n{_history_text(ctx)}\n\n"
             f"Whole session so far (✓ right, ✗ wrong, oldest first):\n{_record_text(ctx)}\n\n"

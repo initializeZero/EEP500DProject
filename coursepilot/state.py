@@ -131,6 +131,16 @@ class SessionState:
             "misconceptions": [dict(m) for m in self.misconceptions],
         }
 
+    # -- export for the student -----------------------------------------
+    def export_dict(self) -> dict:
+        """The downloadable report: like to_dict, but only questions the student has answered. Follow-ups are
+        generated (with their answer key, and a probe's trap option) before they are shown, so exporting every
+        stored question mid-session would reveal the next answer."""
+        d = self.to_dict()
+        answered = {a.question_id for a in self._attempts}
+        d["questions"] = {k: v for k, v in d["questions"].items() if k in answered}
+        return d
+
     # -- persistence (prototype only; local JSON) ------------------------
     def to_dict(self) -> dict:
         return {"topics": {k: v.to_dict() for k, v in self.topics.items()},

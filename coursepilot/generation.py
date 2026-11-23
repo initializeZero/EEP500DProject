@@ -164,8 +164,9 @@ def explain(topic: str, question: Question, index: RetrievalIndex, llm: BaseLLM,
         return {"explanation": "The uploaded materials do not contain enough to explain this.", "source_chunk_ids": [],
                 "supported": False}
     focus = prompts.contrast_explain(chosen_text, contrast) if contrast else ""
-    user = (f"Topic: {topic}\nQuestion: {question.prompt}\nCorrect answer: "
-            f"{question.options[OPTION_LETTERS.index(question.correct_option)]}\n{focus}\n{prompts.format_chunks(chunks)}")
+    user = (f"Topic: {topic}\nQuestion: {prompts.item(question.prompt)}\nCorrect answer: "
+            f"{prompts.item(question.options[OPTION_LETTERS.index(question.correct_option)])}\n{focus}\n"
+            f"{prompts.format_chunks(chunks)}")
     data = llm.json_call(prompts.EXPLAIN_SYSTEM, user, purpose="explain")
     ids = [i for i in data.get("source_chunk_ids", []) if i in seen]
     return {"explanation": str(data.get("explanation", "")), "source_chunk_ids": ids,

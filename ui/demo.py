@@ -47,7 +47,8 @@ def create_demo(strategy="Agent"):
         # agent's hypothesis-testing loop: "convergence becomes very slow" is what a too-SMALL learning rate does.
         if purpose == 'misconception_check':
             chose = user.split('Student chose: ', 1)[-1][:1]
-            slow = any(line.startswith(f'{chose}. Convergence becomes very slow') for line in user.splitlines())
+            plain = user.replace('<item>', '').replace('</item>', '')   # untrusted-text markers
+            slow = any(line.startswith(f'{chose}. Convergence becomes very slow') for line in plain.splitlines())
             if slow:
                 return {'verdict': 'confusion', 'confused_with': 'a learning rate that is too small',
                         'evidence_chunk_ids': ['L1_p4'], 'reason': 'Slow convergence is the small-step symptom.'}
