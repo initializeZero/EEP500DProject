@@ -59,13 +59,37 @@ az group create -n "$RG" -l "$LOCATION" -o none
 echo "==> container registry (Standard: free for 12 months on this subscription)"
 az acr show -n "$ACR" -g "$RG" -o none 2>/dev/null || az acr create -n "$ACR" -g "$RG" --sku Standard -l "$LOCATION" -o none
 
-echo "==> building the image in Azure (no local Docker needed)"
-az acr build -r "$ACR" -t "coursepilot:$TAG" -t "coursepilot:latest" . -o none
 IMAGE="$ACR.azurecr.io/coursepilot:$TAG"
+build_local() {
+  command -v docker >/dev/null && docker info >/dev/null 2>&1 || {
+    echo "Docker is not running. Start Docker Desktop (or use BUILD=acr on a subscription that allows ACR Tasks)."; exit 1; }
+  echo "==> building the image locally (linux/amd64) and pushing it to $ACR"
+  docker build --platform linux/amd64 -t "$IMAGE" -t "$ACR.azurecr.io/coursepilot:latest" .
+  az acr login -n "$ACR" --only-show-errors
+  docker push "$IMAGE"
+  docker push "$ACR.azurecr.io/coursepilot:latest"
+}
+# BUILD=acr builds in Azure (ACR Tasks); BUILD=local uses Docker here. Default: try ACR, fall back to local, because
+# Azure for Students subscriptions reject ACR Tasks (TasksOperationsNotAllowed).
+case "${BUILD:-auto}" in
+  local) build_local ;;
+  acr)   az acr build -r "$ACR" -t "coursepilot:$TAG" -t "coursepilot:latest" . -o none ;;
+  *)     echo "==> building the image in Azure (ACR Tasks)"
+         if ! az acr build -r "$ACR" -t "coursepilot:$TAG" -t "coursepilot:latest" . -o none 2>/tmp/acr_build_err.$$; then
+           if grep -q "TasksOperationsNotAllowed" /tmp/acr_build_err.$$; then
+             echo "    ACR Tasks are not allowed on this subscription; building locally instead."
+             rm -f /tmp/acr_build_err.$$; build_local
+           else
+             cat /tmp/acr_build_err.$$ >&2; rm -f /tmp/acr_build_err.$$; exit 1
+           fi
+         fi
+         rm -f /tmp/acr_build_err.$$ ;;
+esac
 
 echo "==> Container Apps environment"
 az containerapp env show -n "$ENV_NAME" -g "$RG" -o none 2>/dev/null || \
-  az containerapp env create -n "$ENV_NAME" -g "$RG" -l "$LOCATION" --logs-destination none -o none
+  az containerapp env create -n "$ENV_NAME" -g "$RG" -l "$LOCATION" --logs-destination none \
+    --environment-mode WorkloadProfiles -o none   # not the newer "Express" default: it cannot pull with a managed identity
 
 # Session archive off: the Agent Lab must not list other users' sessions on a shared server.
 SECRETS=()
@@ -85,6 +109,10 @@ if az containerapp show -n "$APP" -g "$RG" -o none 2>/dev/null; then
     az containerapp secret remove -n "$APP" -g "$RG" --secret-names openai-key -o none 2>/dev/null || true
   fi
   az containerapp update -n "$APP" -g "$RG" --image "$IMAGE" --set-env-vars "${ENVVARS[@]}" -o none
+  # Secrets are read at container start, and an unchanged image does not create a new revision:
+  # restart the active revision so a changed key or access code takes effect now.
+  REV="$(az containerapp show -n "$APP" -g "$RG" --query properties.latestRevisionName -o tsv)"
+  az containerapp revision restart -n "$APP" -g "$RG" --revision "$REV" -o none
 else
   echo "==> creating the app"
   az containerapp create -n "$APP" -g "$RG" --environment "$ENV_NAME" \
