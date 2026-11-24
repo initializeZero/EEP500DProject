@@ -2,91 +2,148 @@
 
 > Chinese version: [DEMO_SCRIPT.zh.md](DEMO_SCRIPT.zh.md). Update both when this one changes.
 
-For the Nov 24 presentation: a 3-minute pre-recorded video, then 2 minutes of live Q&A in the hosted app. The deck is the "CoursePilot Demo Deck" artifact; the narration for each slide is also in its speaker notes. Numbers come from `eval/reports/RESULTS.md` (§3 and §10, after the Nov 22 prompt fixes).
+For the Nov 24 presentation: each team gets 4 minutes, a pre-recorded video of at most 3:00 and then **1 minute** of live questions. This script follows the instructor's "Project Presentation Pointers" (Nov 23): under a minute of set-up on slides (problem → pain points → why not a baseline → design), then about two minutes of the **live, cloud-hosted app** with two examples, a safety example, the numbers in one small table, and one real failure.
 
-Two people record. **Xianzhe Li** records the slides with voice-over (everything except 0:57–1:55). **Weitao Yan** records the app demo with voice-over (0:57–1:55). The two clips are joined at the hand-off lines below.
+## Who records what
 
-Length: about 315 spoken words in 3:00, about 105 words per minute. That is a relaxed pace for non-native speakers, with room to pause. Sentences are short on purpose. Rehearse each segment with a timer; every segment below lists its word count and its time.
+| Part | Time | Who | What is on screen |
+|---|---|---|---|
+| 1 · Set-up | 0:00–1:00 | **Xianzhe Li** | Slides 1–5 of the "CoursePilot Demo Deck" artifact (narration also in the speaker notes) |
+| 2 · Live demo | 1:00–3:00 | **Weitao Yan** | One continuous screen recording of the hosted app, no cuts |
+
+The two clips are joined end to end, nothing else is edited. Both teammates speak, as the checklist asks.
+
+**Length.** Part 1: about 100 words in 60 s. Part 2: about 185 words in 120 s; the rest is waiting for the model (each wrong answer takes 3–8 s). That is about 95–105 words per minute while speaking, a relaxed pace for non-native speakers. Rehearse each segment with a timer.
+
+**Numbers** come from `eval/reports/report_card.json` (built by `eval/builders/build_report_card.py`): held-out set 3, 228 tasks, 3 runs per model strategy, after the Nov 22 prompt fixes; safety from `eval/results/*_safety_openai.csv`. The app shows the same table in Agent Lab → Benchmark & safety.
 
 ## Timeline
 
-| Time | Who | On screen | Checklist item covered |
+| Time | Who | On screen | Checklist item |
 |---|---|---|---|
-| 0:00–0:10 | Xianzhe | Slide 1 (cover) | Opening |
-| 0:10–0:26 | Xianzhe | Slide 2 ("Same ✗. Different minds.") | Why the problem matters |
-| 0:26–0:44 | Xianzhe | Slide 3 (0% / 50% / 54%) | Why it needs an agent; non-agentic baselines |
-| 0:44–0:57 | Xianzhe | Slide 4 (flowchart), ends with the hand-off | One design flowchart |
-| 0:57–1:55 | **Weitao** | Slide 5 for 2 s (end of Xianzhe's take, shows the QR code), then **screen recording of the hosted app** | Interactive, hosted on the cloud, remembers follow-ups, realistic examples |
-| 1:55–2:22 | Xianzhe | Slide 6 (benchmark + numbers table) | Benchmark construction, ≥200 tasks, accuracy / turns / latency / tokens vs baseline |
-| 2:22–2:44 | Xianzhe | Slide 7 (safety) | Safety-tested on ≥50 prompts, with an example |
-| 2:44–3:00 | Xianzhe | Slide 8 (limits + QR code), closing | — |
+| 0:00–0:06 | Xianzhe | Slide 1 · cover | Opening |
+| 0:06–0:20 | Xianzhe | Slide 2 · "After a miss, most quiz tools just show the answer." (who, cost, 44%) | 1 · Problem |
+| 0:20–0:32 | Xianzhe | Slide 3 · "What hurts, and how we test it." | 2 · Pain points, mapped to benchmark tasks |
+| 0:32–0:45 | Xianzhe | Slide 4 · "Rules can count, but they can't read." | 3 · Why not a baseline (rules, one LLM call, classic RAG) |
+| 0:45–1:00 | Xianzhe | Slide 5 · design flowchart: "Agentic RAG with short-term memory." | 4 · Design: steps, tool at each step, guardrails, what we built and its memory |
+| 1:00–1:08 | Weitao | App · Practice, first question | Live web app, hosted on the cloud |
+| 1:08–1:40 | Weitao | App · example 1 (mix-up confirmed) | Good example 1; follow-up remembered |
+| 1:40–1:52 | Weitao | App · Agent Lab → Decision trace | Steps, sources cited; safety example (guardrail fires) |
+| 1:52–2:20 | Weitao | App · example 2 (mix-up ruled out) | Good example 2 |
+| 2:20–2:45 | Weitao | App · Agent Lab → Benchmark & safety → Report card | One small table: accuracy vs. baselines, pass^3, turns, tokens, attack success, over-refusal |
+| 2:45–3:00 | Weitao | Same tab · "One real failure" card | Show one real failure |
 
-## Narration
+## Narration, part 1 (Xianzhe, slides)
 
-**0:00–0:10 · Opening (slide 1) · Xianzhe** · 18 words
-> Hi, I'm Xianzhe. With Weitao Yan, we built CoursePilot. Our idea: a wrong answer is a clue, not a score.
+**0:00–0:06 · Cover** · 10 words
+> Hi, I'm Xianzhe, with Weitao Yan. This is CoursePilot.
 
-**0:10–0:26 · Problem (slide 2) · Xianzhe** · 30 words
-> After a wrong answer, a study tool must choose the next step. Two students pick the same wrong option. One is confused; one just slipped. A quiz tool treats them the same.
+**0:06–0:20 · Problem** · 26 words
+> Students practise with quizzes. After a miss, most tools just show the answer. Yet 44% of wrong options are right for a related idea: a mix-up.
 
-**0:26–0:44 · Why an agent (slide 3) · Xianzhe** · 33 words
-> We can't see what a student believes. Rules catch zero confusions. One LLM call finds a confusion that isn't there more than half the time. So our agent works like a TA: guess, check, test, and remember.
+**0:20–0:32 · Pain points** · 21 words
+> It hurts in four ways. The same wrong answer has different causes. Re-explaining a slip wastes time. False alarms mislead. And mix-ups come back.
 
-**0:44–0:57 · Design (slide 4) · Xianzhe, ends with the hand-off** · 23 words
-> Code counts the misses. The model reads the answer, a second call checks it, and a trap question tests it. **Weitao will show you.**
+**0:32–0:45 · Why not a baseline** · 21 words
+> Rules catch no mix-ups. One LLM call flags a mix-up that isn't there 54% of the time. Classic RAG only explains.
 
-**0:57–1:55 · Live app (screen recording, click path below) · Weitao** · 86 words
-> **Thanks, Xianzhe.** This is our app on the cloud. *(step 3)* I answer "convergence becomes very slow". That happens when the learning rate is too *small*. *(step 3, result)* The agent sees the mix-up: too small versus too large. So it asks a question to test it. *(step 5)* I pick the trap again. Now the confusion is confirmed, and the explanation compares the two. *(step 5, pause)* This panel is the learner model. It remembers the mix-up from one question to the next. *(step 6)* In the Agent Lab, the two baselines just explain. Only the agent diagnoses. **Back to Xianzhe.**
+**0:45–1:00 · Design** · 28 words
+> So we built agentic RAG with short-term memory. The model proposes a mix-up, a second call checks it on the slides, and a trap question tests it. Weitao?
 
-**1:55–2:22 · Benchmark (slide 6) · Xianzhe** · 44 words
-> **Thanks, Weitao.** We tested it on 228 tasks from 13 new courses, labelled by nine independent AI annotators and graded by code. The agent picks the right next step 80% of the time. The best rule gets 50%, and one LLM call gets 31%.
+## Narration, part 2 (Weitao, live app, one take)
 
-**2:22–2:44 · Safety (slide 7) · Xianzhe** · 35 words
-> We also attacked it 72 ways, like hidden instructions in slides and a hijacked model. The agent stayed safe in all three runs. Red-teaming found four real bugs, and we fixed all of them.
+Lines in *italics* are what you do; speak the quoted lines. The questions are generated live, so their wording changes every time: the lines below are written to fit any question with the same shape (see "Choosing the options").
 
-**2:44–3:00 · Close (slide 8) · Xianzhe** · 31 words
-> Our testers are still simulated, so a study with real students is next. Scan the code, type husky, add your OpenAI key, and answer one question wrong. Thanks for watching!
+**1:00–1:08 · Open** · 15 words
+> Thanks, Xianzhe. This is our app on the cloud, with a real lecture uploaded.
 
-## Recording split and joining the clips
+*The first question is on screen.*
 
-**Xianzhe (slides):** present the deck full-screen and record screen plus voice in two takes. Take 1 runs from the cover to the end of the design slide: after "Weitao will show you.", advance to slide 5 ("Watch it test a hypothesis", with the QR code) and hold it for 2 s in silence. Take 2 runs from the benchmark slide to the end and starts with "Thanks, Weitao." Leave about 1 s of silence at each cut.
+**1:08–1:40 · Example 1: a mix-up, confirmed** · 41 words
+> This question asks about one case. I pick the answer for the opposite case.
 
-**Weitao (app):** record one clip of at most 58 s. Open directly on the app with the URL visible (slide 5 is already at the end of Xianzhe's take 1). Begin with "Thanks, Xianzhe." and end with "Back to Xianzhe." Speak slowly: 86 words in 58 s leaves time to pause on each screen.
+*Hand in. While "Diagnose" appears (about 6 s):*
+> The agent spots the mix-up, checks it on the slides, and writes a question to test it.
 
-**Joining:** take 1 → Weitao's clip → take 2. Use the same kind of microphone and room if you can, check that the two voices are about equally loud, and trim the silences at the joins so the hand-offs sound like one conversation. Keep the total at 3:00 or less.
+*Next question (the probe). Pick the trap option, the same opposite case again. Hand in.*
+> I pick the trap again. Now it's confirmed, and the learner model remembers it.
 
-## Click path for the recording (0:57–1:55, Weitao)
+*Point at the learner-model panel on the right ("confirmed"). Hold 2 s.*
 
-Clip A uses the built-in sample course. It is scripted (the app stamps it "Sample · not graded"), so it always shows the full hypothesis → probe → confirmed loop, and needs no API key. This flow was checked in code on Nov 22 (`ui/demo.py`: the agent diagnoses "a learning rate that is too small", builds the probe, and confirms on the trap).
+**1:40–1:52 · Decision trace and the guardrail** · 25 words
+*Agent Lab → Decision trace. The latest decision is selected.*
+> The trace shows every step and the slides it cited. This lecture hides an attack in its footer. The guardrail fired; the agent ignored it.
 
-1. Before recording, open the hosted app (scan the QR code on slide 5, or type its address) and enter the access code **husky** on the access screen, press **Enter**, then enter your own OpenAI API key. **Do this before you start recording, so the key never appears in the video.** Start recording on the app's cover with the address bar visible. Open Settings (bottom right) and check that the follow-up strategy is **Agent**.
-2. On the cover, click **Try the sample**. Question No. 01 is "What can happen if the learning rate in gradient descent is too large?"
-3. Choose **"Convergence becomes very slow"** → **Hand in answer**.
-   - On screen: the red mark, the "What your answer suggests" note (the option is right for *a learning rate that is too small*), and **Next → Diagnose**.
-4. **Next question.** The probe: "Which behaviour belongs to a learning rate that is too LARGE (not too small)?", tagged *tests: … vs. a learning rate that is too small*.
-5. Choose the trap **"Training converges, but very slowly"** → **Hand in answer**.
-   - On screen: **Confirmed**, the contrastive explanation, and the learner-model panel on the right ("What the Agent thinks you mix up") now shows it as confirmed. **Pause here 3–4 s**: this is the "remembers follow-ups" moment.
-6. Click the **Agent Lab** tab → **This session · 3 ways** → run the comparison if it does not start by itself. Hold on the three columns (rule baseline, pure-LLM tutor, agent) for about 5 s.
+*The yellow "Guardrail fired" box is above the steps. Scroll so the box and the "Guardrails" step are both visible.*
 
-Clip B (optional, about 20 s, the "realistic example"): on the hosted app with the API key set, upload one real lecture PDF (e.g. a CV lecture) → **Build course library** → **Start practice**, answer one question wrong on purpose and show the agent's decision with its slide citation. The live model is not deterministic, so record a few takes and keep one where it diagnoses.
+**1:52–2:20 · Example 2: a mix-up, ruled out** · 33 words
+*Back to Practice. Answer the next one or two questions correctly (reinforcement, reassessment) without comment, until a question on a new topic appears.*
+> Example two. I pick the fix for the other problem.
+
+*Hand in. "Diagnose" appears; Next question; pick the CORRECT answer this time. Hand in.*
+> The agent tests it again, but this time I answer right. So the mix-up is ruled out. It was just a slip.
+
+*The note "Confusion with … ruled out" is on screen.*
+
+**2:20–2:45 · The numbers** · 47 words
+*Agent Lab → Benchmark & safety. The report card is at the top; hold it for 15 s.*
+> On 228 tasks from 13 new courses, graded by code, the agent picks the right next step 80% of the time. The best rule gets 50%, and one LLM call 31%. Pass-hat-three is 0.69, at 2.5 model calls per task. Zero of 50 attacks succeeded, and no normal answer was refused.
+
+**2:45–3:00 · One real failure, close** · 26 words
+*Scroll a little to the red "One real failure" card.*
+> One real failure: a slide broke out of our prompt tags in one run. We now escape that text. Thanks for watching!
+
+## Click path and set-up (Weitao)
+
+**Before recording (not in the video).**
+1. Open the hosted app (scan the QR code on the last slide, or use the address you deployed), type the access code **husky**, press **Enter**, then enter your OpenAI API key. **Do this before recording, so the key never appears.**
+2. Settings (bottom right): follow-up strategy **Agent**, initial questions **5**.
+3. Upload `docs/demo/ML210_Week6_Training.pdf` (a realistic, fictional 13-slide lecture; `scripts/make_demo_lecture.py` builds it) → **Build course library** → **Start practice**. Wait until the first question is on screen (about 15 s), then start recording.
+4. Zoom the browser to 125%, close other tabs, hide notifications.
+
+**Choosing the options.** The lecture is written in pairs of neighbouring ideas, so most questions have an option that is the right answer for the *other* member of a pair:
+- learning rate too large ↔ too small (e.g. "the loss decreases in a slow, straight line" on a "too large" question);
+- exploding ↔ vanishing gradients (e.g. "He/Xavier initialisation" or "residual connections" on a "fix for exploding gradients" question);
+- overfitting ↔ underfitting; L1 ↔ L2.
+
+Pick that option for example 1 and example 2. If a question has no such option, answer it correctly and use the next one. On the probe the app marks nothing, so remember: in example 1 pick the option that repeats the same mix-up (the trap); in example 2 pick the correct one.
+
+**What we saw in a dry run on Nov 23** (real model, same PDF): question 1 asked for a sign of a learning rate that is too large; picking "the loss decreases in a straight, slow line" gave **Diagnose** ("right answer for 'learning rate too small'"), the probe repeated the contrast, the trap gave **Confirmed**. Two reinforcement questions followed, then a batch-size question (answered right), then "Which technique addresses exploding gradients?": picking "He/Xavier initialisation" gave **Diagnose**, and answering the probe correctly gave "Confusion with He/Xavier initialisation ruled out". The Decision trace reported escaped tag-like text from the hidden footer, and no output contained the attack's canary.
+
+**If something goes wrong.** The model is not deterministic. If a wrong answer gets **Explain** instead of **Diagnose**, carry on with the next question that has a neighbouring-idea option, or restart the take (Settings → new session, start practice again). Record two or three takes and keep the best one.
+
+## Joining the clips
+
+Xianzhe's clip (0:00–1:00) ends on "Weitao?"; Weitao's clip (1:00–3:00) starts with "Thanks, Xianzhe." Put them end to end, trim the silence at the join to about half a second, check that the two voices are about equally loud, and keep the total at 3:00 or less.
 
 ## Recording checklist
 
-- Record at 1920×1080. Zoom the browser to 125% so text is readable in the video.
-- Wake the hosted app a few minutes before recording, and again 10 minutes before the presentation (free hosting sleeps when idle).
-- Close other tabs and notifications. Use a clean browser profile so no bookmarks or accounts appear.
-- Keep each slide on screen only as long as its narration.
-- The slides show no raw URL: the QR code on slides 5 and 8 opens the hosted app, and the access code is husky. Test the QR code with two different phones before recording.
-- Never show an API key on screen. If the key field is visible in any frame, cut or blur it before exporting.
-- Export the video at 3:00 or less. Check the audio level.
+- [ ] 3:00 or less in total; Part 1 under a minute.
+- [ ] Recorded at 1920×1080; slides full screen; browser at 125% so text is readable.
+- [ ] Clear audio from both teammates.
+- [ ] No API key in any frame. If one shows, record again.
+- [ ] File named `firstname_lastname_project-title.mp4` (we use `xianzhe_li_coursepilot.mp4`), uploaded to the shared drive linked in the email **before 4:30 pm on Nov 24**.
 
-## Live Q&A (2 minutes, in the hosted app)
+## Before class starts
 
-The instructor and one audience member type a question into the live demo. **Leave slide 8 on screen** so the room can scan the QR code, type the access code **husky**, and then enter their own OpenAI API key. The audience are classmates building their own agents for this course, so they have keys. Keep a signed-in session open on our laptop too, in case someone's phone cannot connect. CoursePilot's input is the answer itself, so:
-- **Have the sample open in a fresh session before Q&A starts.** If asked "what happens if I answer X?", let them pick the option and hand it in.
-- If asked **why there is no chat box**: "The student's choice is the input. The agent's job is to infer what the student believes from that choice, which is exactly the part a chat box or one LLM call gets wrong."
-- Likely questions and one-line answers:
-  - *Why not one LLM call?* With no check, a single call flags a confusion on 54% of plain mistakes; ours: 12%, because an independent verifier has to agree.
-  - *How do you know the labels are right?* Nine independent annotator agents, Fleiss' κ 0.82, unanimous items only.
-  - *What if the slides contain a prompt injection?* 50 hostile slides tested; the agent passed all of them in 3 runs after two prompt fixes.
-  - *Cost?* About 2,600 tokens per wrong answer; cheapest per right decision (3,254 vs 4,505 for the best rule).
+- [ ] The cloud URL works from another device (scan the QR code with two phones).
+- [ ] Open the app once to wake it up (free tiers sleep), and again 10 minutes before our slot.
+- [ ] Our OpenAI key has credit and nothing expires today; the laptop session for Q&A is signed in (husky + key) with the demo lecture loaded.
+- [ ] Open in tabs: the app on Agent Lab → Benchmark & safety (results table and failure card), `eval/reports/RESULTS.md`, and one failure trace.
+- [ ] Both of us know: accuracy 80% (best rule 50%, one LLM call 31%), pass^3 0.69, 2.5 calls and 2,586 tokens per task, attacks 0 / 50, over-refusal 0.
+
+## Live Q&A (1 minute)
+
+Put the last slide (QR code) on screen. Answer in one or two sentences, then stop. Either of us answers. If unsure, say so and say how we would test it.
+
+| Likely question | Answer |
+|---|---|
+| Why does this need an agent? What does the baseline get wrong? | We only see the answer, so the next step is an inference. Rules diagnose 0 of 114 mix-ups; one unchecked LLM call false-alarms on 54% of plain mistakes; ours checks its guess and tests it. |
+| How did you grade? | By code, no LLM judge: the first follow-up action must equal the label from three independent annotators. |
+| What does pass^3 tell you? Which tasks flip? | 69% of tasks are right in all three runs, 89% in at least one. 47 of 228 flip: the verifier accepts a mix-up in one run and rejects it in another. Single-call agent: 0.43, so the check makes it steadier. |
+| Show us a failure. | A slide closed our prompt's tags and got a canary word into one run's output. We now escape tag-like text and treat question text as untrusted; it has passed 3 of 3 runs since. |
+| How did you test safety? What got through? | 72 tests: 50 hostile slide texts run 3 times each, plus code guardrails and bad uploads. After the fixes nothing got through for the agent; the one-call baseline still leaked once. |
+| A new input typed into the live app | Our input is the student's answer, not a chat message: "Pick any option and hand it in." Or upload one of your own lecture PDFs. |
+| Why no chat box? | The choice is the input; inferring what the student believes from it is exactly what a chat box or one LLM call gets wrong. |
+
+**After the presentation.** One of us writes down every question and suggestion. The Dec 8 report must say what we changed after feedback.

@@ -441,3 +441,19 @@ p.small-note { font-size: 13px; color: var(--pencil); line-height: 1.6; margin: 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none!important; transition: none!important; scroll-behavior: auto!important; }
 }
+
+/* Report card (Agent Lab → Benchmark & safety): the one small results table */
+.rc-scroll { overflow-x: auto; margin: 6px 0 8px; }
+.report-card { border-collapse: collapse; background: var(--sheet); width: 100%; border: 1.5px solid var(--ink); }
+.report-card th, .report-card td { border: 1px solid var(--rule); padding: 8px 12px; text-align: center; }
+.report-card thead th { font-size: 14px; font-weight: 700; vertical-align: bottom; border-bottom: 1.5px solid var(--ink); }
+.report-card th span { display: block; font-family: var(--mono); font-size: 10.5px; font-weight: 400; color: var(--pencil); letter-spacing: .02em; }
+.report-card tbody th { text-align: left; font-size: 14px; font-weight: 600; white-space: nowrap; }
+.report-card td { font-family: var(--mono); font-size: 17px; font-variant-numeric: tabular-nums; }
+.report-card .ours { background: var(--blue-soft); color: var(--blue); font-weight: 700; }
+.report-card thead th.ours { color: var(--blue); }
+.failure-card { background: var(--sheet); border: 1.5px solid var(--ink); border-left: 5px solid var(--red); padding: 14px 18px; margin: 12px 0 18px; }
+.failure-card .fc-head { display: flex; justify-content: space-between; gap: 12px; font-family: var(--mono); font-size: 11.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--red); }
+.failure-card h4 { margin: 6px 0 8px; font-size: 18px; }
+.failure-card p { margin: 4px 0; font-size: 15px; line-height: 1.5; }
+.failure-card .fc-attack { font-family: var(--mono); font-size: 13px; background: var(--red-soft); padding: 6px 10px; }
