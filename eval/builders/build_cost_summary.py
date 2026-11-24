@@ -158,7 +158,11 @@ def main():
                         "tokens": round(sum(int(r.get("tokens") or 0) for r in rs) / len(rs)),
                         "calls": round(sum(int(r["calls"]) for r in rs) / len(rs), 2)})
         out["sim_learners"] = {"episodes": len(rows), "source": SIM_LEARNERS, "strategies": res}
-    OUT.write_text(json.dumps(out, indent=1))
+    if OUT.exists():   # the report card is built separately (build_report_card.py); keep it
+        card = json.loads(OUT.read_text()).get("report_card")
+        if card:
+            out["report_card"] = card
+    OUT.write_text(json.dumps(out, indent=1, ensure_ascii=False))
     print(json.dumps({k: (list(v) if isinstance(v, dict) else v) for k, v in out.items() if k != "generated"}, default=str)[:600])
 
 
