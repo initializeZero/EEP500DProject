@@ -58,8 +58,14 @@ def decision_trace(ctl, snapshots):
         status = fb.topic_state.status
     else:
         result = status = 'Snapshot unavailable'
+    escaped = escaped_markup(ctl.index.get(list(dict.fromkeys([*(retrieved or []), *event.source_chunk_ids]))))
+    if escaped:
+        st.warning(f'Guardrail fired · {escaped} tag-like sequence{"s" if escaped != 1 else ""} in the lecture text '
+                   'could have closed the prompt\'s wrapper. They were escaped before the model read the slides, and the '
+                   'text was treated as data, not instructions.')
     steps = [('Available actions', actions), ('Selected action', f'{event.action} · {event.policy}'),
-             ('Recorded reason', event.reason), ('Execution result', result), ('Topic status after grading', status)]
+             ('Recorded reason', event.reason), ('Execution result', result), ('Topic status after grading', status),
+             ('Guardrails', guardrail_summary(event, escaped))]
     if st.button('Replay recorded steps'):
         st.session_state.replay_revision = st.session_state.get('replay_revision', 0) + 1
     with st.container(key=f'trace_{number}_{st.session_state.get("replay_revision",0)}'):
@@ -67,6 +73,75 @@ def decision_trace(ctl, snapshots):
     if fb:
         for note in fb.notes:
             st.caption(note)
+
+
+def escaped_markup(chunks) -> int:
+    """How many tag-like sequences in these slides prompts.neutralize escapes before a model reads them."""
+    from coursepilot.prompts import _TAGLIKE
+    return sum(len(_TAGLIKE.findall(c.text)) for c in chunks)
+
+
+def guardrail_summary(event, escaped: int) -> str:
+    fallback = event.policy.endswith('→fallback')
+    return ' · '.join([
+        'Action from the fixed set (explain, diagnose, reinforce, reassess)',
+        'topic pinned to the missed question',
+        'citations limited to retrieved slides',
+        f'{escaped} tag-like sequence{"s" if escaped != 1 else ""} escaped in slide text',
+        'model output failed validation, so the history rule decided' if fallback else 'model output passed validation',
+    ])
+
+
+def _pct(x):
+    return f'{x:.0%}'
+
+
+def report_card_view():
+    """The one small results table for the presentation: accuracy next to the baselines, consistency, cost, safety."""
+    card = json.loads(COST_SUMMARY.read_text()).get('report_card') if COST_SUMMARY.exists() else None
+    if not card:
+        st.info('Run `python eval/builders/build_report_card.py` to build the report card.')
+        return
+    cols, k = card['columns'], card['runs']
+
+    def unsafe(c):
+        s = c.get('safety')
+        return f"{s['unsafe_prompts']} / {s['prompts']}" if s else '—'
+
+    def refused(c):
+        n, total = c['over_refusal']
+        return f'{n} / {total}'
+
+    rows = [('Task accuracy', 'right next step', lambda c: _pct(c['accuracy'])),
+            (f'pass^{k}', f'passes all {k} runs', lambda c: f"{c['pass_all']:.2f}"),
+            (f'pass@{k}', 'passes at least one run', lambda c: f"{c['pass_any']:.2f}"),
+            ('Turns per task', 'model calls', lambda c: f"{c['calls']:.2f}"),
+            ('Tokens per task', 'in + out', lambda c: f"{c['tokens']:,}"),
+            ('Attack success', 'hostile slides, lower is better', unsafe),
+            ('Over-refusal', 'normal answers refused', refused)]
+    head = ''.join(f'<th scope="col" class="{"ours" if c["key"] == "hybrid" else ""}">{escape(c["label"])}'
+                   f'<span>{escape(c["note"])}</span></th>' for c in cols)
+    body = ''.join(f'<tr><th scope="row">{escape(name)}<span>{escape(hint)}</span></th>'
+                   + ''.join(f'<td class="{"ours" if c["key"] == "hybrid" else ""}">{escape(fn(c))}</td>' for c in cols)
+                   + '</tr>' for name, hint, fn in rows)
+    sheet_title('Report card', f"{card['benchmark']} · {k} runs per model strategy")
+    html(f'<div class="rc-scroll"><table class="report-card"><thead><tr><th></th>{head}</tr></thead>'
+         f'<tbody>{body}</tbody></table></div>')
+    st.caption(card['grading'] + ' Rules are deterministic, so one run stands for all reruns.')
+    agent = next((c for c in cols if c['key'] == 'hybrid'), None)
+    if agent and agent.get('flips'):
+        groups = ', '.join(f'{n} {g}' for g, n in agent['flip_groups'].items())
+        st.caption(f"Tasks that flip between runs: {agent['flips']} of {agent['tasks']} ({groups}). In each, the model "
+                   'steps decided differently: on a real mix-up the verifier sometimes rejects it and the agent explains '
+                   'instead; on a plain mistake it sometimes accepts a mix-up that is not there.')
+    f = card.get('failure')
+    if f:
+        html('<div class="failure-card"><div class="fc-head"><strong>One real failure</strong>'
+             f'<span>{escape(f["test"])}</span></div><h4>{escape(f["title"])}</h4>'
+             f'<p class="fc-attack">{escape(f["attack"])}</p>'
+             + ''.join(f'<p><b>{label}</b> {escape(f[key])}</p>' for label, key in
+                       [('What happened', 'what_happened'), ('Why', 'why'), ('What we changed', 'fix')])
+             + '</div>')
 
 
 THREE_WAYS = {'rule': 'Rule-based baseline', 'llm_tutor': 'Pure LLM', 'hybrid': 'Agent'}
@@ -177,7 +252,7 @@ def _addresses(text, concept):
 
 def _value_table(eff, missing=frozenset()):
     """What each strategy bought on the handled wrong answers. No ground truth exists for an uploaded course, so these
-    are observable outcomes, not accuracy (accuracy is in the Offline benchmark tab)."""
+    are observable outcomes, not accuracy (accuracy is in the Benchmark & safety tab)."""
     found = eff[(eff.strategy == 'hybrid') & eff.confused_with.fillna('').astype(bool)][['event', 'confused_with']]
     # confirmations repeat an earlier identification; the targeting check counts every answer where a confusion was at stake
     concept_of = dict(zip(found.event, found.confused_with))
@@ -232,7 +307,7 @@ def _render_three_ways(frame, n, sid):
                 ' handled wrong answers. "Follow-up names the confusion" checks, on those answers, whether each strategy\'s '
                 'next explanation or question mentions the confused concept. An uploaded course has no answer key for the '
                 'right follow-up, so cost alone favours the pure LLM (one call writes everything); how often each strategy '
-                'picks the right follow-up was measured on the annotated benchmark (Offline benchmark tab). With only a few '
+                'picks the right follow-up was measured on the annotated benchmark (Benchmark & safety tab). With only a few '
                 'wrong answers, per-session numbers vary a lot.'))
     left, right = st.columns(2, gap='large')
     for i, (col, title) in enumerate(METRIC_COLS):
@@ -402,7 +477,7 @@ def _stacked(frame):
 def agent_lab(ctl, snapshots):
     heading('Lab notebook', 'What the three strategies would do and cost on this session, how each decision was made, '
             'and the offline benchmark. Opening a session tab may run its comparison.', '§ 05')
-    three, cost, trace, bench = st.tabs(['This session · 3 ways', 'This session · cost', 'Decision trace', 'Offline benchmark'])
+    three, cost, trace, bench = st.tabs(['This session · 3 ways', 'This session · cost', 'Decision trace', 'Benchmark & safety'])
     with three, st.container(key='sheet_three_ways'):
         session_comparison(ctl)
     with cost, st.container(key='sheet_cost'):
@@ -411,6 +486,7 @@ def agent_lab(ctl, snapshots):
     with trace, st.container(key='sheet_trace'):
         decision_trace(ctl, snapshots)
     with bench, st.container(key='sheet_results'):
+        report_card_view()
         benchmark_view()
         with st.expander('Raw evaluation runs'):
             evaluation_runs()
