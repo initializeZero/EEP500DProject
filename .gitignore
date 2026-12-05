@@ -13,6 +13,9 @@ data/smoke/
 /.claude/
 eval/audit/
 
+# presentation material (slides outline, demo scripts; kept locally)
+docs/presentation/
+
 # take-home assignment only (kept locally, not part of the project)
 submission/
 submission.zip
