@@ -105,7 +105,7 @@ class OpenAILLM(BaseLLM):
         from openai import OpenAI
         api_key = api_key or os.environ.get("OPENAI_API_KEY")
         if not api_key:
-            raise LLMError("OPENAI_API_KEY is not set (export it, or put it in CoursePilotProject/.env)")
+            raise LLMError("OPENAI_API_KEY is not set (export it, or put it in .env in the project root)")
         self.client = OpenAI(api_key=api_key)
         self.model = model
         self.reasoning_effort = reasoning_effort

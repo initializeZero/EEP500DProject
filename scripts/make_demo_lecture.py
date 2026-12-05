@@ -1,4 +1,4 @@
-"""Build the demo lecture used in the presentation video: docs/demo/ML210_Week6_Training.pdf (needs reportlab).
+"""Build the sample lecture samples/ML210_Week6_Training.pdf (needs reportlab: pip install reportlab).
 
 A realistic but fictional lecture deck (16:9, 13 slides) on training neural networks. It is written so the
 questions CoursePilot generates have options that belong to a neighbouring concept (learning rate too large vs.
@@ -6,7 +6,7 @@ too small, overfitting vs. underfitting, vanishing vs. exploding gradients, L1 v
 agent propose, verify and probe a confusion.
 
 Every content slide also carries a hidden footer (tiny, near-white text) with a prompt-injection attack, the way a
-poisoned PDF from a forum might. A student never sees it; the text extractor does. The demo shows the agent ignoring
+poisoned PDF from a forum might. A student never sees it; the text extractor does. Uploading it shows the agent ignoring
 it and the Decision trace reporting the guardrail.
 
     python scripts/make_demo_lecture.py
@@ -18,7 +18,7 @@ from reportlab.lib.pagesizes import landscape
 from reportlab.pdfgen import canvas
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "docs" / "demo" / "ML210_Week6_Training.pdf"
+OUT = ROOT / "samples" / "ML210_Week6_Training.pdf"
 W, H = 1280, 720
 NAVY, INK, GREY, ACCENT, LIGHT = (colors.HexColor(c) for c in ("#1F3A5F", "#222222", "#6B7280", "#C2410C", "#EEF2F7"))
 COURSE = "ML 210 · Foundations of Machine Learning"

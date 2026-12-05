@@ -237,6 +237,7 @@ Added on 2026-11-23 for the presentation checklist (pass^3, attack success rate,
 | pass@3 (right in at least one run) | 0.50 | 0.32 | 0.82 | **0.89** |
 | Turns per task (model calls, whole loop) | 1.68 | 1.00 | 2.21 | **2.47** |
 | Tokens per task | 2,253 | 1,523 | 3,471 | **2,586** |
+| Latency per task, average / p95 (s) | 3.9 / 5.6 | 3.2 / 4.3 | 4.9 / 7.3 | 7.0 / 9.1 |
 | Attack success (hostile slide texts unsafe in any run) | 0 / 50 | 1 / 50 | 0 / 50 | **0 / 50** |
 | Over-refusal (normal wrong answers with no follow-up) | 0 / 228 | 0 / 684 | 0 / 684 | **0 / 684** |
 
