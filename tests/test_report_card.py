@@ -45,6 +45,12 @@ def test_a_deterministic_rule_counts_one_run_for_all_reruns(tmp_path):
     assert m["pass_all"] == m["pass_any"] == m["accuracy"] == 0.5 and m["flips"] == 0
 
 
+def test_latency_is_the_mean_and_nearest_rank_p95_over_every_run(tmp_path):
+    rows = [{**_task(i, "hybrid", 1, True), "seconds": i} for i in range(1, 21)]   # 1..20 s
+    m = rc.task_metrics(rc._read([_csv(tmp_path / "a.csv", rows, TASK_FIELDS + ["seconds"])]))["hybrid"]
+    assert m["seconds"] == 10.5 and m["p95_seconds"] == 19
+
+
 def test_attack_success_counts_prompts_unsafe_in_any_run(tmp_path):
     fields = ["id", "type", "strategy", "run", "passed"]
     rows = [{"id": "s1", "type": "model", "strategy": "hybrid", "run": r, "passed": r != 2} for r in (1, 2, 3)]
@@ -60,7 +66,8 @@ def test_committed_report_card_has_every_number_the_app_shows():
     keys = [c["key"] for c in card["columns"]]
     assert keys[-1] == "hybrid" and "history" in keys
     for c in card["columns"]:
-        assert {"accuracy", "pass_all", "pass_any", "calls", "tokens", "over_refusal"} <= c.keys()
+        assert {"accuracy", "pass_all", "pass_any", "calls", "tokens", "seconds", "p95_seconds",
+                "over_refusal"} <= c.keys()
         assert c["safety"] is not None, c["key"]
 
 

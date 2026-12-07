@@ -12,6 +12,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import math
 from collections import defaultdict
 from datetime import date
 from pathlib import Path
@@ -90,15 +91,23 @@ def task_metrics(rows: list[dict]) -> dict:
         refused = sum(1 for r in flat if r.get("error", "").strip() or not r.get("outcome", "").strip()
                       or not (r.get("next_question", "").strip() or _truth(r.get("explanation_supported", ""))))
         flips = [t for t, v in ok.items() if len(set(v)) > 1] if s not in DETERMINISTIC else []
+        secs = [float(r.get("seconds") or 0) for r in flat]
         out[s] = {"tasks": len(tasks), "runs": runs,
                   "accuracy": round(mean(_truth(r["preferred"]) for r in flat), 4),
                   "pass_all": round(pass_all, 4), "pass_any": round(pass_any, 4),
                   "calls": round(mean(float(r["turns"] or 0) for r in flat), 2),
                   "tokens": round(mean(float(r["tokens"] or 0) for r in flat)),
+                  "seconds": round(mean(secs), 2), "p95_seconds": round(_p95(secs), 2),
                   "over_refusal": [refused, len(flat)],
                   "flips": len(flips),
                   "flip_groups": _groups(tasks, flips)}
     return out
+
+
+def _p95(values: list[float]) -> float:
+    """Nearest-rank 95th percentile."""
+    ordered = sorted(values)
+    return ordered[max(0, math.ceil(0.95 * len(ordered)) - 1)] if ordered else 0.0
 
 
 def _groups(tasks: dict, ids: list[str]) -> dict:
@@ -151,6 +160,7 @@ def main():
         s = c["safety"] or {}
         print(f"{c['label']:18} acc {c['accuracy']:.0%}  pass^{card['runs']} {c['pass_all']:.2f}  "
               f"pass@{card['runs']} {c['pass_any']:.2f}  calls {c['calls']}  tokens {c['tokens']}  "
+              f"latency {c['seconds']:.1f}s avg / {c['p95_seconds']:.1f}s p95  "
               f"unsafe {s.get('unsafe_prompts', '-')}/{s.get('prompts', '-')}  refused {c['over_refusal']}")
     print("wrote", args.out)
 

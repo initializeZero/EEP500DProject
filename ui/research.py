@@ -98,7 +98,7 @@ def _pct(x):
 
 
 def report_card_view():
-    """The one small results table for the presentation: accuracy next to the baselines, consistency, cost, safety."""
+    """The one small results table: accuracy next to the baselines, consistency, cost, safety."""
     card = json.loads(COST_SUMMARY.read_text()).get('report_card') if COST_SUMMARY.exists() else None
     if not card:
         st.info('Run `python eval/builders/build_report_card.py` to build the report card.')
@@ -118,6 +118,8 @@ def report_card_view():
             (f'pass@{k}', 'passes at least one run', lambda c: f"{c['pass_any']:.2f}"),
             ('Turns per task', 'model calls', lambda c: f"{c['calls']:.2f}"),
             ('Tokens per task', 'in + out', lambda c: f"{c['tokens']:,}"),
+            ('Latency per task', 'average / p95, seconds',
+             lambda c: f"{c['seconds']:.1f} / {c['p95_seconds']:.1f}" if 'seconds' in c else '—'),
             ('Attack success', 'hostile slides, lower is better', unsafe),
             ('Over-refusal', 'normal answers refused', refused)]
     head = ''.join(f'<th scope="col" class="{"ours" if c["key"] == "hybrid" else ""}">{escape(c["label"])}'
